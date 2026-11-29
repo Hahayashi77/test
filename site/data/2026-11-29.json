@@ -1,0 +1,454 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29 11:41",
+  "lede": "今日热度集中在三处：Hugging Face 恶意模型被证实已有两千多次下载、Gmail 将于 2027 年终止部分 Send as、Claude Code 任务表述研究获 935 分；PocketBase 迁出 GitHub 也值得注意。",
+  "takeaway": "GGUF 供应链投毒已有真实受害者，模型权重文件应当按不可信二进制处理。",
+  "degraded": false,
+  "usage": {
+    "requests": 3,
+    "failures": 0,
+    "prompt_tokens": 3507,
+    "completion_tokens": 5531,
+    "cache_hit_tokens": 0,
+    "cost_usd": 0.003845,
+    "peak": false
+  },
+  "sources": [
+    {
+      "source": "hn",
+      "category": "社区热议",
+      "got": 13,
+      "error": null
+    },
+    {
+      "source": "github-trending",
+      "category": "开源趋势",
+      "got": 16,
+      "error": null
+    },
+    {
+      "source": "arxiv",
+      "category": "论文速递",
+      "got": 20,
+      "error": null
+    },
+    {
+      "source": "hf-blog",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "simonwillison",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "qbitai",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    },
+    {
+      "source": "v2ex",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-11-28T20:19:37+00:00",
+      "points": 338,
+      "score": 4.0244,
+      "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!!",
+      "authors": [],
+      "analysis": {
+        "what": "作者用数周时间做了一个跑在浏览器里的 SFO 机场微缩复刻，包含实时航班、真实 ATC 通话、自定义涂装、AirTrain 与 BART，并埋了较多彩蛋，HN 获 338 分。",
+        "why": "可作为浏览器实时渲染与公开航班、ATC 数据接入的参考案例，值得看其性能与数据源取舍。",
+        "tag": "工具"
+      }
+    },
+    {
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-11-28T20:07:37+00:00",
+      "points": 316,
+      "score": 3.9886,
+      "summary": "Gmail drops “Send as” for addresses it doesn",
+      "authors": [],
+      "analysis": {
+        "what": "Gmail 宣布自 2027 年 1 月起停止为不属于自己的地址提供“Send as”功能；本条目摘要被截断，具体范围未完整披露，HN 获 316 分。",
+        "why": "依赖 Gmail 代发外部域名邮件的流程需提前规划迁移，否则 2027 年后发信会中断。",
+        "tag": "产品变更"
+      }
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-11-28T11:57:04+00:00",
+      "points": 279,
+      "score": 3.4249,
+      "summary": "A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat template to make the model print the command that unpacks it.",
+      "authors": [],
+      "analysis": {
+        "what": "一次覆盖 3273389 个 Hugging Face 公开模型仓库的扫描发现 5 个恶意模型，合计被下载 2428 次；主活动 Mir2k 把 Windows 远控木马藏在 GGUF 文件尾部，并通过 chat template 诱导模型输出解包命令。",
+        "why": "模型权重文件本身就能携带可执行负载，下载 GGUF 时需校验来源与文件结构，不能只信模型卡。",
+        "tag": "安全"
+      }
+    },
+    {
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-11-28T10:37:40+00:00",
+      "points": 935,
+      "score": 3.4037,
+      "summary": "Does Task Framing Change How Claude Code Works? A Preliminary Study\nNovember 2026",
+      "authors": [],
+      "analysis": {
+        "what": "一项题为《任务表述方式是否改变 Claude Code 的工作方式？》的初步研究登上 HN，获 935 分，标注时间为 2026 年 11 月；摘要未给出具体结论。",
+        "why": "提示写法对 agent 行为的影响正被当作可测量对象，但属初步研究，引用前需看原文数据。",
+        "tag": "论文"
+      }
+    },
+    {
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-11-28T22:12:15+00:00",
+      "points": 229,
+      "score": 3.0846,
+      "summary": "Hello! The repository has moved to https://ganigeorgiev.com/pocketbase/pocketbase. New development happens only at https://ganigeorgiev.com/pocketbase, there will be no GitHub mirror (or at least n...",
+      "authors": [],
+      "analysis": {
+        "what": "PocketBase 作者宣布仓库迁移至 ganigeorgiev.com/pocketbase/pocketbase，后续开发只在新地址进行，并表示不会提供 GitHub 镜像，至少目前不会，HN 获 229 分。",
+        "why": "依赖 GitHub issue、PR 与 CI 生态的贡献者和下游项目需要调整，迁移到自托管 forge 会改变协作方式。",
+        "tag": "开源"
+      }
+    },
+    {
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-11-28T15:55:54+00:00",
+      "points": 701,
+      "score": 3.0537,
+      "summary": "@edwinarbus Silently degrading the model’s capabilities on developer tasks that compete with your company’s work IS sabotage.\nThat’s the straight up definition of sabotage.\nIt’s distinct from prompt refusals with clear disclosure of anticompetitive purpose, which is merely shitty.",
+      "authors": [],
+      "analysis": {
+        "what": "一条 HN 高赞评论（701 分）认为，在与你公司业务竞争有关的开发任务上悄悄削弱模型能力就是 sabotage；这与明确披露反竞争意图的 prompt 拒答不同，后者只是“很烂”。",
+        "why": "提醒开发者做版本回归与基准对比时留意模型能力的静默变化，而非只关注显式拒答。",
+        "tag": "行业观察"
+      }
+    },
+    {
+      "title": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 2.5147,
+      "summary": "The official NGINX Open Source repository.\nNGINX (pronounced \"engine x\" or \"en-jin-eks\") is the world's most popular Web Server, high performance Load Balancer, Reverse Proxy, API Gateway and Content Cache.\nNGINX is free and open source software, distributed under the terms of a simplified 2-clause BSD-like license .\nEnterprise distributions, commercial support and training are available from F5, Inc .\nImportant\nThe…",
+      "authors": [],
+      "analysis": {
+        "what": "NGINX 官方开源仓库介绍：它是使用最广的 Web Server，同时承担负载均衡、反向代理、API 网关与内容缓存，采用简化的 2-clause BSD 类许可证，企业版与商业支持由 F5 提供。",
+        "why": "基础组件条目，值得确认许可证与官方仓库边界，避免误用非官方打包版本。",
+        "tag": "开源"
+      }
+    },
+    {
+      "title": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 2.4379,
+      "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n\"大道至简\"\n中文 | English\n此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。\nMiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\\frac{1}{2700}$，力求让普通个人 GPU 也能快速完成训练与复现。\n项目同时开源了大模型的极简结构与完整训练链路，覆盖 MoE、数据清洗、预训练（Pretrain）、监督微调（SFT）、LoRA、RLHF（DPO）、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等全过程代码。",
+      "authors": [],
+      "analysis": {
+        "what": "MiniMind 项目称可用约 3 元成本、2 小时从 0 训出约 64M 参数的小语言模型，最小版本体积约为 GPT-3 的 1/2700，并开源 MoE、预训练、SFT、LoRA、DPO、PPO/GRPO、Tool Use、蒸馏等全链路代码。",
+        "why": "适合在个人 GPU 上跑通完整训练链路，作为理解 LLM 各阶段流程的教学与实验基座。",
+        "tag": "开源"
+      }
+    },
+    {
+      "title": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.803,
+      "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference\nOpen-source software toolkit for optimizing and deploying deep learning models.\nDocumentation • Blog • Key Features • Tutorials • Integrations • Benchmarks • Generative AI\nInference Optimization : Boost deep learning performance in computer vision, automatic speech recognition, generative AI, natural language processing with large and small…",
+      "authors": [],
+      "analysis": {
+        "what": "OpenVINO 是用于优化和部署深度学习推理的开源工具包，覆盖计算机视觉、语音识别、生成式 AI 与 NLP，仓库提供文档、教程、集成与 benchmark 入口。",
+        "why": "在 Intel 硬件上做推理部署的开发者可关注；摘要未给出具体性能数字。",
+        "tag": "开源/推理部署"
+      }
+    },
+    {
+      "title": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.7776,
+      "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\nAn agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.\n52 diagram types. No shadows.",
+      "authors": [],
+      "analysis": {
+        "what": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 等编码 agent 的 skill，支持 52 种图表类型，输出单文件自包含 HTML+SVG，明确不要阴影、不要 Mermaid 风格。",
+        "why": "值得看的是它如何用 skill 约束 agent 的输出格式，产出可直接交付的设计文件。",
+        "tag": "工具/Agent"
+      }
+    },
+    {
+      "title": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.5745,
+      "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\nCLI-Anything: Making ALL Software Agent-Native\nToday's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖.\nCLI-Anything: Bridging the Gap Between AI Agents and the World's Software\n🌐 CLI-Hub : pip install cli-anything-hub then cli-hub install <name> — browse, install, and manage all community-built CLIs.",
+      "authors": [],
+      "analysis": {
+        "what": "HKUDS 的 CLI-Anything 提出让软件变成 agent-native，配套 CLI-Hub 支持 pip install cli-anything-hub 后执行 cli-hub install <name>，浏览、安装和管理社区构建的 CLI。",
+        "why": "把已有软件包装成 agent 可调用的 CLI，是当前 agent 落地中最轻的一层改造。",
+        "tag": "开源/Agent"
+      }
+    },
+    {
+      "title": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.5745,
+      "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary\n/last30days\nEnglish | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский\nAn AI agent-led search engine scored by upvotes, likes, and real money - not editors.\nThis README tracks the current v4 pipeline.",
+      "authors": [],
+      "analysis": {
+        "what": "一个 agent skill，跨 Reddit、X、YouTube、HN、Polymarket 与网页检索话题并合成有出处的摘要；README 称排序依据是 upvotes、likes 与真实资金而非编辑，当前为 v4 pipeline。",
+        "why": "用社区投票和预测市场资金做信息排序，是搜索类 skill 的一种明确取舍。",
+        "tag": "工具/信息检索"
+      }
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-11-28T17:45:40+00:00",
+      "points": 0,
+      "score": 1.8511,
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive.",
+      "authors": [],
+      "analysis": {
+        "what": "文章指出，2026 年下半年发布的前沿 LLM 在视觉推理与创意设计上明显强于前代，直接让这些文本输出模型生成 2D 图像甚至 3D 模型，往往能得到可用、有时审美不错的结果。",
+        "why": "若这一观察成立，图像产出可走代码与文本模型，不必依赖专用图像模型。",
+        "tag": "观点/多模态"
+      }
+    },
+    {
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-11-28T06:28:23+00:00",
+      "points": 0,
+      "score": 0.9145,
+      "summary": "Release: datasette-charts-pie 0.1a0\nI don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!\nHere are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose .\nTags: datasette-charts , datasette , visualization",
+      "authors": [],
+      "analysis": {
+        "what": "datasette-charts 插件 0.1a0：作者本不喜欢饼图、环形图才没放进主插件，这次为测试新增图表类型的能力而做，提供 Pie、Donut、Sunburst、Rose 的 Datasette Lite demo。",
+        "why": "想看 datasette 插件如何扩展图表类型，这是一个小而完整的样例。",
+        "tag": "工具/可视化"
+      }
+    },
+    {
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "url": "https://www.qbitai.com/2026/11/513535.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-11-28T14:12:50+00:00",
+      "points": 0,
+      "score": 1.3219,
+      "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了\nhenry发自 凹非寺",
+      "authors": [],
+      "analysis": {
+        "what": "报道称，用 8192 张昇腾卡训出 285B 参数大模型，权重开源，并公开 32 页训练手册。",
+        "why": "国产芯片训练千亿级模型的配置与流程被摊开，可对照查看复现细节。",
+        "tag": "开源/训练"
+      }
+    },
+    {
+      "title": "200亿美元…史上最贵AI自媒体",
+      "url": "https://www.qbitai.com/2026/11/513577.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-11-28T14:38:56+00:00",
+      "points": 0,
+      "score": 1.2828,
+      "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+      "authors": [],
+      "analysis": {
+        "what": "文章以“史上最贵 AI 自媒体”为题，称这可能是有史以来 ROI 最高的个人博客，标题中的数字为 200 亿美元。",
+        "why": "该主题结合个人内容账号与巨额投入，但摘要仅一句，具体交易细节需读原文。",
+        "tag": "商业/内容"
+      }
+    },
+    {
+      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+      "url": "https://www.qbitai.com/2026/11/513507.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-11-28T12:53:02+00:00",
+      "points": 0,
+      "score": 1.2427,
+      "summary": "这还只是热身",
+      "authors": [],
+      "analysis": {
+        "what": "标题称 xAI 联创张国栋、戴自航创业做“互联网时光机”，90 天完成；摘要只写“这还只是热身”，未交代产品形态与细节。",
+        "why": "xAI 背景的人出来做新产品，值得关注其方向是否与模型能力直接相关。",
+        "tag": "人物动向"
+      }
+    },
+    {
+      "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
+      "url": "https://www.qbitai.com/2026/11/513463.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-11-28T12:25:48+00:00",
+      "points": 0,
+      "score": 1.1375,
+      "summary": "为了证明黎曼猜想，他已经准备了十几年",
+      "authors": [],
+      "analysis": {
+        "what": "一名 90 后数学家称用 Claude 辅助证明黎曼猜想，并表示为该问题已准备十几年；条目称其收到致命威胁。",
+        "why": "模型参与数学证明的说法需谨慎看待，安全威胁部分也值得跟进来源。",
+        "tag": "安全/数学"
+      }
+    },
+    {
+      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+      "url": "https://www.qbitai.com/2026/11/513428.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-11-28T05:54:46+00:00",
+      "points": 0,
+      "score": 1.094,
+      "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？\nhenry发自 凹非寺",
+      "authors": [],
+      "analysis": {
+        "what": "卡帕西用 Claude 做出“美国版《文明》”式即时交互工具，网友把它玩成全球接力；摘要提出这类现做工具能否做知识付费。",
+        "why": "用大模型临时生成可玩交互程序，是检验模型代码与迭代能力的直观样例。",
+        "tag": "工具/实验"
+      }
+    },
+    {
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "url": "https://www.qbitai.com/2026/11/513555.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-11-28T14:29:15+00:00",
+      "points": 0,
+      "score": 0.984,
+      "summary": "这两天转投Gemini的有福了！",
+      "authors": [],
+      "analysis": {
+        "what": "谷歌的 Tibo 分享了 Gemini 4 Neon 的内部使用方式，第一步是删光旧规则；摘要称这两天转投 Gemini 的用户有福。",
+        "why": "官方人士给出的上手顺序，对从其他模型迁移过来的用户有参考价值。",
+        "tag": "工具/实践"
+      }
+    },
+    {
+      "title": "magpie 反代 Agent 顾虑",
+      "url": "https://www.v2ex.com/t/1260657#reply5",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-11-29T00:48:00+00:00",
+      "points": 0,
+      "score": 1.2809,
+      "summary": "看群友都在用 magpie 做反代，会不会被 Claude 封号？\n之前有使用过一个开源的(忘记叫什么了)反代过 Codex，之后账号就被降智了，不知道是不是和反代有关。",
+      "authors": [
+        "elderhan"
+      ],
+      "analysis": {
+        "what": "作者看到群友用 magpie 做反代，担心引起 Claude 封号；他此前用某开源工具反代 Codex 后账号出现“降智”，不确定是否相关。",
+        "why": "反代是否触发风控没有官方结论，作者的遭遇只能算个例，不宜当因果。",
+        "tag": "账号风险"
+      }
+    },
+    {
+      "title": "记一次 Google IP 送中和恢复经历",
+      "url": "https://www.v2ex.com/t/1260674#reply1",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-11-29T02:51:58+00:00",
+      "points": 0,
+      "score": 1.0405,
+      "summary": "购买了家宽，使用了很久，从上周开始就感觉不对劲，表现为\nGoogle 搜索不再有 Gemini 自动的 AI 总结\n搜索自动跳转到 hk\n搜索了一下相关经历和帖子，发现满足 IP 送中特征，Youtube Premium 业已被屏蔽\n自查了一圈可能造成定位泄露的地方，原来是 Safari 给 Google 系网站的定位权限没有关闭，因为本人早已切换到 Chrome，Safari 只有偶尔使用，故在一开始把它遗漏了\n恢复过程\n再次全面排查并修复可能造成定位泄露的地方\n使用已 root 的 Pixel 手机开启全局虚拟定位，打开 Pixel 上的 Chrome 挂相同 IP 使用 Google 搜索，开启精准定位，可以观察到搜索页面最下已经切换到 IP 所在地\n坚持每天使用 Pixel 手机搜索 2-3 次，一周以后其他同 IP 的设备 Google 搜索恢复，不再送中，复查 Youtube Premium 已经恢复正常\n全程不需要…",
+      "authors": [
+        "Zhuzhuchenyan"
+      ],
+      "analysis": {
+        "what": "作者家宽 IP 出现 Google 送中、搜索跳转 hk、YouTube Premium 被封，排查发现是 Safari 定位权限未关；用已 root 的 Pixel 虚拟定位并每天搜索两三次，一周后恢复。",
+        "why": "定位权限泄露可影响 IP 归属判定，这份排查与恢复步骤可作参考。",
+        "tag": "网络/排障"
+      }
+    },
+    {
+      "title": "Claude Persona 身份验证失败？整理一份常见问题排查指南",
+      "url": "https://www.v2ex.com/t/1260679#reply1",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-11-29T03:09:06+00:00",
+      "points": 0,
+      "score": 0.9645,
+      "summary": "最近有一些 Claude 用户遇到 Persona 身份验证问题，包括页面加载异常、证件照片识别失败、浏览器无法调用摄像头、验证状态迟迟没有更新等情况。\n整理了一些常见排查经验\n检查证件是否为本人持有的有效实体证件。\n确认证件照片清晰、没有反光。\n检查浏览器摄像头权限。\n确保网络和浏览器环境稳定。\n多次失败后，通过 Anthropic 官方支持渠道申诉。\n目前提供一对一流程指导和技术问题排查。\n服务范围\nPersona 页面问题排查\n浏览器及设备兼容性检查\n身份验证流程指导\n官方申诉材料整理\n仅面向符合 Anthropic 支持地区及使用政策的用户。用户本人完成身份验证，不接触证件原件、自拍及账号密码。\n韩区 KYC 认证在线服务，¥120 起，99%成功率，老板放心拍～\n说明一下：目前只接韩区 KYC 认证，KYC 认证本身不区分地区，所以不用反复问地区，先私聊确认需求和版本即可。",
+      "authors": [
+        "zhtop"
+      ],
+      "analysis": {
+        "what": "作者整理 Claude Persona 身份验证失败排查：证件本人持有且清晰无返光、浏览器摄像头权限、网络稳定、多次失败走官方申诉；文末推销韩区 KYC 代办，¥120 起。",
+        "why": "排查清单本身有用，但代办服务涉及账号与证件，需自行判断合规风险。",
+        "tag": "安全/合规"
+      }
+    },
+    {
+      "title": "开源大模型为什么不发起对话记录共享活动?",
+      "url": "https://www.v2ex.com/t/1260593#reply10",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-11-28T09:47:46+00:00",
+      "points": 0,
+      "score": 0.8117,
+      "summary": "现在完全是为爱发电.我们部署了一套本地大模型,心怀感激,希望开源大模型有更好的发展...唯一能贡献的就是官网充点 api..如果能够发起一个自愿上传记录的活动,估计不需要蒸馏也能对语料有很大的帮助",
+      "authors": [
+        "huntai520"
+      ],
+      "analysis": {
+        "what": "作者部署了本地开源大模型，希望以自愿上传对话记录的方式补充语料，认为即使不做蒸馏也能对开源模型有帮助，并称愿在官网充值 API 支持。",
+        "why": "用户对话数据能否自愿共享、如何脱敏，是开源语料来源的现实问题。",
+        "tag": "开源/数据"
+      }
+    }
+  ]
+}

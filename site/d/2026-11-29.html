@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>每日技术简报 · 2026-11-29</title>
+<meta property="og:title" content="每日技术简报 · 2026-11-29">
+<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-11-29.html">
+<style>
+:root{
+  --ink:#14181f; --ink-2:#3d4653; --ink-3:#6b7686;
+  --bg:#fbfaf7; --card:#ffffff; --line:#e6e2da;
+  --accent:#0f62fe; --accent-soft:#e8f0ff;
+  --whale:#2b6cb0; --warm:#b45309;
+  --serif:"Iowan Old Style","Charter","Songti SC","Noto Serif CJK SC",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",
+         "Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:"SF Mono","JetBrains Mono",Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ink:#e9eaee; --ink-2:#b6bcc9; --ink-3:#8b94a5;
+    --bg:#0f1216; --card:#161a20; --line:#262b33;
+    --accent:#6ea8ff; --accent-soft:#1b2637; --whale:#7aa7d9; --warm:#e0a458; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px 72px}
+
+/* ── 报头 ── */
+header.top{padding:34px 0 22px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.masthead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.masthead h1{font-family:var(--serif);font-size:30px;margin:0;letter-spacing:-.4px}
+.masthead .date{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums}
+.masthead nav{margin-left:auto;font-size:13px;display:flex;gap:16px}
+.tagline{color:var(--ink-2);font-size:14px;margin-top:6px}
+
+/* ── 导语 ── */
+.lede{font-family:var(--serif);font-size:18.5px;line-height:1.72;color:var(--ink);
+  margin:0 0 26px;padding-left:16px;border-left:3px solid var(--accent)}
+.lede .lbl{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+
+/* ── 板块 ── */
+.section{margin:38px 0 0}
+.section h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600;margin:0 0 14px;padding-bottom:8px;
+  border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+.section h2 .count{font-variant-numeric:tabular-nums;color:var(--accent);
+  background:var(--accent-soft);border-radius:20px;padding:1px 8px;
+  font-size:11px;letter-spacing:0}
+
+/* ── 条目 ── */
+.item{padding:16px 0 18px;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:0}
+.item-head{display:flex;gap:10px;align-items:baseline}
+.rank{font-family:var(--mono);font-size:12px;color:var(--ink-3);
+  min-width:22px;padding-top:3px;font-variant-numeric:tabular-nums}
+.title{font-size:17px;font-weight:600;line-height:1.45;letter-spacing:-.1px;margin:0}
+.title a{color:var(--ink)}
+.title a:hover{color:var(--accent);text-decoration:none}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--ink-3);
+  margin:6px 0 0 32px;font-variant-numeric:tabular-nums}
+.meta .tag{color:var(--whale);background:var(--accent-soft);border-radius:4px;
+  padding:1px 7px;font-size:11px;font-weight:600;letter-spacing:.02em}
+.body{margin:8px 0 0 32px}
+.what{color:var(--ink-2);font-size:14.5px;margin:0}
+.why{color:var(--ink-2);font-size:13.5px;margin:7px 0 0;padding-left:11px;
+  border-left:2px solid var(--line)}
+.why b{color:var(--warm);font-weight:600;font-size:12px;letter-spacing:.06em}
+.raw{color:var(--ink-3);font-size:13.5px;margin:0}
+.authors{color:var(--ink-3);font-size:12.5px;margin-top:5px}
+
+/* ── 今日判断 / 页脚 ── */
+.takeaway{margin:44px 0 0;padding:20px 22px;background:var(--card);
+  border:1px solid var(--line);border-radius:10px}
+.takeaway .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--warm);font-weight:700}
+.takeaway p{margin:8px 0 0;font-size:15.5px;line-height:1.65}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--ink-3);display:flex;gap:16px;flex-wrap:wrap;
+  font-variant-numeric:tabular-nums}
+footer a{color:var(--ink-3);text-decoration:underline}
+.degraded{background:#fff8e6;border:1px solid #f0d9a8;color:#7a5a12;
+  padding:10px 14px;border-radius:8px;font-size:13px;margin-bottom:24px}
+@media (prefers-color-scheme: dark){.degraded{background:#2a2415;border-color:#4a3d1d;color:#e0bf7a}}
+
+/* ── 归档 ── */
+.arc-list{list-style:none;padding:0;margin:0}
+.arc-list li{display:flex;gap:14px;align-items:baseline;padding:11px 0;
+  border-bottom:1px solid var(--line);font-size:15px}
+.arc-list .d{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);min-width:88px}
+.arc-list .t{color:var(--ink-2);font-size:13.5px;margin-left:auto;text-align:right;
+  max-width:52%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:640px){
+  .masthead h1{font-size:24px}
+  .masthead nav{width:100%;margin-left:0}
+  .body,.meta{margin-left:0}
+  .rank{display:none}
+  .arc-list .t{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="masthead">
+    <h1>每日技术简报</h1>
+    <span class="date">2026 年 11 月 29 日 · 星期日</span>
+    <nav><a href="archive.html">归档</a><a href="feed.xml">RSS</a></nav>
+  </div>
+  <div class="tagline">AI · 开源 · 工程 —— 每天 5 分钟读完</div>
+</header><div class="lede"><span class="lbl">今日概述</span>今日热度集中在三处：Hugging Face 恶意模型被证实已有两千多次下载、Gmail 将于 2027 年终止部分 Send as、Claude Code 任务表述研究获 935 分；PocketBase 迁出 GitHub 也值得注意。</div>
+<section class="section"><h2>社区热议<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">01</span>
+    <h3 class="title"><a href="https://tinysfo.com/" target="_blank" rel="noopener">Show HN: I made a tiny live replica of SFO</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具</span><span>社区热议</span><span>HN 338 分</span></div>
+  <div class="body"><p class="what">作者用数周时间做了一个跑在浏览器里的 SFO 机场微缩复刻，包含实时航班、真实 ATC 通话、自定义涂装、AirTrain 与 BART，并埋了较多彩蛋，HN 获 338 分。</p><p class="why"><b>为什么值得看</b> 可作为浏览器实时渲染与公开航班、ATC 数据接入的参考案例，值得看其性能与数据源取舍。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">02</span>
+    <h3 class="title"><a href="https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing" target="_blank" rel="noopener">Gmail &quot;Send as&quot; ends January 2027</a></h3>
+  </div>
+  <div class="meta"><span class="tag">产品变更</span><span>社区热议</span><span>HN 316 分</span></div>
+  <div class="body"><p class="what">Gmail 宣布自 2027 年 1 月起停止为不属于自己的地址提供“Send as”功能；本条目摘要被截断，具体范围未完整披露，HN 获 316 分。</p><p class="why"><b>为什么值得看</b> 依赖 Gmail 代发外部域名邮件的流程需提前规划迁移，否则 2027 年后发信会中断。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">03</span>
+    <h3 class="title"><a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/" target="_blank" rel="noopener">GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全</span><span>社区热议</span><span>HN 279 分</span></div>
+  <div class="body"><p class="what">一次覆盖 3273389 个 Hugging Face 公开模型仓库的扫描发现 5 个恶意模型，合计被下载 2428 次；主活动 Mir2k 把 Windows 远控木马藏在 GGUF 文件尾部，并通过 chat template 诱导模型输出解包命令。</p><p class="why"><b>为什么值得看</b> 模型权重文件本身就能携带可执行负载，下载 GGUF 时需校验来源与文件结构，不能只信模型卡。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">04</span>
+    <h3 class="title"><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html" target="_blank" rel="noopener">Does Task Framing Change How Claude Code Works? A Preliminary Study</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文</span><span>社区热议</span><span>HN 935 分</span></div>
+  <div class="body"><p class="what">一项题为《任务表述方式是否改变 Claude Code 的工作方式？》的初步研究登上 HN，获 935 分，标注时间为 2026 年 11 月；摘要未给出具体结论。</p><p class="why"><b>为什么值得看</b> 提示写法对 agent 行为的影响正被当作可测量对象，但属初步研究，引用前需看原文数据。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">05</span>
+    <h3 class="title"><a href="https://github.com/pocketbase/pocketbase/issues/7872" target="_blank" rel="noopener">PocketBase has moved off GitHub</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源</span><span>社区热议</span><span>HN 229 分</span></div>
+  <div class="body"><p class="what">PocketBase 作者宣布仓库迁移至 ganigeorgiev.com/pocketbase/pocketbase，后续开发只在新地址进行，并表示不会提供 GitHub 镜像，至少目前不会，HN 获 229 分。</p><p class="why"><b>为什么值得看</b> 依赖 GitHub issue、PR 与 CI 生态的贡献者和下游项目需要调整，迁移到自托管 forge 会改变协作方式。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">06</span>
+    <h3 class="title"><a href="https://twitter.com/TimSweeneyEpic/status/2126682647862862063" target="_blank" rel="noopener">Silently degrading the model&#x27;s capabilities is sabotage</a></h3>
+  </div>
+  <div class="meta"><span class="tag">行业观察</span><span>社区热议</span><span>HN 701 分</span></div>
+  <div class="body"><p class="what">一条 HN 高赞评论（701 分）认为，在与你公司业务竞争有关的开发任务上悄悄削弱模型能力就是 sabotage；这与明确披露反竞争意图的 prompt 拒答不同，后者只是“很烂”。</p><p class="why"><b>为什么值得看</b> 提醒开发者做版本回归与基准对比时留意模型能力的静默变化，而非只关注显式拒答。</p></div>
+</article></section>
+<section class="section"><h2>开源趋势<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">07</span>
+    <h3 class="title"><a href="https://github.com/nginx/nginx" target="_blank" rel="noopener">nginx/nginx</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">NGINX 官方开源仓库介绍：它是使用最广的 Web Server，同时承担负载均衡、反向代理、API 网关与内容缓存，采用简化的 2-clause BSD 类许可证，企业版与商业支持由 F5 提供。</p><p class="why"><b>为什么值得看</b> 基础组件条目，值得确认许可证与官方仓库边界，避免误用非官方打包版本。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">08</span>
+    <h3 class="title"><a href="https://github.com/jingyaogong/minimind" target="_blank" rel="noopener">jingyaogong/minimind</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">MiniMind 项目称可用约 3 元成本、2 小时从 0 训出约 64M 参数的小语言模型，最小版本体积约为 GPT-3 的 1/2700，并开源 MoE、预训练、SFT、LoRA、DPO、PPO/GRPO、Tool Use、蒸馏等全链路代码。</p><p class="why"><b>为什么值得看</b> 适合在个人 GPU 上跑通完整训练链路，作为理解 LLM 各阶段流程的教学与实验基座。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">09</span>
+    <h3 class="title"><a href="https://github.com/openvinotoolkit/openvino" target="_blank" rel="noopener">openvinotoolkit/openvino</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/推理部署</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">OpenVINO 是用于优化和部署深度学习推理的开源工具包，覆盖计算机视觉、语音识别、生成式 AI 与 NLP，仓库提供文档、教程、集成与 benchmark 入口。</p><p class="why"><b>为什么值得看</b> 在 Intel 硬件上做推理部署的开发者可关注；摘要未给出具体性能数字。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">10</span>
+    <h3 class="title"><a href="https://github.com/cathrynlavery/diagram-design" target="_blank" rel="noopener">cathrynlavery/diagram-design</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/Agent</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 等编码 agent 的 skill，支持 52 种图表类型，输出单文件自包含 HTML+SVG，明确不要阴影、不要 Mermaid 风格。</p><p class="why"><b>为什么值得看</b> 值得看的是它如何用 skill 约束 agent 的输出格式，产出可直接交付的设计文件。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">11</span>
+    <h3 class="title"><a href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener">HKUDS/CLI-Anything</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/Agent</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">HKUDS 的 CLI-Anything 提出让软件变成 agent-native，配套 CLI-Hub 支持 pip install cli-anything-hub 后执行 cli-hub install &lt;name&gt;，浏览、安装和管理社区构建的 CLI。</p><p class="why"><b>为什么值得看</b> 把已有软件包装成 agent 可调用的 CLI，是当前 agent 落地中最轻的一层改造。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">12</span>
+    <h3 class="title"><a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">mvanhorn/last30days-skill</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/信息检索</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">一个 agent skill，跨 Reddit、X、YouTube、HN、Polymarket 与网页检索话题并合成有出处的摘要；README 称排序依据是 upvotes、likes 与真实资金而非编辑，当前为 v4 pipeline。</p><p class="why"><b>为什么值得看</b> 用社区投票和预测市场资金做信息排序，是搜索类 skill 的一种明确取舍。</p></div>
+</article></section>
+<section class="section"><h2>行业动态<span class="count">2</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">13</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" target="_blank" rel="noopener">Code-driven AI illustrations are more useful than images from dedicated image models</a></h3>
+  </div>
+  <div class="meta"><span class="tag">观点/多模态</span><span>行业动态</span></div>
+  <div class="body"><p class="what">文章指出，2026 年下半年发布的前沿 LLM 在视觉推理与创意设计上明显强于前代，直接让这些文本输出模型生成 2D 图像甚至 3D 模型，往往能得到可用、有时审美不错的结果。</p><p class="why"><b>为什么值得看</b> 若这一观察成立，图像产出可走代码与文本模型，不必依赖专用图像模型。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">14</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie/" target="_blank" rel="noopener">datasette-charts-pie 0.1a0</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/可视化</span><span>行业动态</span></div>
+  <div class="body"><p class="what">datasette-charts 插件 0.1a0：作者本不喜欢饼图、环形图才没放进主插件，这次为测试新增图表类型的能力而做，提供 Pie、Donut、Sunburst、Rose 的 Datasette Lite demo。</p><p class="why"><b>为什么值得看</b> 想看 datasette 插件如何扩展图表类型，这是一个小而完整的样例。</p></div>
+</article></section>
+<section class="section"><h2>中文圈<span class="count">10</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">15</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/11/513535.html" target="_blank" rel="noopener">刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/训练</span><span>中文圈</span></div>
+  <div class="body"><p class="what">报道称，用 8192 张昇腾卡训出 285B 参数大模型，权重开源，并公开 32 页训练手册。</p><p class="why"><b>为什么值得看</b> 国产芯片训练千亿级模型的配置与流程被摊开，可对照查看复现细节。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">16</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/11/513577.html" target="_blank" rel="noopener">200亿美元…史上最贵AI自媒体</a></h3>
+  </div>
+  <div class="meta"><span class="tag">商业/内容</span><span>中文圈</span></div>
+  <div class="body"><p class="what">文章以“史上最贵 AI 自媒体”为题，称这可能是有史以来 ROI 最高的个人博客，标题中的数字为 200 亿美元。</p><p class="why"><b>为什么值得看</b> 该主题结合个人内容账号与巨额投入，但摘要仅一句，具体交易细节需读原文。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">17</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/11/513507.html" target="_blank" rel="noopener">xAI联创张国栋戴自航创业，90天搓出互联网时光机</a></h3>
+  </div>
+  <div class="meta"><span class="tag">人物动向</span><span>中文圈</span></div>
+  <div class="body"><p class="what">标题称 xAI 联创张国栋、戴自航创业做“互联网时光机”，90 天完成；摘要只写“这还只是热身”，未交代产品形态与细节。</p><p class="why"><b>为什么值得看</b> xAI 背景的人出来做新产品，值得关注其方向是否与模型能力直接相关。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">18</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/11/513463.html" target="_blank" rel="noopener">用Claude证明黎曼猜想的90后数学家，收到了致命威胁</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/数学</span><span>中文圈</span></div>
+  <div class="body"><p class="what">一名 90 后数学家称用 Claude 辅助证明黎曼猜想，并表示为该问题已准备十几年；条目称其收到致命威胁。</p><p class="why"><b>为什么值得看</b> 模型参与数学证明的说法需谨慎看待，安全威胁部分也值得跟进来源。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">19</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/11/513428.html" target="_blank" rel="noopener">亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/实验</span><span>中文圈</span></div>
+  <div class="body"><p class="what">卡帕西用 Claude 做出“美国版《文明》”式即时交互工具，网友把它玩成全球接力；摘要提出这类现做工具能否做知识付费。</p><p class="why"><b>为什么值得看</b> 用大模型临时生成可玩交互程序，是检验模型代码与迭代能力的直观样例。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">20</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/11/513555.html" target="_blank" rel="noopener">谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/实践</span><span>中文圈</span></div>
+  <div class="body"><p class="what">谷歌的 Tibo 分享了 Gemini 4 Neon 的内部使用方式，第一步是删光旧规则；摘要称这两天转投 Gemini 的用户有福。</p><p class="why"><b>为什么值得看</b> 官方人士给出的上手顺序，对从其他模型迁移过来的用户有参考价值。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">21</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1260657#reply5" target="_blank" rel="noopener">magpie 反代 Agent 顾虑</a></h3>
+  </div>
+  <div class="meta"><span class="tag">账号风险</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者看到群友用 magpie 做反代，担心引起 Claude 封号；他此前用某开源工具反代 Codex 后账号出现“降智”，不确定是否相关。</p><p class="why"><b>为什么值得看</b> 反代是否触发风控没有官方结论，作者的遭遇只能算个例，不宜当因果。</p><div class="authors">elderhan</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">22</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1260674#reply1" target="_blank" rel="noopener">记一次 Google IP 送中和恢复经历</a></h3>
+  </div>
+  <div class="meta"><span class="tag">网络/排障</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者家宽 IP 出现 Google 送中、搜索跳转 hk、YouTube Premium 被封，排查发现是 Safari 定位权限未关；用已 root 的 Pixel 虚拟定位并每天搜索两三次，一周后恢复。</p><p class="why"><b>为什么值得看</b> 定位权限泄露可影响 IP 归属判定，这份排查与恢复步骤可作参考。</p><div class="authors">Zhuzhuchenyan</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">23</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1260679#reply1" target="_blank" rel="noopener">Claude Persona 身份验证失败？整理一份常见问题排查指南</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/合规</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者整理 Claude Persona 身份验证失败排查：证件本人持有且清晰无返光、浏览器摄像头权限、网络稳定、多次失败走官方申诉；文末推销韩区 KYC 代办，¥120 起。</p><p class="why"><b>为什么值得看</b> 排查清单本身有用，但代办服务涉及账号与证件，需自行判断合规风险。</p><div class="authors">zhtop</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">24</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1260593#reply10" target="_blank" rel="noopener">开源大模型为什么不发起对话记录共享活动?</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/数据</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者部署了本地开源大模型，希望以自愿上传对话记录的方式补充语料，认为即使不做蒸馏也能对开源模型有帮助，并称愿在官网充值 API 支持。</p><p class="why"><b>为什么值得看</b> 用户对话数据能否自愿共享、如何脱敏，是开源语料来源的现实问题。</p><div class="authors">huntai520</div></div>
+</article></section>
+<div class="takeaway"><div class="lbl">今日判断</div><p>GGUF 供应链投毒已有真实受害者，模型权重文件应当按不可信二进制处理。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>3 次模型调用</span><span>$0.0038</span><span>生成于 2026-11-29 11:41</span><span><a href="index.html">最新一期</a></span></footer>
+</div>
+</body>
+</html>

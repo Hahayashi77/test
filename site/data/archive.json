@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "date": "2026-11-29",
+      "lede": "今日热度集中在三处：Hugging Face 恶意模型被证实已有两千多次下载、Gmail 将于 2027 年终止部分 Send as、Claude Code 任务表述研究获 935 分；PocketBase 迁出 GitHub 也值得注意。",
+      "takeaway": "GGUF 供应链投毒已有真实受害者，模型权重文件应当按不可信二进制处理。",
+      "count": 24
+    },
+    {
       "date": "2026-11-27",
       "lede": "今日热议集中在「谁掌握入口与成本」：Google 把 Workspace 接入收进自家 MCP，硬盘价格两年翻倍，而自托管与小模型训练成本反而在下降。",
       "takeaway": "Google 2027 年 MCP 强制条款最该提前评估，它决定你的 agent 能做什么、不能做什么。",

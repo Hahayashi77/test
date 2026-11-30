@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "date": "2026-11-30",
+      "lede": "今日两类压力并存：合规与安全成本压向小团队，NIS2 让一个 1 欧元邮箱无法上架，近 20 亿凭证在裸库泄露；工具仍在简化，个人 GPU 两小时可训 64M 模型。",
+      "takeaway": "最该深挖两条安全条目：20 亿凭证泄露的 token 风险与 Anthropic 的 lattice 密码分析进展。",
+      "count": 24
+    },
+    {
       "date": "2026-11-29",
       "lede": "今日热度集中在三处：Hugging Face 恶意模型被证实已有两千多次下载、Gmail 将于 2027 年终止部分 Send as、Claude Code 任务表述研究获 935 分；PocketBase 迁出 GitHub 也值得注意。",
       "takeaway": "GGUF 供应链投毒已有真实受害者，模型权重文件应当按不可信二进制处理。",

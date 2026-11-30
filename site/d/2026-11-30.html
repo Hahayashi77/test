@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>每日技术简报 · 2026-11-30</title>
+<meta property="og:title" content="每日技术简报 · 2026-11-30">
+<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-11-30.html">
+<style>
+:root{
+  --ink:#14181f; --ink-2:#3d4653; --ink-3:#6b7686;
+  --bg:#fbfaf7; --card:#ffffff; --line:#e6e2da;
+  --accent:#0f62fe; --accent-soft:#e8f0ff;
+  --whale:#2b6cb0; --warm:#b45309;
+  --serif:"Iowan Old Style","Charter","Songti SC","Noto Serif CJK SC",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",
+         "Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:"SF Mono","JetBrains Mono",Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ink:#e9eaee; --ink-2:#b6bcc9; --ink-3:#8b94a5;
+    --bg:#0f1216; --card:#161a20; --line:#262b33;
+    --accent:#6ea8ff; --accent-soft:#1b2637; --whale:#7aa7d9; --warm:#e0a458; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px 72px}
+
+/* ── 报头 ── */
+header.top{padding:34px 0 22px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.masthead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.masthead h1{font-family:var(--serif);font-size:30px;margin:0;letter-spacing:-.4px}
+.masthead .date{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums}
+.masthead nav{margin-left:auto;font-size:13px;display:flex;gap:16px}
+.tagline{color:var(--ink-2);font-size:14px;margin-top:6px}
+
+/* ── 导语 ── */
+.lede{font-family:var(--serif);font-size:18.5px;line-height:1.72;color:var(--ink);
+  margin:0 0 26px;padding-left:16px;border-left:3px solid var(--accent)}
+.lede .lbl{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+
+/* ── 板块 ── */
+.section{margin:38px 0 0}
+.section h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600;margin:0 0 14px;padding-bottom:8px;
+  border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+.section h2 .count{font-variant-numeric:tabular-nums;color:var(--accent);
+  background:var(--accent-soft);border-radius:20px;padding:1px 8px;
+  font-size:11px;letter-spacing:0}
+
+/* ── 条目 ── */
+.item{padding:16px 0 18px;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:0}
+.item-head{display:flex;gap:10px;align-items:baseline}
+.rank{font-family:var(--mono);font-size:12px;color:var(--ink-3);
+  min-width:22px;padding-top:3px;font-variant-numeric:tabular-nums}
+.title{font-size:17px;font-weight:600;line-height:1.45;letter-spacing:-.1px;margin:0}
+.title a{color:var(--ink)}
+.title a:hover{color:var(--accent);text-decoration:none}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--ink-3);
+  margin:6px 0 0 32px;font-variant-numeric:tabular-nums}
+.meta .tag{color:var(--whale);background:var(--accent-soft);border-radius:4px;
+  padding:1px 7px;font-size:11px;font-weight:600;letter-spacing:.02em}
+.body{margin:8px 0 0 32px}
+.what{color:var(--ink-2);font-size:14.5px;margin:0}
+.why{color:var(--ink-2);font-size:13.5px;margin:7px 0 0;padding-left:11px;
+  border-left:2px solid var(--line)}
+.why b{color:var(--warm);font-weight:600;font-size:12px;letter-spacing:.06em}
+.raw{color:var(--ink-3);font-size:13.5px;margin:0}
+.authors{color:var(--ink-3);font-size:12.5px;margin-top:5px}
+
+/* ── 今日判断 / 页脚 ── */
+.takeaway{margin:44px 0 0;padding:20px 22px;background:var(--card);
+  border:1px solid var(--line);border-radius:10px}
+.takeaway .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--warm);font-weight:700}
+.takeaway p{margin:8px 0 0;font-size:15.5px;line-height:1.65}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--ink-3);display:flex;gap:16px;flex-wrap:wrap;
+  font-variant-numeric:tabular-nums}
+footer a{color:var(--ink-3);text-decoration:underline}
+.degraded{background:#fff8e6;border:1px solid #f0d9a8;color:#7a5a12;
+  padding:10px 14px;border-radius:8px;font-size:13px;margin-bottom:24px}
+@media (prefers-color-scheme: dark){.degraded{background:#2a2415;border-color:#4a3d1d;color:#e0bf7a}}
+
+/* ── 归档 ── */
+.arc-list{list-style:none;padding:0;margin:0}
+.arc-list li{display:flex;gap:14px;align-items:baseline;padding:11px 0;
+  border-bottom:1px solid var(--line);font-size:15px}
+.arc-list .d{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);min-width:88px}
+.arc-list .t{color:var(--ink-2);font-size:13.5px;margin-left:auto;text-align:right;
+  max-width:52%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:640px){
+  .masthead h1{font-size:24px}
+  .masthead nav{width:100%;margin-left:0}
+  .body,.meta{margin-left:0}
+  .rank{display:none}
+  .arc-list .t{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="masthead">
+    <h1>每日技术简报</h1>
+    <span class="date">2026 年 11 月 30 日 · 星期一</span>
+    <nav><a href="archive.html">归档</a><a href="feed.xml">RSS</a></nav>
+  </div>
+  <div class="tagline">AI · 开源 · 工程 —— 每天 5 分钟读完</div>
+</header><div class="lede"><span class="lbl">今日概述</span>今日两类压力并存：合规与安全成本压向小团队，NIS2 让一个 1 欧元邮箱无法上架，近 20 亿凭证在裸库泄露；工具仍在简化，个人 GPU 两小时可训 64M 模型。</div>
+<section class="section"><h2>社区热议<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">01</span>
+    <h3 class="title"><a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/" target="_blank" rel="noopener">Why I can&#x27;t sell you a €1 email inbox</a></h3>
+  </div>
+  <div class="meta"><span class="tag">合规/商业</span><span>社区热议</span><span>HN 718 分</span></div>
+  <div class="body"><p class="what">作者为 Magic Pages 客户搭建了 1 欧元、完全欧洲托管的邮箱，技术上已跑通，但因 NIS2 要求在 25 个国家分别注册，产品无法销售。</p><p class="why"><b>为什么值得看</b> 合规成本成了个人和小团队做基础设施产品的硬门槛，进入欧洲市场前需先估算注册与申报负担。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">02</span>
+    <h3 class="title"><a href="https://bencane.com/posts/2026-11-25-failover-often/" target="_blank" rel="noopener">If you want failover to work well, use it often</a></h3>
+  </div>
+  <div class="meta"><span class="tag">运维/可靠性</span><span>社区热议</span><span>HN 331 分</span></div>
+  <div class="body"><p class="what">作者主张在日常变更中就常态演练 failover，让长期未走的切换路径在真实故障前暴露失效依赖、容量缺口与运维意外。</p><p class="why"><b>为什么值得看</b> 容灾配置一次不等于可用，只有经常执行才能发现早已悄悄失效的依赖。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">03</span>
+    <h3 class="title"><a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" target="_blank" rel="noopener">Claude and I found a dwarf planet candidate</a></h3>
+  </div>
+  <div class="meta"><span class="tag">AI/科研</span><span>社区热议</span><span>HN 212 分</span></div>
+  <div class="body"><p class="what">作者与 Claude 协作发现一颗矮行星候选体，其规模约排在已知太阳系天体的第 50 位。</p><p class="why"><b>为什么值得看</b> LLM 可作为协作者参与真实科研筛选，但候选体仍需专业观测复核。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">04</span>
+    <h3 class="title"><a href="https://bannedfromgoogle.com/" target="_blank" rel="noopener">Banned from Google?</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/隐私</span><span>社区热议</span><span>HN 361 分</span></div>
+  <div class="body"><p class="what">该页面提供迁出 Gmail、Google 登录、Photos、Drive、密码管理等依赖的分步方案，并区分“已被封禁”与“提前规划”两条路径。</p><p class="why"><b>为什么值得看</b> 把账号封禁当作可提前规划的风险，适合自查对单一账号体系的依赖程度。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">05</span>
+    <h3 class="title"><a href="https://www.expressvpn.com/research/2billion-credentials-exposed" target="_blank" rel="noopener">Nearly 2B credentials exposed in a publicly accessible database</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/泄露</span><span>社区热议</span><span>HN 208 分</span></div>
+  <div class="body"><p class="what">研究员 Jeremiah Fowler 发现一个未加防护的公开数据库，暴露近 20 亿条凭证，包括密码、session token、cookie 与邮箱登录信息。</p><p class="why"><b>为什么值得看</b> session token 与 cookie 泄露可直接绕过密码校验，应检查凭据轮换与密钥存放方式。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">06</span>
+    <h3 class="title"><a href="https://twitter.com/AndrewCurran_/status/2127127873802911864" target="_blank" rel="noopener">Anthropic has made a major breakthrough in theoretical cryptanalysis</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/密码学</span><span>社区热议</span><span>HN 303 分</span></div>
+  <div class="body"><p class="what">Anthropic 在理论密码分析上取得进展，成果于 11 月 17 日在 MIT CSAIL 闭门的 Lattice Frontier Workshop 上向受邀者展示，NIST 后量子标准专家在场。</p><p class="why"><b>为什么值得看</b> lattice 相关密码分析若影响后量子标准假设，做加密迁移的团队需跟进原始材料。</p></div>
+</article></section>
+<section class="section"><h2>开源趋势<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">07</span>
+    <h3 class="title"><a href="https://github.com/nginx/nginx" target="_blank" rel="noopener">nginx/nginx</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/基础设施</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">NGINX 官方开源仓库，涵盖 Web Server、负载均衡、反向代理、API 网关与内容缓存，采用简化 2-clause BSD 类许可证，企业发行版与商业支持由 F5 提供。</p><p class="why"><b>为什么值得看</b> 成熟基础组件且许可证宽松，选型时需分清开源版与 F5 企业发行版的边界。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">08</span>
+    <h3 class="title"><a href="https://github.com/jingyaogong/minimind" target="_blank" rel="noopener">jingyaogong/minimind</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/大模型</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">MiniMind 开源约 64M 参数的超小语言模型，主打 3 元成本、2 小时从 0 训练，并附数据清洗、Pretrain、SFT、LoRA、DPO、PPO/GRPO、Tool Use、Agentic RL 与蒸馏代码。</p><p class="why"><b>为什么值得看</b> 可在单张个人 GPU 上完整跑通训练链路，用于理解各阶段流程而不只是推理。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">09</span>
+    <h3 class="title"><a href="https://github.com/openvinotoolkit/openvino" target="_blank" rel="noopener">openvinotoolkit/openvino</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/推理部署</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">OpenVINO 是用于优化和部署 AI 推理的开源工具包，面向深度学习模型部署，配套文档、博客、教程、集成与基准测试，覆盖计算机视觉、语音识别、NLP 和生成式 AI 的大模型与小模型场景。</p><p class="why"><b>为什么值得看</b> 如果要在自有硬件上部署推理并降低推理成本，这是需要评估的部署层选项。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">10</span>
+    <h3 class="title"><a href="https://github.com/cathrynlavery/diagram-design" target="_blank" rel="noopener">cathrynlavery/diagram-design</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/Agent</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">这是一个面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder、Pi 等编码 agent 的绘图 skill；它提供 52 种图表类型，输出单个自包含的 HTML + SVG 文件，强调无阴影、不走 Mermaid 风格。</p><p class="why"><b>为什么值得看</b> 把图表产出约束成可直接交付的单文件，减少 agent 画图后的样式返工。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">11</span>
+    <h3 class="title"><a href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener">HKUDS/CLI-Anything</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/Agent</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">HKUDS 的 CLI-Anything 提出“让所有软件变成 agent 原生”，配套 CLI-Hub：执行 pip install cli-anything-hub 后，用 cli-hub install &lt;name&gt; 浏览、安装和管理社区构建的 CLI。</p><p class="why"><b>为什么值得看</b> 把软件能力统一暴露成 CLI，是让 agent 复用现成工具的一条低成本路径。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">12</span>
+    <h3 class="title"><a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">mvanhorn/last30days-skill</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/检索</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">这个 agent skill 会跨 Reddit、X、YouTube、HN、Polymarket 与网页检索任一话题，再综合成有依据的摘要；它按点赞、喜欢和真实资金排序，而不是按编辑排序，README 标注当前为 v4 流程。</p><p class="why"><b>为什么值得看</b> 多源检索叠加市场信号排序，适合快速摸底话题，但结论受平台数据影响。</p></div>
+</article></section>
+<section class="section"><h2>行业动态<span class="count">2</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">13</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Nov/29/sqlite-utils/" target="_blank" rel="noopener">sqlite-utils 4.2.2</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/开源</span><span>行业动态</span></div>
+  <div class="body"><p class="what">sqlite-utils 发布 4.2.2，作者称这是一个规模不小的 bugfix 版本，并致谢 Sanidhya Saluja、Caldera、Ilya Khalafi、Syed Ahnaf Raza 等多位贡献者。</p><p class="why"><b>为什么值得看</b> 作为常用 SQLite 工具库的集中修复版本，升级前值得对照它修了什么。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">14</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/" target="_blank" rel="noopener">Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison</a></h3>
+  </div>
+  <div class="meta"><span class="tag">行业/观点</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Simon Willison 第二次做客 Lenny Rachitsky 的播客，节目于 11 月 16 日录制，是 4 月对谈的续篇；两人讨论了过去 12 个月 coding agent 普及给软件工程带来的变化。</p><p class="why"><b>为什么值得看</b> 想了解 coding agent 大规模使用一年后到底改变了什么，这是一份一手复盘。</p></div>
+</article></section>
+<section class="section"><h2>中文圈<span class="count">10</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">15</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/11/513753.html" target="_blank" rel="noopener">无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力</a></h3>
+  </div>
+  <div class="meta"><span class="tag">行业/机器人</span><span>中文圈</span></div>
+  <div class="body"><p class="what">Manifold AI（流形空间）登顶 RoboDojo-Agent 并保持一个月后，团队模型再次取得进展；标题强调“无需 Agent”的路线，以及物理 AI 开始创造生产力。</p><p class="why"><b>为什么值得看</b> 机器人操作榜单上的持续表现和“无需 Agent”提法，值得对比其技术路线差异。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">16</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/11/513789.html" target="_blank" rel="noopener">3年20倍，自动驾驶卡车开始收「复利」</a></h3>
+  </div>
+  <div class="meta"><span class="tag">商业/自动驾驶</span><span>中文圈</span></div>
+  <div class="body"><p class="what">文章把货运自动驾驶称为“原生货运物理 AI”，用“3 年 20 倍”描述其增长，并判断货运自动驾驶正从细分赛道变成各方必争之地。</p><p class="why"><b>为什么值得看</b> 如果这一增速成立，货运是自动驾驶中少见的可规模化场景，值得跟踪其“复利”是否延续。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">17</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/11/513767.html" target="_blank" rel="noopener">o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”</a></h3>
+  </div>
+  <div class="meta"><span class="tag">行业/人才</span><span>中文圈</span></div>
+  <div class="body"><p class="what">被称为“o1之父”的人公开建议优秀学生尽快辍学、直接加入AI实验室，理由是等到毕业再来搞AI就晚了。</p><p class="why"><b>为什么值得看</b> 这是关于入行时间窗口的判断，但原文未给出适用条件和风险说明，不宜直接套用。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">18</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/11/513611.html" target="_blank" rel="noopener">刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全</span><span>中文圈</span></div>
+  <div class="body"><p class="what">A社否认“投毒AI研究”的指控，称Claude有时会犯错；马斯克就此表示亟需反内鬼机制。</p><p class="why"><b>为什么值得看</b> 模型出错与“蓄意破坏”之间的界线，需要可验证的操作记录来澄清。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">19</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/11/513721.html" target="_blank" rel="noopener">腾讯AI赛马：WorkBuddy已立</a></h3>
+  </div>
+  <div class="meta"><span class="tag">商业</span><span>中文圈</span></div>
+  <div class="body"><p class="what">腾讯内部以赛马方式推进AI产品，WorkBuddy这一项目被描述为“已立”，即已在内部赛马中站住位置。</p><p class="why"><b>为什么值得看</b> 大厂多线并行的组织方式，会影响同类AI工具的外部竞争格局。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">20</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/11/513695.html" target="_blank" rel="noopener">“AI股神”167页内部信曝光：A社之外，皆为输家</a></h3>
+  </div>
+  <div class="meta"><span class="tag">商业观点</span><span>中文圈</span></div>
+  <div class="body"><p class="what">一封被称为“AI股神”的167页内部信流出，其核心观点是除A社之外的玩家都算输家。</p><p class="why"><b>为什么值得看</b> 目前只曝光了标题与页数，论据细节未披露，引用其结论前需要找到原文核实。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">21</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1260894#reply0" target="_blank" rel="noopener">想问问大家觉得这个需求存在吗？这个产品成立吗？</a></h3>
+  </div>
+  <div class="meta"><span class="tag">产品想法</span><span>中文圈</span></div>
+  <div class="body"><p class="what">有用户提出“Harness as a service”设想：把自己调好的AI Agent工作环境打包成商品，分发出去供他人订阅、下载。</p><p class="why"><b>为什么值得看</b> 门槛同时存在于环境搭建与分发两端，作者正征询社区这个需求与产品是否成立。</p><div class="authors">liuluxu1989</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">22</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1260851#reply13" target="_blank" rel="noopener">第一次这么直观感受到国内外模型的代差：两天 vs 半小时</a></h3>
+  </div>
+  <div class="meta"><span class="tag">模型对比</span><span>中文圈</span></div>
+  <div class="body"><p class="what">开发者用Gemini Hydrogen半小时写完并测通一个需求，同事此前用GLM和DeepSeek排查了两天。</p><p class="why"><b>为什么值得看</b> 作者认为差距不只在写代码，还在模型是否肯说“不知道”，而非给出貌似合理的死路。</p><div class="authors">solitude23456</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">23</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1260811#reply21" target="_blank" rel="noopener">Google AI Ultra 每周才 3 个 5 小时额度？</a></h3>
+  </div>
+  <div class="meta"><span class="tag">订阅额度</span><span>中文圈</span></div>
+  <div class="body"><p class="what">用户花99.99美元购买Google AI Ultra，发现首个5小时额度用到剩30%时，周额度已掉到78%。</p><p class="why"><b>为什么值得看</b> 按此换算周额度约等于3个5小时窗口，重度用户的订阅成本需要重新估算。</p><div class="authors">mogutouer</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">24</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1260841#reply2" target="_blank" rel="noopener">客户主要在国内，但是 ai 需要连外网，要买啥亚马逊的服务器好？</a></h3>
+  </div>
+  <div class="meta"><span class="tag">基础设施</span><span>中文圈</span></div>
+  <div class="body"><p class="what">接了面向国内用户的项目，但AI需要连外网，提问者想知道亚马逊等云厂商是否有带国内专线的服务器。</p><p class="why"><b>为什么值得看</b> 描述中“连外网”与“用国内AI”并存，选型前得先厘清访问方向。</p><div class="authors">zhiwei3306</div></div>
+</article></section>
+<div class="takeaway"><div class="lbl">今日判断</div><p>最该深挖两条安全条目：20 亿凭证泄露的 token 风险与 Anthropic 的 lattice 密码分析进展。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>3 次模型调用</span><span>$0.0041</span><span>生成于 2026-11-30 12:10</span><span><a href="index.html">最新一期</a></span></footer>
+</div>
+</body>
+</html>

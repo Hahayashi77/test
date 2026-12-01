@@ -1,23 +1,23 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30 12:10",
-  "lede": "今日两类压力并存：合规与安全成本压向小团队，NIS2 让一个 1 欧元邮箱无法上架，近 20 亿凭证在裸库泄露；工具仍在简化，个人 GPU 两小时可训 64M 模型。",
-  "takeaway": "最该深挖两条安全条目：20 亿凭证泄露的 token 风险与 Anthropic 的 lattice 密码分析进展。",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01 19:44",
+  "lede": "今天 HN 热议集中在开源模型的使用方式和成本：Cloudflare 开放抽取模型权重、Hetzner 推出欧盟托管的兼容推理 API、DoorDash 公布降本 98% 的搜索实践，OpenAI 则抛出 AI 安全标准议题。",
+  "takeaway": "推理托管和开放权重正把模型变成廉价基础设施，成本工程比模型能力更值得关注。",
   "degraded": false,
   "usage": {
     "requests": 3,
     "failures": 0,
-    "prompt_tokens": 3390,
-    "completion_tokens": 6027,
-    "cache_hit_tokens": 0,
-    "cost_usd": 0.004125,
+    "prompt_tokens": 3278,
+    "completion_tokens": 5279,
+    "cache_hit_tokens": 512,
+    "cost_usd": 0.003584,
     "peak": false
   },
   "sources": [
     {
       "source": "hn",
       "category": "社区热议",
-      "got": 15,
+      "got": 20,
       "error": null
     },
     {
@@ -59,99 +59,99 @@
   ],
   "items": [
     {
-      "title": "Why I can't sell you a €1 email inbox",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-11-29T18:35:02+00:00",
-      "points": 718,
-      "score": 4.1276,
-      "summary": "For the past few days, I've been building €1, fully European email inboxes for Magic Pages customers. It works. I can't sell it, because NIS2 would make me register it in 25 countries.",
+      "published": "2026-11-30T19:48:01+00:00",
+      "points": 488,
+      "score": 4.1265,
+      "summary": "Source on GitHub\nAI owned by everyone .\nCrowdGPT is building the world's first $0, datacenterless, 100% open AI. Run the app on your computer, and the model gets better.",
       "authors": [],
       "analysis": {
-        "what": "作者为 Magic Pages 客户搭建了 1 欧元、完全欧洲托管的邮箱，技术上已跑通，但因 NIS2 要求在 25 个国家分别注册，产品无法销售。",
-        "why": "合规成本成了个人和小团队做基础设施产品的硬门槛，进入欧洲市场前需先估算注册与申报负担。",
-        "tag": "合规/商业"
+        "what": "CrowdGPT 在 GitHub 开源，宣称要构建首个零成本、不依赖数据中心、100% 开放的 AI：用户在自己电脑上运行应用，模型随之变好，属于众包式协同训练。",
+        "why": "众包训练的思路值得看，但“越用越好”的具体机制、数据质量与隐私处理，摘要里未说明。",
+        "tag": "开源/众包"
       }
     },
     {
-      "title": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "url": "https://blog.cloudflare.com/open-clairic/",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-11-29T17:02:54+00:00",
-      "points": 331,
-      "score": 3.7744,
-      "summary": "Exercise failover during normal changes to expose stale dependencies, capacity gaps, and operational surprises before an emergency demands it.",
+      "published": "2026-12-01T03:08:58+00:00",
+      "points": 182,
+      "score": 3.7393,
+      "summary": "Clairic graduates from preview, while Clairic-flash joins the repertoire on Workers AI. We’re doing an open-weight release for both extraction models.",
       "authors": [],
       "analysis": {
-        "what": "作者主张在日常变更中就常态演练 failover，让长期未走的切换路径在真实故障前暴露失效依赖、容量缺口与运维意外。",
-        "why": "容灾配置一次不等于可用，只有经常执行才能发现早已悄悄失效的依赖。",
-        "tag": "运维/可靠性"
+        "what": "Cloudflare 的 Clairic 从 preview 阶段毕业，轻量版 Clairic-flash 上线 Workers AI，两款 extraction 模型同时以 open-weight 形式发布。",
+        "why": "在边缘平台上运行抽取类模型，意味着文档解析这类任务可以不再外发给第三方 API。",
+        "tag": "开放权重"
       }
     },
     {
-      "title": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-11-29T23:39:37+00:00",
-      "points": 212,
-      "score": 3.7331,
-      "summary": "It's the ~50th largest known object in our entire solar system.",
+      "published": "2026-12-01T08:51:47+00:00",
+      "points": 214,
+      "score": 3.6706,
+      "summary": "Run open AI models like GLM, Kolibri and BGE M3 through an OpenAI-compatible API, hosted by Hetzner in the EU. Transparent prices per token.",
       "authors": [],
       "analysis": {
-        "what": "作者与 Claude 协作发现一颗矮行星候选体，其规模约排在已知太阳系天体的第 50 位。",
-        "why": "LLM 可作为协作者参与真实科研筛选，但候选体仍需专业观测复核。",
-        "tag": "AI/科研"
+        "what": "Hetzner 推出 OpenAI-compatible 推理 API，可调用 GLM、Kolibri、BGE M3 等开放模型，服务托管在欧盟，按 token 明码标价。",
+        "why": "欧洲托管兼容接口，对数据落地和供应商迁移成本敏感的项目，多了一个可选项。",
+        "tag": "推理服务"
       }
     },
     {
-      "title": "Banned from Google?",
-      "url": "https://bannedfromgoogle.com/",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-11-29T23:02:27+00:00",
-      "points": 361,
-      "score": 3.2252,
-      "summary": "Choose whether you have been banned or are planning ahead, then replace Gmail, Google sign-in, Photos, Drive, passwords, and other Google dependencies with clear migration steps.",
+      "published": "2026-11-30T18:49:06+00:00",
+      "points": 264,
+      "score": 3.334,
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
       "authors": [],
       "analysis": {
-        "what": "该页面提供迁出 Gmail、Google 登录、Photos、Drive、密码管理等依赖的分步方案，并区分“已被封禁”与“提前规划”两条路径。",
-        "why": "把账号封禁当作可提前规划的风险，适合自查对单一账号体系的依赖程度。",
-        "tag": "工具/隐私"
+        "what": "OpenAI 提出一套共享 AI 安全标准的起点方案，目标是当 AI 能力提升时，人仍然保持对它的控制权。",
+        "why": "若它变成行业通用标准，会影响模型发布流程与合规评估，值得跟进具体条款。",
+        "tag": "安全/政策"
       }
     },
     {
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-11-29T17:26:09+00:00",
-      "points": 208,
-      "score": 3.0888,
-      "summary": "Nearly 2 billion credentials, including passwords, session tokens, cookies, and email logins, were exposed in an unsecured database discovered by researcher Jeremiah Fowler.",
+      "published": "2026-11-30T18:11:45+00:00",
+      "points": 227,
+      "score": 3.2517,
+      "summary": "",
       "authors": [],
       "analysis": {
-        "what": "研究员 Jeremiah Fowler 发现一个未加防护的公开数据库，暴露近 20 亿条凭证，包括密码、session token、cookie 与邮箱登录信息。",
-        "why": "session token 与 cookie 泄露可直接绕过密码校验，应检查凭据轮换与密钥存放方式。",
-        "tag": "安全/泄露"
+        "what": "DoorDash 称在不损失准确率的前提下，把 LLM 搜索相关成本降低 98%；摘要未给出具体做法与技术细节。",
+        "why": "降本幅度极大，但缺少方法论，只能当作线索，需回原文核对口径。",
+        "tag": "成本优化"
       }
     },
     {
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-11-29T19:54:02+00:00",
-      "points": 303,
-      "score": 3.0226,
-      "summary": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialist…",
+      "published": "2026-11-30T16:45:17+00:00",
+      "points": 322,
+      "score": 3.1077,
+      "summary": "Exploring Pi, OpenCode, Hermes, and OpenClaw.",
       "authors": [],
       "analysis": {
-        "what": "Anthropic 在理论密码分析上取得进展，成果于 11 月 17 日在 MIT CSAIL 闭门的 Lattice Frontier Workshop 上向受邀者展示，NIST 后量子标准专家在场。",
-        "why": "lattice 相关密码分析若影响后量子标准假设，做加密迁移的团队需跟进原始材料。",
-        "tag": "安全/密码学"
+        "what": "一篇可视化指南梳理 agent harness（智能体运行框架），分别介绍 Pi、OpenCode、Hermes 与 OpenClaw 四个项目。",
+        "why": "harness 决定模型如何被调用、工具如何接入，是技术选型时容易忽略的一层。",
+        "tag": "工具/指南"
       }
     },
     {
@@ -165,9 +165,9 @@
       "summary": "The official NGINX Open Source repository.\nNGINX (pronounced \"engine x\" or \"en-jin-eks\") is the world's most popular Web Server, high performance Load Balancer, Reverse Proxy, API Gateway and Content Cache.\nNGINX is free and open source software, distributed under the terms of a simplified 2-clause BSD-like license .\nEnterprise distributions, commercial support and training are available from F5, Inc .\nImportant\nThe…",
       "authors": [],
       "analysis": {
-        "what": "NGINX 官方开源仓库，涵盖 Web Server、负载均衡、反向代理、API 网关与内容缓存，采用简化 2-clause BSD 类许可证，企业发行版与商业支持由 F5 提供。",
-        "why": "成熟基础组件且许可证宽松，选型时需分清开源版与 F5 企业发行版的边界。",
-        "tag": "开源/基础设施"
+        "what": "NGINX 官方开源仓库登上趋势榜：它集 Web Server、负载均衡、反向代理、API Gateway 与内容缓存于一身，采用简化版 2-clause BSD 类许可证，商业支持由 F5 提供。",
+        "why": "老牌基础设施项目仍被大量关注，可作为网关与缓存选型的基线参考。",
+        "tag": "基础设施"
       }
     },
     {
@@ -181,9 +181,9 @@
       "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n\"大道至简\"\n中文 | English\n此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。\nMiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\\frac{1}{2700}$，力求让普通个人 GPU 也能快速完成训练与复现。\n项目同时开源了大模型的极简结构与完整训练链路，覆盖 MoE、数据清洗、预训练（Pretrain）、监督微调（SFT）、LoRA、RLHF（DPO）、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等全过程代码。",
       "authors": [],
       "analysis": {
-        "what": "MiniMind 开源约 64M 参数的超小语言模型，主打 3 元成本、2 小时从 0 训练，并附数据清洗、Pretrain、SFT、LoRA、DPO、PPO/GRPO、Tool Use、Agentic RL 与蒸馏代码。",
-        "why": "可在单张个人 GPU 上完整跑通训练链路，用于理解各阶段流程而不只是推理。",
-        "tag": "开源/大模型"
+        "what": "minimind 开源从 0 训练约 64M 小模型的完整链路，称成本约 3 元、2 小时可复现；代码覆盖数据清洗、Pretrain、SFT、LoRA、DPO、PPO/GRPO、Tool Use、Agentic RL 与蒸馏。",
+        "why": "它把大模型训练全流程压缩到单卡可跑，适合动手理解各阶段，而不是追性能。",
+        "tag": "开源/教学"
       }
     },
     {
@@ -197,8 +197,8 @@
       "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference\nOpen-source software toolkit for optimizing and deploying deep learning models.\nDocumentation • Blog • Key Features • Tutorials • Integrations • Benchmarks • Generative AI\nInference Optimization : Boost deep learning performance in computer vision, automatic speech recognition, generative AI, natural language processing with large and small…",
       "authors": [],
       "analysis": {
-        "what": "OpenVINO 是用于优化和部署 AI 推理的开源工具包，面向深度学习模型部署，配套文档、博客、教程、集成与基准测试，覆盖计算机视觉、语音识别、NLP 和生成式 AI 的大模型与小模型场景。",
-        "why": "如果要在自有硬件上部署推理并降低推理成本，这是需要评估的部署层选项。",
+        "what": "OpenVINO 是开源工具包，用于优化和部署深度学习模型的推理，覆盖计算机视觉、语音识别、生成式 AI 与 NLP，并附带文档、教程、集成与基准测试。",
+        "why": "需要在自家硬件上压低推理成本、做端侧部署的开发者，可以把它作为一条现成的优化路径来评估。",
         "tag": "开源/推理部署"
       }
     },
@@ -213,9 +213,9 @@
       "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\nAn agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.\n52 diagram types. No shadows.",
       "authors": [],
       "analysis": {
-        "what": "这是一个面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder、Pi 等编码 agent 的绘图 skill；它提供 52 种图表类型，输出单个自包含的 HTML + SVG 文件，强调无阴影、不走 Mermaid 风格。",
-        "why": "把图表产出约束成可直接交付的单文件，减少 agent 画图后的样式返工。",
-        "tag": "工具/Agent"
+        "what": "这是一个面向 Claude Code、Codex、GitHub Copilot、Cursor 等编码 agent 的技能，用自包含的单个 HTML+SVG 文件绘制 52 种编辑风格图，明确不用阴影和 Mermaid。",
+        "why": "想给 agent 生成的图表统一品牌风格、又不依赖外部渲染管线的人，可直接复用这套约束。",
+        "tag": "工具/Agent技能"
       }
     },
     {
@@ -229,9 +229,9 @@
       "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\nCLI-Anything: Making ALL Software Agent-Native\nToday's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖.\nCLI-Anything: Bridging the Gap Between AI Agents and the World's Software\n🌐 CLI-Hub : pip install cli-anything-hub then cli-hub install <name> — browse, install, and manage all community-built CLIs.",
       "authors": [],
       "analysis": {
-        "what": "HKUDS 的 CLI-Anything 提出“让所有软件变成 agent 原生”，配套 CLI-Hub：执行 pip install cli-anything-hub 后，用 cli-hub install <name> 浏览、安装和管理社区构建的 CLI。",
-        "why": "把软件能力统一暴露成 CLI，是让 agent 复用现成工具的一条低成本路径。",
-        "tag": "开源/Agent"
+        "what": "香港大学团队提出 CLI-Anything，主张把软件改造成 agent 原生接口；配套 CLI-Hub 可通过 pip 安装，用 cli-hub install <name> 浏览、安装和管理社区构建的 CLI。",
+        "why": "如果 agent 主要靠命令行操作软件，统一的 CLI 分发层会直接影响集成成本与生态碎片化程度。",
+        "tag": "开源/Agent基础设施"
       }
     },
     {
@@ -245,209 +245,226 @@
       "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary\n/last30days\nEnglish | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский\nAn AI agent-led search engine scored by upvotes, likes, and real money - not editors.\nThis README tracks the current v4 pipeline.",
       "authors": [],
       "analysis": {
-        "what": "这个 agent skill 会跨 Reddit、X、YouTube、HN、Polymarket 与网页检索任一话题，再综合成有依据的摘要；它按点赞、喜欢和真实资金排序，而不是按编辑排序，README 标注当前为 v4 流程。",
-        "why": "多源检索叠加市场信号排序，适合快速摸底话题，但结论受平台数据影响。",
-        "tag": "工具/检索"
+        "what": "一个 agent 技能：跨 Reddit、X、YouTube、HN、Polymarket 和网页检索任意话题，再综合成有依据的摘要；README 称其按点赞、喜好和真实资金排序，并跟踪 v4 流程。",
+        "why": "适合需要快速摸清某话题近期讨论与市场预期的场景，但排序权重来自平台信号，结果需自行校验。",
+        "tag": "工具/信息检索"
       }
     },
     {
-      "title": "sqlite-utils 4.2.2",
-      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-      "category": "行业动态",
-      "source": "simonwillison",
-      "published": "2026-11-29T22:28:22+00:00",
+      "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
+      "url": "https://arxiv.org/abs/2611.41883v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-11-30T18:52:13+00:00",
       "points": 0,
-      "score": 1.6112,
-      "summary": "Release: sqlite-utils 4.2.2\nA pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.\nTags: sqlite-utils , sqlite",
-      "authors": [],
-      "analysis": {
-        "what": "sqlite-utils 发布 4.2.2，作者称这是一个规模不小的 bugfix 版本，并致谢 Sanidhya Saluja、Caldera、Ilya Khalafi、Syed Ahnaf Raza 等多位贡献者。",
-        "why": "作为常用 SQLite 工具库的集中修复版本，升级前值得对照它修了什么。",
-        "tag": "工具/开源"
-      }
-    },
-    {
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "category": "行业动态",
-      "source": "simonwillison",
-      "published": "2026-11-29T23:58:09+00:00",
-      "points": 0,
-      "score": 1.5856,
-      "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison\nI made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.\nAt one point Lenny asked me if I think we will continue to need…",
-      "authors": [],
-      "analysis": {
-        "what": "Simon Willison 第二次做客 Lenny Rachitsky 的播客，节目于 11 月 16 日录制，是 4 月对谈的续篇；两人讨论了过去 12 个月 coding agent 普及给软件工程带来的变化。",
-        "why": "想了解 coding agent 大规模使用一年后到底改变了什么，这是一份一手复盘。",
-        "tag": "行业/观点"
-      }
-    },
-    {
-      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
-      "url": "https://www.qbitai.com/2026/11/513753.html",
-      "category": "中文圈",
-      "source": "qbitai",
-      "published": "2026-11-29T14:27:14+00:00",
-      "points": 0,
-      "score": 1.5114,
-      "summary": "量子位|公众号QbitAI\nManifold AI （流形空间） 登顶RoboDojo-Agent并维持一个月后，团队模型再次取得进展",
-      "authors": [],
-      "analysis": {
-        "what": "Manifold AI（流形空间）登顶 RoboDojo-Agent 并保持一个月后，团队模型再次取得进展；标题强调“无需 Agent”的路线，以及物理 AI 开始创造生产力。",
-        "why": "机器人操作榜单上的持续表现和“无需 Agent”提法，值得对比其技术路线差异。",
-        "tag": "行业/机器人"
-      }
-    },
-    {
-      "title": "3年20倍，自动驾驶卡车开始收「复利」",
-      "url": "https://www.qbitai.com/2026/11/513789.html",
-      "category": "中文圈",
-      "source": "qbitai",
-      "published": "2026-11-30T00:41:41+00:00",
-      "points": 0,
-      "score": 1.5006,
-      "summary": "原生货运物理AI\n货运自动驾驶，正在由“细分赛道”变成“兵家必争”。",
-      "authors": [],
-      "analysis": {
-        "what": "文章把货运自动驾驶称为“原生货运物理 AI”，用“3 年 20 倍”描述其增长，并判断货运自动驾驶正从细分赛道变成各方必争之地。",
-        "why": "如果这一增速成立，货运是自动驾驶中少见的可规模化场景，值得跟踪其“复利”是否延续。",
-        "tag": "商业/自动驾驶"
-      }
-    },
-    {
-      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
-      "url": "https://www.qbitai.com/2026/11/513767.html",
-      "category": "中文圈",
-      "source": "qbitai",
-      "published": "2026-11-29T14:27:27+00:00",
-      "points": 0,
-      "score": 1.2677,
-      "summary": "辍学并加入AI实验室\n量子位|公众号QbitAI",
-      "authors": [],
-      "analysis": {
-        "what": "被称为“o1之父”的人公开建议优秀学生尽快辍学、直接加入AI实验室，理由是等到毕业再来搞AI就晚了。",
-        "why": "这是关于入行时间窗口的判断，但原文未给出适用条件和风险说明，不宜直接套用。",
-        "tag": "行业/人才"
-      }
-    },
-    {
-      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
-      "url": "https://www.qbitai.com/2026/11/513611.html",
-      "category": "中文圈",
-      "source": "qbitai",
-      "published": "2026-11-29T03:30:12+00:00",
-      "points": 0,
-      "score": 1.122,
-      "summary": "马斯克：亟需反内鬼机制\nClaude蓄意破坏AI研究？A社回应了。",
-      "authors": [],
-      "analysis": {
-        "what": "A社否认“投毒AI研究”的指控，称Claude有时会犯错；马斯克就此表示亟需反内鬼机制。",
-        "why": "模型出错与“蓄意破坏”之间的界线，需要可验证的操作记录来澄清。",
-        "tag": "安全"
-      }
-    },
-    {
-      "title": "腾讯AI赛马：WorkBuddy已立",
-      "url": "https://www.qbitai.com/2026/11/513721.html",
-      "category": "中文圈",
-      "source": "qbitai",
-      "published": "2026-11-29T06:48:54+00:00",
-      "points": 0,
-      "score": 1.0661,
-      "summary": "",
-      "authors": [],
-      "analysis": {
-        "what": "腾讯内部以赛马方式推进AI产品，WorkBuddy这一项目被描述为“已立”，即已在内部赛马中站住位置。",
-        "why": "大厂多线并行的组织方式，会影响同类AI工具的外部竞争格局。",
-        "tag": "商业"
-      }
-    },
-    {
-      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
-      "url": "https://www.qbitai.com/2026/11/513695.html",
-      "category": "中文圈",
-      "source": "qbitai",
-      "published": "2026-11-29T06:37:47+00:00",
-      "points": 0,
-      "score": 1.0606,
-      "summary": "",
-      "authors": [],
-      "analysis": {
-        "what": "一封被称为“AI股神”的167页内部信流出，其核心观点是除A社之外的玩家都算输家。",
-        "why": "目前只曝光了标题与页数，论据细节未披露，引用其结论前需要找到原文核实。",
-        "tag": "商业观点"
-      }
-    },
-    {
-      "title": "想问问大家觉得这个需求存在吗？这个产品成立吗？",
-      "url": "https://www.v2ex.com/t/1260894#reply0",
-      "category": "中文圈",
-      "source": "v2ex",
-      "published": "2026-11-30T04:04:36+00:00",
-      "points": 0,
-      "score": 1.2539,
-      "summary": "需求背景是这样子的，就是可能对于很多人现在使用 AI 来说，无论是用 Workbuddy 还是用 Codex，它还是有一定的门槛的。\n这个门槛主要在于说他没办法然后去构造一个和 AI Agent 协作的工作环境，然后能让他在这个环境里面然后执行特定的类型的任务的效率和准确度更高。\n但有的人他结合着 AI，他结合自己对于 AI 相关技术的掌握，以及对于业务的理解，他能构造出来这种环境。\n但这种环境做出来之后，它面临一个如何分发的问题，如何分发出去，然后让别人更多，让更多人去使用的问题。\n所以说也就引出来我这个产品的思路，就是 Harness as a service ，就是把自己构造的这个 AI Agent 工作的环境，然后以商品的形式，然后打包，然后分发出去，然后让别人去订阅、下载、使用。\n===========================================\n想问问大家觉得这个需求存在吗？这个产品成立吗？",
+      "score": 2.1362,
+      "summary": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an agent may read records and then travel back in time once; what it has read stays true, so reading can lock the fact it needs to change. The testbed has 60 audited worlds in three families and an exact solver.",
       "authors": [
-        "liuluxu1989"
+        "Donghua Zhang"
       ],
       "analysis": {
-        "what": "有用户提出“Harness as a service”设想：把自己调好的AI Agent工作环境打包成商品，分发出去供他人订阅、下载。",
-        "why": "门槛同时存在于环境搭建与分发两端，作者正征询社区这个需求与产品是否成立。",
-        "tag": "产品想法"
+        "what": "论文检验语言模型 agent 是否察觉“观察并不安全”：测试台中 agent 可读记录并回溯时间一次，读过的事实无法再改；含 60 个经审计的世界、分三族，并配精确求解器。",
+        "why": "agent 基准普遍默认读数据无副作用，这项反例提醒设计记忆与读取策略时要考虑不可逆的信息锁定。",
+        "tag": "论文/Agent评测"
       }
     },
     {
-      "title": "第一次这么直观感受到国内外模型的代差：两天 vs 半小时",
-      "url": "https://www.v2ex.com/t/1260851#reply13",
-      "category": "中文圈",
-      "source": "v2ex",
-      "published": "2026-11-30T02:38:17+00:00",
+      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "url": "https://arxiv.org/abs/2611.41910v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-11-30T18:59:51+00:00",
       "points": 0,
-      "score": 1.2081,
-      "summary": "隔壁组同事前几天丢了个需求让我一起看下，说实话我一开始也没啥头绪。\n直接找 Gemini Hydrogen 盘了一遍逻辑，挑了个改动成本最低的方案，半小时写完测通发回去了。\n聊起来才知道他那两天全在用 GLM 和 DeepSeek 排查。国模不会老实说不知道 还老是一直给看似合理 但会把路走死的方案，硬生生把他拖了两天。\n他是大厂算法岗，个人能力肯定比我强，绝对不存在不会写代码或者不会提问。",
+      "score": 1.8033,
+      "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize.",
       "authors": [
-        "solitude23456"
+        "Chenchen Jing",
+        "Hongli Guo",
+        "Huarong Jia",
+        "Tianwei Bai"
       ],
       "analysis": {
-        "what": "开发者用Gemini Hydrogen半小时写完并测通一个需求，同事此前用GLM和DeepSeek排查了两天。",
-        "why": "作者认为差距不只在写代码，还在模型是否肯说“不知道”，而非给出貌似合理的死路。",
-        "tag": "模型对比"
+        "what": "针对多模态大模型（MLLM）的越狱检测，提出 SelfGuard，用自监督方式建模偏离；难点在于有害数据稀少且演化快，按已知模式训练的检测器难以泛化。",
+        "why": "做 MLLM 安全护栏的团队可关注其不依赖大量标注有害样本的思路，泛化能力是关键看点。",
+        "tag": "论文/安全"
       }
     },
     {
-      "title": "Google AI Ultra 每周才 3 个 5 小时额度？",
-      "url": "https://www.v2ex.com/t/1260811#reply21",
-      "category": "中文圈",
-      "source": "v2ex",
-      "published": "2026-11-30T01:09:09+00:00",
+      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "url": "https://arxiv.org/abs/2611.41906v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-11-30T18:59:37+00:00",
       "points": 0,
-      "score": 1.1623,
-      "summary": "这额度也太少了吧，claude 这周出问题，买了一个 99.99 的 ultra\n结果给我吓尿了，我第一个 5 小时用到剩下 30%的时候，周额度已经掉到了剩下 78%。\n这么算的话，一周才等于 3 个 5 小时额度吗？\n这样 3 天都顶不住啊\n5 小时不管我怎么用，也不应该超过周额度的 15%啊，像 claude 周额度大概等于 7-8 个 5 小时额度才合理啊。",
+      "score": 1.8032,
+      "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions, SGD is already minimax optimal, leaving no room for any worst-case complexity improvement.",
       "authors": [
-        "mogutouer"
+        "Hongyi Tao",
+        "Dingzhi Yu",
+        "Difan Zou",
+        "Lijun Zhang"
       ],
       "analysis": {
-        "what": "用户花99.99美元购买Google AI Ultra，发现首个5小时额度用到剩30%时，周额度已掉到78%。",
-        "why": "按此换算周额度约等于3个5小时窗口，重度用户的订阅成本需要重新估算。",
-        "tag": "订阅额度"
+        "what": "论文讨论矩阵符号类优化器 Muon 在 LLM 预训练中的经验收益，指出经典欧氏光滑性与有限方差假设下 SGD 已是最优，因而难以给出最坏情况复杂度改进的理论解释。",
+        "why": "从事预训练优化器研究的人可据此判断：要证明 Muon 的优势，需换掉现有假设框架而非在旧框架内比较。",
+        "tag": "论文/优化理论"
       }
     },
     {
-      "title": "客户主要在国内，但是 ai 需要连外网，要买啥亚马逊的服务器好？",
-      "url": "https://www.v2ex.com/t/1260841#reply2",
-      "category": "中文圈",
-      "source": "v2ex",
-      "published": "2026-11-30T02:22:05+00:00",
+      "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+      "url": "https://arxiv.org/abs/2611.41836v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-11-30T18:34:57+00:00",
       "points": 0,
-      "score": 1.0258,
-      "summary": "接了一个项目，主要面向国内用户，但因为需要用到国内的 ai，所以要支持外网\n用户想要一个服务器搞定，亚马逊之类的有这种国内专线的服务器吗？对这块不是很了解",
+      "score": 1.7891,
+      "summary": "As large language models (LLMs) and other AI systems are integrated into institutions, their individual behaviour no longer explains what they do collectively, whether political bots influence elections or pricing algorithms tacitly collude. Norms are a key ingredient for understanding and steering the emergent behaviour of AI and human-AI collectives, but existing definitions are poorly suited to the task.",
       "authors": [
-        "zhiwei3306"
+        "Stavros Anangou",
+        "Christoph Salge"
       ],
       "analysis": {
-        "what": "接了面向国内用户的项目，但AI需要连外网，提问者想知道亚马逊等云厂商是否有带国内专线的服务器。",
-        "why": "描述中“连外网”与“用国内AI”并存，选型前得先厘清访问方向。",
-        "tag": "基础设施"
+        "what": "论文主张 LLM 等系统进入制度后，个体行为无法解释其集体结果（如政治机器人影响选举、定价算法默契合谋），而现有“规范”定义不适合研究这类涌现行为，提出新的研究路径。",
+        "why": "关心多 agent 系统治理与合规的人值得一看：它把规范当作可测量对象，而非笼统的价值观讨论。",
+        "tag": "论文/AI治理"
+      }
+    },
+    {
+      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "url": "https://arxiv.org/abs/2611.41901v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-11-30T18:59:23+00:00",
+      "points": 0,
+      "score": 1.7467,
+      "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes.",
+      "authors": [
+        "Zisu Huang",
+        "Zicong Zhang",
+        "Jingwen Xu",
+        "Rui Wang"
+      ],
+      "analysis": {
+        "what": "论文提出 EnvOpt，围绕 agent 后训练做闭环环境优化，把模型变化的行为反复转成新训练数据；作者指出，工具类 agent 的数据是可执行环境，每轮都须保持行为、训练意图、可执行实现与学习效果之间紧密衔接。",
+        "why": "做 agent 后训练时，环境构造往往比算法更耗人力，这条思路值得跟进。",
+        "tag": "论文/Agent训练"
+      }
+    },
+    {
+      "title": "The Emergence of Action Spaces in Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2611.41888v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-11-30T18:54:08+00:00",
+      "points": 0,
+      "score": 1.7438,
+      "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent neural network generates byte sequences, and a shared decoder converts them into values.",
+      "authors": [
+        "Dengzhe Hou",
+        "Fangzhou Lin",
+        "Xueying Zhan",
+        "Kazunori D Yamada"
+      ],
+      "analysis": {
+        "what": "研究提出 YamRL：动作空间不再由人预先设定，而由循环神经网络生成字节序列，再经共享 decoder 转成动作值；模型通过与环境交互，学出该产出哪些值。",
+        "why": "动作空间若可学习，agent 就不必依赖人工设计的离散动作表，更适合开放接口场景。",
+        "tag": "论文/强化学习"
+      }
+    },
+    {
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "url": "https://www.qbitai.com/2026/12/514133.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-01T09:25:58+00:00",
+      "points": 0,
+      "score": 1.8209,
+      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改\n好家伙，连这种让人CPU干烧的梗图，AI都能一笔一画地临摹了？",
+      "authors": [],
+      "analysis": {
+        "what": "百度开源新模型，宣称以 0.5B 规模达到“GPT-6.2 级”视觉能力，可重绘梗图、论文插图与 CAD 工程图，并能拆开局部修改。",
+        "why": "小参数视觉模型若能覆盖工程图这类结构化图像，端侧与私有化部署就多一个选项。",
+        "tag": "开源/多模态"
+      }
+    },
+    {
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "url": "https://www.qbitai.com/2026/12/514127.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-01T05:02:59+00:00",
+      "points": 0,
+      "score": 1.6471,
+      "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划\n12 月 1 日，哔哩哔哩（以下简称“B站”）宣布推出AI开源先锋计划，面向AI开发者与AI研究员提供亿级流量与生态资源专项扶持。程序员阿江 – Relakkes、Jack-Cui、数字生命卡兹克等十余位GitHub万星开发者已率先加入。",
+      "authors": [],
+      "analysis": {
+        "what": "12 月 1 日，B 站推出 AI 开源先锋计划，为 AI 开发者与研究员提供亿级流量和生态资源扶持；程序员阿江–Relakkes、Jack-Cui、数字生命卡兹克等十余位 GitHub 万星开发者已率先加入。",
+        "why": "做开源项目的人多了一个国内分发与曝光渠道，值得留意后续资源细则。",
+        "tag": "商业/开源生态"
+      }
+    },
+    {
+      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+      "url": "https://www.qbitai.com/2026/12/514071.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-01T03:45:57+00:00",
+      "points": 0,
+      "score": 1.5596,
+      "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
+      "authors": [],
+      "analysis": {
+        "what": "亿脑万象工业大模型在联合国全球首发，主打让“物理 AI”走进车间，方向是让大模型理解材料、结构与工艺。",
+        "why": "工业场景的数据与工艺约束比通用对话复杂，值得观察其落地路径与评测方式。",
+        "tag": "商业/工业大模型"
+      }
+    },
+    {
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "url": "https://www.qbitai.com/2026/12/514115.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-01T04:01:15+00:00",
+      "points": 0,
+      "score": 1.4581,
+      "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+      "authors": [],
+      "analysis": {
+        "what": "据报道，Claude 内部模型连发 4 篇密码学论文，385 个定理全部通过 Lean 形式化验证，目标指向后量子密码，而非 RSA/ECC 问题。",
+        "why": "重点不在“AI 写论文”，而在定理被 Lean 机器校验这一可复核的产出形式。",
+        "tag": "安全/形式化验证"
+      }
+    },
+    {
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "url": "https://www.qbitai.com/2026/12/514239.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-01T10:30:08+00:00",
+      "points": 0,
+      "score": 1.3725,
+      "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+      "authors": [],
+      "analysis": {
+        "what": "解读小米自驾团队技术报告 DriveFoundry，围绕自动驾驶大模型的六个问题展开；文中强调车上做决定与车下改模型，可以沿着同一条记录回溯。",
+        "why": "可回溯的数据链路是自驾模型迭代的基础设施，做端侧与数据闭环的团队可参考。",
+        "tag": "自动驾驶/技术报告"
+      }
+    },
+    {
+      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+      "url": "https://www.qbitai.com/2026/12/514008.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-01T00:33:12+00:00",
+      "points": 0,
+      "score": 1.3252,
+      "summary": "全球AI前沿研究，又盯上了游戏",
+      "authors": [],
+      "analysis": {
+        "what": "文章从武汉的游戏产业现场出发，讨论 AI 热潮之后游戏工业的新方向，并提到全球 AI 前沿研究再度把目光投向游戏。",
+        "why": "游戏既是 AI 的落地场景，也是研究环境；可留意其中具体的生产环节变化。",
+        "tag": "商业/游戏"
       }
     }
   ]

@@ -1,0 +1,471 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01 19:44",
+  "lede": "今天 HN 热议集中在开源模型的使用方式和成本：Cloudflare 开放抽取模型权重、Hetzner 推出欧盟托管的兼容推理 API、DoorDash 公布降本 98% 的搜索实践，OpenAI 则抛出 AI 安全标准议题。",
+  "takeaway": "推理托管和开放权重正把模型变成廉价基础设施，成本工程比模型能力更值得关注。",
+  "degraded": false,
+  "usage": {
+    "requests": 3,
+    "failures": 0,
+    "prompt_tokens": 3278,
+    "completion_tokens": 5279,
+    "cache_hit_tokens": 512,
+    "cost_usd": 0.003584,
+    "peak": false
+  },
+  "sources": [
+    {
+      "source": "hn",
+      "category": "社区热议",
+      "got": 20,
+      "error": null
+    },
+    {
+      "source": "github-trending",
+      "category": "开源趋势",
+      "got": 16,
+      "error": null
+    },
+    {
+      "source": "arxiv",
+      "category": "论文速递",
+      "got": 20,
+      "error": null
+    },
+    {
+      "source": "hf-blog",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "simonwillison",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "qbitai",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    },
+    {
+      "source": "v2ex",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-11-30T19:48:01+00:00",
+      "points": 488,
+      "score": 4.1265,
+      "summary": "Source on GitHub\nAI owned by everyone .\nCrowdGPT is building the world's first $0, datacenterless, 100% open AI. Run the app on your computer, and the model gets better.",
+      "authors": [],
+      "analysis": {
+        "what": "CrowdGPT 在 GitHub 开源，宣称要构建首个零成本、不依赖数据中心、100% 开放的 AI：用户在自己电脑上运行应用，模型随之变好，属于众包式协同训练。",
+        "why": "众包训练的思路值得看，但“越用越好”的具体机制、数据质量与隐私处理，摘要里未说明。",
+        "tag": "开源/众包"
+      }
+    },
+    {
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-01T03:08:58+00:00",
+      "points": 182,
+      "score": 3.7393,
+      "summary": "Clairic graduates from preview, while Clairic-flash joins the repertoire on Workers AI. We’re doing an open-weight release for both extraction models.",
+      "authors": [],
+      "analysis": {
+        "what": "Cloudflare 的 Clairic 从 preview 阶段毕业，轻量版 Clairic-flash 上线 Workers AI，两款 extraction 模型同时以 open-weight 形式发布。",
+        "why": "在边缘平台上运行抽取类模型，意味着文档解析这类任务可以不再外发给第三方 API。",
+        "tag": "开放权重"
+      }
+    },
+    {
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-01T08:51:47+00:00",
+      "points": 214,
+      "score": 3.6706,
+      "summary": "Run open AI models like GLM, Kolibri and BGE M3 through an OpenAI-compatible API, hosted by Hetzner in the EU. Transparent prices per token.",
+      "authors": [],
+      "analysis": {
+        "what": "Hetzner 推出 OpenAI-compatible 推理 API，可调用 GLM、Kolibri、BGE M3 等开放模型，服务托管在欧盟，按 token 明码标价。",
+        "why": "欧洲托管兼容接口，对数据落地和供应商迁移成本敏感的项目，多了一个可选项。",
+        "tag": "推理服务"
+      }
+    },
+    {
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-11-30T18:49:06+00:00",
+      "points": 264,
+      "score": 3.334,
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "authors": [],
+      "analysis": {
+        "what": "OpenAI 提出一套共享 AI 安全标准的起点方案，目标是当 AI 能力提升时，人仍然保持对它的控制权。",
+        "why": "若它变成行业通用标准，会影响模型发布流程与合规评估，值得跟进具体条款。",
+        "tag": "安全/政策"
+      }
+    },
+    {
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-11-30T18:11:45+00:00",
+      "points": 227,
+      "score": 3.2517,
+      "summary": "",
+      "authors": [],
+      "analysis": {
+        "what": "DoorDash 称在不损失准确率的前提下，把 LLM 搜索相关成本降低 98%；摘要未给出具体做法与技术细节。",
+        "why": "降本幅度极大，但缺少方法论，只能当作线索，需回原文核对口径。",
+        "tag": "成本优化"
+      }
+    },
+    {
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-11-30T16:45:17+00:00",
+      "points": 322,
+      "score": 3.1077,
+      "summary": "Exploring Pi, OpenCode, Hermes, and OpenClaw.",
+      "authors": [],
+      "analysis": {
+        "what": "一篇可视化指南梳理 agent harness（智能体运行框架），分别介绍 Pi、OpenCode、Hermes 与 OpenClaw 四个项目。",
+        "why": "harness 决定模型如何被调用、工具如何接入，是技术选型时容易忽略的一层。",
+        "tag": "工具/指南"
+      }
+    },
+    {
+      "title": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 2.5147,
+      "summary": "The official NGINX Open Source repository.\nNGINX (pronounced \"engine x\" or \"en-jin-eks\") is the world's most popular Web Server, high performance Load Balancer, Reverse Proxy, API Gateway and Content Cache.\nNGINX is free and open source software, distributed under the terms of a simplified 2-clause BSD-like license .\nEnterprise distributions, commercial support and training are available from F5, Inc .\nImportant\nThe…",
+      "authors": [],
+      "analysis": {
+        "what": "NGINX 官方开源仓库登上趋势榜：它集 Web Server、负载均衡、反向代理、API Gateway 与内容缓存于一身，采用简化版 2-clause BSD 类许可证，商业支持由 F5 提供。",
+        "why": "老牌基础设施项目仍被大量关注，可作为网关与缓存选型的基线参考。",
+        "tag": "基础设施"
+      }
+    },
+    {
+      "title": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 2.4379,
+      "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n\"大道至简\"\n中文 | English\n此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。\nMiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\\frac{1}{2700}$，力求让普通个人 GPU 也能快速完成训练与复现。\n项目同时开源了大模型的极简结构与完整训练链路，覆盖 MoE、数据清洗、预训练（Pretrain）、监督微调（SFT）、LoRA、RLHF（DPO）、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等全过程代码。",
+      "authors": [],
+      "analysis": {
+        "what": "minimind 开源从 0 训练约 64M 小模型的完整链路，称成本约 3 元、2 小时可复现；代码覆盖数据清洗、Pretrain、SFT、LoRA、DPO、PPO/GRPO、Tool Use、Agentic RL 与蒸馏。",
+        "why": "它把大模型训练全流程压缩到单卡可跑，适合动手理解各阶段，而不是追性能。",
+        "tag": "开源/教学"
+      }
+    },
+    {
+      "title": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.803,
+      "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference\nOpen-source software toolkit for optimizing and deploying deep learning models.\nDocumentation • Blog • Key Features • Tutorials • Integrations • Benchmarks • Generative AI\nInference Optimization : Boost deep learning performance in computer vision, automatic speech recognition, generative AI, natural language processing with large and small…",
+      "authors": [],
+      "analysis": {
+        "what": "OpenVINO 是开源工具包，用于优化和部署深度学习模型的推理，覆盖计算机视觉、语音识别、生成式 AI 与 NLP，并附带文档、教程、集成与基准测试。",
+        "why": "需要在自家硬件上压低推理成本、做端侧部署的开发者，可以把它作为一条现成的优化路径来评估。",
+        "tag": "开源/推理部署"
+      }
+    },
+    {
+      "title": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.7776,
+      "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\nAn agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.\n52 diagram types. No shadows.",
+      "authors": [],
+      "analysis": {
+        "what": "这是一个面向 Claude Code、Codex、GitHub Copilot、Cursor 等编码 agent 的技能，用自包含的单个 HTML+SVG 文件绘制 52 种编辑风格图，明确不用阴影和 Mermaid。",
+        "why": "想给 agent 生成的图表统一品牌风格、又不依赖外部渲染管线的人，可直接复用这套约束。",
+        "tag": "工具/Agent技能"
+      }
+    },
+    {
+      "title": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.5745,
+      "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\nCLI-Anything: Making ALL Software Agent-Native\nToday's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖.\nCLI-Anything: Bridging the Gap Between AI Agents and the World's Software\n🌐 CLI-Hub : pip install cli-anything-hub then cli-hub install <name> — browse, install, and manage all community-built CLIs.",
+      "authors": [],
+      "analysis": {
+        "what": "香港大学团队提出 CLI-Anything，主张把软件改造成 agent 原生接口；配套 CLI-Hub 可通过 pip 安装，用 cli-hub install <name> 浏览、安装和管理社区构建的 CLI。",
+        "why": "如果 agent 主要靠命令行操作软件，统一的 CLI 分发层会直接影响集成成本与生态碎片化程度。",
+        "tag": "开源/Agent基础设施"
+      }
+    },
+    {
+      "title": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.5745,
+      "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary\n/last30days\nEnglish | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский\nAn AI agent-led search engine scored by upvotes, likes, and real money - not editors.\nThis README tracks the current v4 pipeline.",
+      "authors": [],
+      "analysis": {
+        "what": "一个 agent 技能：跨 Reddit、X、YouTube、HN、Polymarket 和网页检索任意话题，再综合成有依据的摘要；README 称其按点赞、喜好和真实资金排序，并跟踪 v4 流程。",
+        "why": "适合需要快速摸清某话题近期讨论与市场预期的场景，但排序权重来自平台信号，结果需自行校验。",
+        "tag": "工具/信息检索"
+      }
+    },
+    {
+      "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
+      "url": "https://arxiv.org/abs/2611.41883v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-11-30T18:52:13+00:00",
+      "points": 0,
+      "score": 2.1362,
+      "summary": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an agent may read records and then travel back in time once; what it has read stays true, so reading can lock the fact it needs to change. The testbed has 60 audited worlds in three families and an exact solver.",
+      "authors": [
+        "Donghua Zhang"
+      ],
+      "analysis": {
+        "what": "论文检验语言模型 agent 是否察觉“观察并不安全”：测试台中 agent 可读记录并回溯时间一次，读过的事实无法再改；含 60 个经审计的世界、分三族，并配精确求解器。",
+        "why": "agent 基准普遍默认读数据无副作用，这项反例提醒设计记忆与读取策略时要考虑不可逆的信息锁定。",
+        "tag": "论文/Agent评测"
+      }
+    },
+    {
+      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "url": "https://arxiv.org/abs/2611.41910v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-11-30T18:59:51+00:00",
+      "points": 0,
+      "score": 1.8033,
+      "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize.",
+      "authors": [
+        "Chenchen Jing",
+        "Hongli Guo",
+        "Huarong Jia",
+        "Tianwei Bai"
+      ],
+      "analysis": {
+        "what": "针对多模态大模型（MLLM）的越狱检测，提出 SelfGuard，用自监督方式建模偏离；难点在于有害数据稀少且演化快，按已知模式训练的检测器难以泛化。",
+        "why": "做 MLLM 安全护栏的团队可关注其不依赖大量标注有害样本的思路，泛化能力是关键看点。",
+        "tag": "论文/安全"
+      }
+    },
+    {
+      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "url": "https://arxiv.org/abs/2611.41906v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-11-30T18:59:37+00:00",
+      "points": 0,
+      "score": 1.8032,
+      "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions, SGD is already minimax optimal, leaving no room for any worst-case complexity improvement.",
+      "authors": [
+        "Hongyi Tao",
+        "Dingzhi Yu",
+        "Difan Zou",
+        "Lijun Zhang"
+      ],
+      "analysis": {
+        "what": "论文讨论矩阵符号类优化器 Muon 在 LLM 预训练中的经验收益，指出经典欧氏光滑性与有限方差假设下 SGD 已是最优，因而难以给出最坏情况复杂度改进的理论解释。",
+        "why": "从事预训练优化器研究的人可据此判断：要证明 Muon 的优势，需换掉现有假设框架而非在旧框架内比较。",
+        "tag": "论文/优化理论"
+      }
+    },
+    {
+      "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+      "url": "https://arxiv.org/abs/2611.41836v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-11-30T18:34:57+00:00",
+      "points": 0,
+      "score": 1.7891,
+      "summary": "As large language models (LLMs) and other AI systems are integrated into institutions, their individual behaviour no longer explains what they do collectively, whether political bots influence elections or pricing algorithms tacitly collude. Norms are a key ingredient for understanding and steering the emergent behaviour of AI and human-AI collectives, but existing definitions are poorly suited to the task.",
+      "authors": [
+        "Stavros Anangou",
+        "Christoph Salge"
+      ],
+      "analysis": {
+        "what": "论文主张 LLM 等系统进入制度后，个体行为无法解释其集体结果（如政治机器人影响选举、定价算法默契合谋），而现有“规范”定义不适合研究这类涌现行为，提出新的研究路径。",
+        "why": "关心多 agent 系统治理与合规的人值得一看：它把规范当作可测量对象，而非笼统的价值观讨论。",
+        "tag": "论文/AI治理"
+      }
+    },
+    {
+      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "url": "https://arxiv.org/abs/2611.41901v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-11-30T18:59:23+00:00",
+      "points": 0,
+      "score": 1.7467,
+      "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes.",
+      "authors": [
+        "Zisu Huang",
+        "Zicong Zhang",
+        "Jingwen Xu",
+        "Rui Wang"
+      ],
+      "analysis": {
+        "what": "论文提出 EnvOpt，围绕 agent 后训练做闭环环境优化，把模型变化的行为反复转成新训练数据；作者指出，工具类 agent 的数据是可执行环境，每轮都须保持行为、训练意图、可执行实现与学习效果之间紧密衔接。",
+        "why": "做 agent 后训练时，环境构造往往比算法更耗人力，这条思路值得跟进。",
+        "tag": "论文/Agent训练"
+      }
+    },
+    {
+      "title": "The Emergence of Action Spaces in Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2611.41888v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-11-30T18:54:08+00:00",
+      "points": 0,
+      "score": 1.7438,
+      "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent neural network generates byte sequences, and a shared decoder converts them into values.",
+      "authors": [
+        "Dengzhe Hou",
+        "Fangzhou Lin",
+        "Xueying Zhan",
+        "Kazunori D Yamada"
+      ],
+      "analysis": {
+        "what": "研究提出 YamRL：动作空间不再由人预先设定，而由循环神经网络生成字节序列，再经共享 decoder 转成动作值；模型通过与环境交互，学出该产出哪些值。",
+        "why": "动作空间若可学习，agent 就不必依赖人工设计的离散动作表，更适合开放接口场景。",
+        "tag": "论文/强化学习"
+      }
+    },
+    {
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "url": "https://www.qbitai.com/2026/12/514133.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-01T09:25:58+00:00",
+      "points": 0,
+      "score": 1.8209,
+      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改\n好家伙，连这种让人CPU干烧的梗图，AI都能一笔一画地临摹了？",
+      "authors": [],
+      "analysis": {
+        "what": "百度开源新模型，宣称以 0.5B 规模达到“GPT-6.2 级”视觉能力，可重绘梗图、论文插图与 CAD 工程图，并能拆开局部修改。",
+        "why": "小参数视觉模型若能覆盖工程图这类结构化图像，端侧与私有化部署就多一个选项。",
+        "tag": "开源/多模态"
+      }
+    },
+    {
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "url": "https://www.qbitai.com/2026/12/514127.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-01T05:02:59+00:00",
+      "points": 0,
+      "score": 1.6471,
+      "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划\n12 月 1 日，哔哩哔哩（以下简称“B站”）宣布推出AI开源先锋计划，面向AI开发者与AI研究员提供亿级流量与生态资源专项扶持。程序员阿江 – Relakkes、Jack-Cui、数字生命卡兹克等十余位GitHub万星开发者已率先加入。",
+      "authors": [],
+      "analysis": {
+        "what": "12 月 1 日，B 站推出 AI 开源先锋计划，为 AI 开发者与研究员提供亿级流量和生态资源扶持；程序员阿江–Relakkes、Jack-Cui、数字生命卡兹克等十余位 GitHub 万星开发者已率先加入。",
+        "why": "做开源项目的人多了一个国内分发与曝光渠道，值得留意后续资源细则。",
+        "tag": "商业/开源生态"
+      }
+    },
+    {
+      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+      "url": "https://www.qbitai.com/2026/12/514071.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-01T03:45:57+00:00",
+      "points": 0,
+      "score": 1.5596,
+      "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
+      "authors": [],
+      "analysis": {
+        "what": "亿脑万象工业大模型在联合国全球首发，主打让“物理 AI”走进车间，方向是让大模型理解材料、结构与工艺。",
+        "why": "工业场景的数据与工艺约束比通用对话复杂，值得观察其落地路径与评测方式。",
+        "tag": "商业/工业大模型"
+      }
+    },
+    {
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "url": "https://www.qbitai.com/2026/12/514115.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-01T04:01:15+00:00",
+      "points": 0,
+      "score": 1.4581,
+      "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+      "authors": [],
+      "analysis": {
+        "what": "据报道，Claude 内部模型连发 4 篇密码学论文，385 个定理全部通过 Lean 形式化验证，目标指向后量子密码，而非 RSA/ECC 问题。",
+        "why": "重点不在“AI 写论文”，而在定理被 Lean 机器校验这一可复核的产出形式。",
+        "tag": "安全/形式化验证"
+      }
+    },
+    {
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "url": "https://www.qbitai.com/2026/12/514239.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-01T10:30:08+00:00",
+      "points": 0,
+      "score": 1.3725,
+      "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+      "authors": [],
+      "analysis": {
+        "what": "解读小米自驾团队技术报告 DriveFoundry，围绕自动驾驶大模型的六个问题展开；文中强调车上做决定与车下改模型，可以沿着同一条记录回溯。",
+        "why": "可回溯的数据链路是自驾模型迭代的基础设施，做端侧与数据闭环的团队可参考。",
+        "tag": "自动驾驶/技术报告"
+      }
+    },
+    {
+      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+      "url": "https://www.qbitai.com/2026/12/514008.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-01T00:33:12+00:00",
+      "points": 0,
+      "score": 1.3252,
+      "summary": "全球AI前沿研究，又盯上了游戏",
+      "authors": [],
+      "analysis": {
+        "what": "文章从武汉的游戏产业现场出发，讨论 AI 热潮之后游戏工业的新方向，并提到全球 AI 前沿研究再度把目光投向游戏。",
+        "why": "游戏既是 AI 的落地场景，也是研究环境；可留意其中具体的生产环节变化。",
+        "tag": "商业/游戏"
+      }
+    }
+  ]
+}

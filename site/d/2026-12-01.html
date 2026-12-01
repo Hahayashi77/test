@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>每日技术简报 · 2026-12-01</title>
+<meta property="og:title" content="每日技术简报 · 2026-12-01">
+<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-12-01.html">
+<style>
+:root{
+  --ink:#14181f; --ink-2:#3d4653; --ink-3:#6b7686;
+  --bg:#fbfaf7; --card:#ffffff; --line:#e6e2da;
+  --accent:#0f62fe; --accent-soft:#e8f0ff;
+  --whale:#2b6cb0; --warm:#b45309;
+  --serif:"Iowan Old Style","Charter","Songti SC","Noto Serif CJK SC",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",
+         "Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:"SF Mono","JetBrains Mono",Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ink:#e9eaee; --ink-2:#b6bcc9; --ink-3:#8b94a5;
+    --bg:#0f1216; --card:#161a20; --line:#262b33;
+    --accent:#6ea8ff; --accent-soft:#1b2637; --whale:#7aa7d9; --warm:#e0a458; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px 72px}
+
+/* ── 报头 ── */
+header.top{padding:34px 0 22px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.masthead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.masthead h1{font-family:var(--serif);font-size:30px;margin:0;letter-spacing:-.4px}
+.masthead .date{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums}
+.masthead nav{margin-left:auto;font-size:13px;display:flex;gap:16px}
+.tagline{color:var(--ink-2);font-size:14px;margin-top:6px}
+
+/* ── 导语 ── */
+.lede{font-family:var(--serif);font-size:18.5px;line-height:1.72;color:var(--ink);
+  margin:0 0 26px;padding-left:16px;border-left:3px solid var(--accent)}
+.lede .lbl{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+
+/* ── 板块 ── */
+.section{margin:38px 0 0}
+.section h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600;margin:0 0 14px;padding-bottom:8px;
+  border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+.section h2 .count{font-variant-numeric:tabular-nums;color:var(--accent);
+  background:var(--accent-soft);border-radius:20px;padding:1px 8px;
+  font-size:11px;letter-spacing:0}
+
+/* ── 条目 ── */
+.item{padding:16px 0 18px;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:0}
+.item-head{display:flex;gap:10px;align-items:baseline}
+.rank{font-family:var(--mono);font-size:12px;color:var(--ink-3);
+  min-width:22px;padding-top:3px;font-variant-numeric:tabular-nums}
+.title{font-size:17px;font-weight:600;line-height:1.45;letter-spacing:-.1px;margin:0}
+.title a{color:var(--ink)}
+.title a:hover{color:var(--accent);text-decoration:none}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--ink-3);
+  margin:6px 0 0 32px;font-variant-numeric:tabular-nums}
+.meta .tag{color:var(--whale);background:var(--accent-soft);border-radius:4px;
+  padding:1px 7px;font-size:11px;font-weight:600;letter-spacing:.02em}
+.body{margin:8px 0 0 32px}
+.what{color:var(--ink-2);font-size:14.5px;margin:0}
+.why{color:var(--ink-2);font-size:13.5px;margin:7px 0 0;padding-left:11px;
+  border-left:2px solid var(--line)}
+.why b{color:var(--warm);font-weight:600;font-size:12px;letter-spacing:.06em}
+.raw{color:var(--ink-3);font-size:13.5px;margin:0}
+.authors{color:var(--ink-3);font-size:12.5px;margin-top:5px}
+
+/* ── 今日判断 / 页脚 ── */
+.takeaway{margin:44px 0 0;padding:20px 22px;background:var(--card);
+  border:1px solid var(--line);border-radius:10px}
+.takeaway .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--warm);font-weight:700}
+.takeaway p{margin:8px 0 0;font-size:15.5px;line-height:1.65}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--ink-3);display:flex;gap:16px;flex-wrap:wrap;
+  font-variant-numeric:tabular-nums}
+footer a{color:var(--ink-3);text-decoration:underline}
+.degraded{background:#fff8e6;border:1px solid #f0d9a8;color:#7a5a12;
+  padding:10px 14px;border-radius:8px;font-size:13px;margin-bottom:24px}
+@media (prefers-color-scheme: dark){.degraded{background:#2a2415;border-color:#4a3d1d;color:#e0bf7a}}
+
+/* ── 归档 ── */
+.arc-list{list-style:none;padding:0;margin:0}
+.arc-list li{display:flex;gap:14px;align-items:baseline;padding:11px 0;
+  border-bottom:1px solid var(--line);font-size:15px}
+.arc-list .d{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);min-width:88px}
+.arc-list .t{color:var(--ink-2);font-size:13.5px;margin-left:auto;text-align:right;
+  max-width:52%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:640px){
+  .masthead h1{font-size:24px}
+  .masthead nav{width:100%;margin-left:0}
+  .body,.meta{margin-left:0}
+  .rank{display:none}
+  .arc-list .t{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="masthead">
+    <h1>每日技术简报</h1>
+    <span class="date">2026 年 12 月 1 日 · 星期二</span>
+    <nav><a href="archive.html">归档</a><a href="feed.xml">RSS</a></nav>
+  </div>
+  <div class="tagline">AI · 开源 · 工程 —— 每天 5 分钟读完</div>
+</header><div class="lede"><span class="lbl">今日概述</span>今天 HN 热议集中在开源模型的使用方式和成本：Cloudflare 开放抽取模型权重、Hetzner 推出欧盟托管的兼容推理 API、DoorDash 公布降本 98% 的搜索实践，OpenAI 则抛出 AI 安全标准议题。</div>
+<section class="section"><h2>社区热议<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">01</span>
+    <h3 class="title"><a href="https://www.crowdgpt.net/" target="_blank" rel="noopener">CrowdGPT – A Collaboratively Trained AI</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/众包</span><span>社区热议</span><span>HN 488 分</span></div>
+  <div class="body"><p class="what">CrowdGPT 在 GitHub 开源，宣称要构建首个零成本、不依赖数据中心、100% 开放的 AI：用户在自己电脑上运行应用，模型随之变好，属于众包式协同训练。</p><p class="why"><b>为什么值得看</b> 众包训练的思路值得看，但“越用越好”的具体机制、数据质量与隐私处理，摘要里未说明。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">02</span>
+    <h3 class="title"><a href="https://blog.cloudflare.com/open-clairic/" target="_blank" rel="noopener">Cloudflare Clairic System One Extraction Models Are Now Open-Weight</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开放权重</span><span>社区热议</span><span>HN 182 分</span></div>
+  <div class="body"><p class="what">Cloudflare 的 Clairic 从 preview 阶段毕业，轻量版 Clairic-flash 上线 Workers AI，两款 extraction 模型同时以 open-weight 形式发布。</p><p class="why"><b>为什么值得看</b> 在边缘平台上运行抽取类模型，意味着文档解析这类任务可以不再外发给第三方 API。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">03</span>
+    <h3 class="title"><a href="https://www.hetzner.com/ai/inference-api/" target="_blank" rel="noopener">Hetzner Inference API</a></h3>
+  </div>
+  <div class="meta"><span class="tag">推理服务</span><span>社区热议</span><span>HN 214 分</span></div>
+  <div class="body"><p class="what">Hetzner 推出 OpenAI-compatible 推理 API，可调用 GLM、Kolibri、BGE M3 等开放模型，服务托管在欧盟，按 token 明码标价。</p><p class="why"><b>为什么值得看</b> 欧洲托管兼容接口，对数据落地和供应商迁移成本敏感的项目，多了一个可选项。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">04</span>
+    <h3 class="title"><a href="https://openai.com/index/people-must-remain-in-control-of-the-future/" target="_blank" rel="noopener">People must remain in control of the future</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/政策</span><span>社区热议</span><span>HN 264 分</span></div>
+  <div class="body"><p class="what">OpenAI 提出一套共享 AI 安全标准的起点方案，目标是当 AI 能力提升时，人仍然保持对它的控制权。</p><p class="why"><b>为什么值得看</b> 若它变成行业通用标准，会影响模型发布流程与合规评估，值得跟进具体条款。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">05</span>
+    <h3 class="title"><a href="https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/" target="_blank" rel="noopener">DoorDash reduced LLM search costs by 98% without losing accuracy</a></h3>
+  </div>
+  <div class="meta"><span class="tag">成本优化</span><span>社区热议</span><span>HN 227 分</span></div>
+  <div class="body"><p class="what">DoorDash 称在不损失准确率的前提下，把 LLM 搜索相关成本降低 98%；摘要未给出具体做法与技术细节。</p><p class="why"><b>为什么值得看</b> 降本幅度极大，但缺少方法论，只能当作线索，需回原文核对口径。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">06</span>
+    <h3 class="title"><a href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses" target="_blank" rel="noopener">A Visual Guide to Agent Harnesses</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/指南</span><span>社区热议</span><span>HN 322 分</span></div>
+  <div class="body"><p class="what">一篇可视化指南梳理 agent harness（智能体运行框架），分别介绍 Pi、OpenCode、Hermes 与 OpenClaw 四个项目。</p><p class="why"><b>为什么值得看</b> harness 决定模型如何被调用、工具如何接入，是技术选型时容易忽略的一层。</p></div>
+</article></section>
+<section class="section"><h2>开源趋势<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">07</span>
+    <h3 class="title"><a href="https://github.com/nginx/nginx" target="_blank" rel="noopener">nginx/nginx</a></h3>
+  </div>
+  <div class="meta"><span class="tag">基础设施</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">NGINX 官方开源仓库登上趋势榜：它集 Web Server、负载均衡、反向代理、API Gateway 与内容缓存于一身，采用简化版 2-clause BSD 类许可证，商业支持由 F5 提供。</p><p class="why"><b>为什么值得看</b> 老牌基础设施项目仍被大量关注，可作为网关与缓存选型的基线参考。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">08</span>
+    <h3 class="title"><a href="https://github.com/jingyaogong/minimind" target="_blank" rel="noopener">jingyaogong/minimind</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/教学</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">minimind 开源从 0 训练约 64M 小模型的完整链路，称成本约 3 元、2 小时可复现；代码覆盖数据清洗、Pretrain、SFT、LoRA、DPO、PPO/GRPO、Tool Use、Agentic RL 与蒸馏。</p><p class="why"><b>为什么值得看</b> 它把大模型训练全流程压缩到单卡可跑，适合动手理解各阶段，而不是追性能。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">09</span>
+    <h3 class="title"><a href="https://github.com/openvinotoolkit/openvino" target="_blank" rel="noopener">openvinotoolkit/openvino</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/推理部署</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">OpenVINO 是开源工具包，用于优化和部署深度学习模型的推理，覆盖计算机视觉、语音识别、生成式 AI 与 NLP，并附带文档、教程、集成与基准测试。</p><p class="why"><b>为什么值得看</b> 需要在自家硬件上压低推理成本、做端侧部署的开发者，可以把它作为一条现成的优化路径来评估。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">10</span>
+    <h3 class="title"><a href="https://github.com/cathrynlavery/diagram-design" target="_blank" rel="noopener">cathrynlavery/diagram-design</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/Agent技能</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">这是一个面向 Claude Code、Codex、GitHub Copilot、Cursor 等编码 agent 的技能，用自包含的单个 HTML+SVG 文件绘制 52 种编辑风格图，明确不用阴影和 Mermaid。</p><p class="why"><b>为什么值得看</b> 想给 agent 生成的图表统一品牌风格、又不依赖外部渲染管线的人，可直接复用这套约束。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">11</span>
+    <h3 class="title"><a href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener">HKUDS/CLI-Anything</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/Agent基础设施</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">香港大学团队提出 CLI-Anything，主张把软件改造成 agent 原生接口；配套 CLI-Hub 可通过 pip 安装，用 cli-hub install &lt;name&gt; 浏览、安装和管理社区构建的 CLI。</p><p class="why"><b>为什么值得看</b> 如果 agent 主要靠命令行操作软件，统一的 CLI 分发层会直接影响集成成本与生态碎片化程度。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">12</span>
+    <h3 class="title"><a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">mvanhorn/last30days-skill</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/信息检索</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">一个 agent 技能：跨 Reddit、X、YouTube、HN、Polymarket 和网页检索任意话题，再综合成有依据的摘要；README 称其按点赞、喜好和真实资金排序，并跟踪 v4 流程。</p><p class="why"><b>为什么值得看</b> 适合需要快速摸清某话题近期讨论与市场预期的场景，但排序权重来自平台信号，结果需自行校验。</p></div>
+</article></section>
+<section class="section"><h2>论文速递<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">13</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2611.41883v1" target="_blank" rel="noopener">Seen Is Set in Stone: Do LLM Agents Know When Not to Look?</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/Agent评测</span><span>论文速递</span><span>cs.CL</span></div>
+  <div class="body"><p class="what">论文检验语言模型 agent 是否察觉“观察并不安全”：测试台中 agent 可读记录并回溯时间一次，读过的事实无法再改；含 60 个经审计的世界、分三族，并配精确求解器。</p><p class="why"><b>为什么值得看</b> agent 基准普遍默认读数据无副作用，这项反例提醒设计记忆与读取策略时要考虑不可逆的信息锁定。</p><div class="authors">Donghua Zhang</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">14</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2611.41910v1" target="_blank" rel="noopener">SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/安全</span><span>论文速递</span><span>cs.AI</span></div>
+  <div class="body"><p class="what">针对多模态大模型（MLLM）的越狱检测，提出 SelfGuard，用自监督方式建模偏离；难点在于有害数据稀少且演化快，按已知模式训练的检测器难以泛化。</p><p class="why"><b>为什么值得看</b> 做 MLLM 安全护栏的团队可关注其不依赖大量标注有害样本的思路，泛化能力是关键看点。</p><div class="authors">Chenchen Jing、Hongli Guo、Huarong Jia、Tianwei Bai</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">15</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2611.41906v1" target="_blank" rel="noopener">When and Why Muon Wins: A Complexity-Theoretic Separation from SGD</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/优化理论</span><span>论文速递</span><span>cs.LG</span></div>
+  <div class="body"><p class="what">论文讨论矩阵符号类优化器 Muon 在 LLM 预训练中的经验收益，指出经典欧氏光滑性与有限方差假设下 SGD 已是最优，因而难以给出最坏情况复杂度改进的理论解释。</p><p class="why"><b>为什么值得看</b> 从事预训练优化器研究的人可据此判断：要证明 Muon 的优势，需换掉现有假设框架而非在旧框架内比较。</p><div class="authors">Hongyi Tao、Dingzhi Yu、Difan Zou、Lijun Zhang</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">16</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2611.41836v1" target="_blank" rel="noopener">In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/AI治理</span><span>论文速递</span><span>cs.AI</span></div>
+  <div class="body"><p class="what">论文主张 LLM 等系统进入制度后，个体行为无法解释其集体结果（如政治机器人影响选举、定价算法默契合谋），而现有“规范”定义不适合研究这类涌现行为，提出新的研究路径。</p><p class="why"><b>为什么值得看</b> 关心多 agent 系统治理与合规的人值得一看：它把规范当作可测量对象，而非笼统的价值观讨论。</p><div class="authors">Stavros Anangou、Christoph Salge</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">17</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2611.41901v1" target="_blank" rel="noopener">EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/Agent训练</span><span>论文速递</span><span>cs.AI</span></div>
+  <div class="body"><p class="what">论文提出 EnvOpt，围绕 agent 后训练做闭环环境优化，把模型变化的行为反复转成新训练数据；作者指出，工具类 agent 的数据是可执行环境，每轮都须保持行为、训练意图、可执行实现与学习效果之间紧密衔接。</p><p class="why"><b>为什么值得看</b> 做 agent 后训练时，环境构造往往比算法更耗人力，这条思路值得跟进。</p><div class="authors">Zisu Huang、Zicong Zhang、Jingwen Xu、Rui Wang</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">18</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2611.41888v1" target="_blank" rel="noopener">The Emergence of Action Spaces in Reinforcement Learning</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/强化学习</span><span>论文速递</span><span>cs.LG</span></div>
+  <div class="body"><p class="what">研究提出 YamRL：动作空间不再由人预先设定，而由循环神经网络生成字节序列，再经共享 decoder 转成动作值；模型通过与环境交互，学出该产出哪些值。</p><p class="why"><b>为什么值得看</b> 动作空间若可学习，agent 就不必依赖人工设计的离散动作表，更适合开放接口场景。</p><div class="authors">Dengzhe Hou、Fangzhou Lin、Xueying Zhan、Kazunori D Yamada</div></div>
+</article></section>
+<section class="section"><h2>中文圈<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">19</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/514133.html" target="_blank" rel="noopener">把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/多模态</span><span>中文圈</span></div>
+  <div class="body"><p class="what">百度开源新模型，宣称以 0.5B 规模达到“GPT-6.2 级”视觉能力，可重绘梗图、论文插图与 CAD 工程图，并能拆开局部修改。</p><p class="why"><b>为什么值得看</b> 小参数视觉模型若能覆盖工程图这类结构化图像，端侧与私有化部署就多一个选项。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">20</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/514127.html" target="_blank" rel="noopener">GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者</a></h3>
+  </div>
+  <div class="meta"><span class="tag">商业/开源生态</span><span>中文圈</span></div>
+  <div class="body"><p class="what">12 月 1 日，B 站推出 AI 开源先锋计划，为 AI 开发者与研究员提供亿级流量和生态资源扶持；程序员阿江–Relakkes、Jack-Cui、数字生命卡兹克等十余位 GitHub 万星开发者已率先加入。</p><p class="why"><b>为什么值得看</b> 做开源项目的人多了一个国内分发与曝光渠道，值得留意后续资源细则。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">21</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/514071.html" target="_blank" rel="noopener">让物理AI走进车间，亿脑万象工业大模型在联合国全球首发</a></h3>
+  </div>
+  <div class="meta"><span class="tag">商业/工业大模型</span><span>中文圈</span></div>
+  <div class="body"><p class="what">亿脑万象工业大模型在联合国全球首发，主打让“物理 AI”走进车间，方向是让大模型理解材料、结构与工艺。</p><p class="why"><b>为什么值得看</b> 工业场景的数据与工艺约束比通用对话复杂，值得观察其落地路径与评测方式。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">22</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/514115.html" target="_blank" rel="noopener">密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/形式化验证</span><span>中文圈</span></div>
+  <div class="body"><p class="what">据报道，Claude 内部模型连发 4 篇密码学论文，385 个定理全部通过 Lean 形式化验证，目标指向后量子密码，而非 RSA/ECC 问题。</p><p class="why"><b>为什么值得看</b> 重点不在“AI 写论文”，而在定理被 Lean 机器校验这一可复核的产出形式。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">23</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/514239.html" target="_blank" rel="noopener">自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry</a></h3>
+  </div>
+  <div class="meta"><span class="tag">自动驾驶/技术报告</span><span>中文圈</span></div>
+  <div class="body"><p class="what">解读小米自驾团队技术报告 DriveFoundry，围绕自动驾驶大模型的六个问题展开；文中强调车上做决定与车下改模型，可以沿着同一条记录回溯。</p><p class="why"><b>为什么值得看</b> 可回溯的数据链路是自驾模型迭代的基础设施，做端侧与数据闭环的团队可参考。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">24</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/514008.html" target="_blank" rel="noopener">AI游戏狂飙后，我在武汉看到了游戏工业新的方向</a></h3>
+  </div>
+  <div class="meta"><span class="tag">商业/游戏</span><span>中文圈</span></div>
+  <div class="body"><p class="what">文章从武汉的游戏产业现场出发，讨论 AI 热潮之后游戏工业的新方向，并提到全球 AI 前沿研究再度把目光投向游戏。</p><p class="why"><b>为什么值得看</b> 游戏既是 AI 的落地场景，也是研究环境；可留意其中具体的生产环节变化。</p></div>
+</article></section>
+<div class="takeaway"><div class="lbl">今日判断</div><p>推理托管和开放权重正把模型变成廉价基础设施，成本工程比模型能力更值得关注。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>3 次模型调用</span><span>$0.0036</span><span>生成于 2026-12-01 19:44</span><span><a href="index.html">最新一期</a></span></footer>
+</div>
+</body>
+</html>

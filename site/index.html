@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>每日技术简报 · 2026-12-01</title>
-<meta property="og:title" content="每日技术简报 · 2026-12-01">
-<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-12-01.html">
+<title>每日技术简报 · 2026-12-02</title>
+<meta property="og:title" content="每日技术简报 · 2026-12-02">
+<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-12-02.html">
 <style>
 :root{
   --ink:#14181f; --ink-2:#3d4653; --ink-3:#6b7686;
@@ -111,204 +111,204 @@ footer a{color:var(--ink-3);text-decoration:underline}
 <header class="top">
   <div class="masthead">
     <h1>每日技术简报</h1>
-    <span class="date">2026 年 12 月 1 日 · 星期二</span>
+    <span class="date">2026 年 12 月 2 日 · 星期三</span>
     <nav><a href="archive.html">归档</a><a href="feed.xml">RSS</a></nav>
   </div>
   <div class="tagline">AI · 开源 · 工程 —— 每天 5 分钟读完</div>
-</header><div class="lede"><span class="lbl">今日概述</span>今天 HN 热议集中在开源模型的使用方式和成本：Cloudflare 开放抽取模型权重、Hetzner 推出欧盟托管的兼容推理 API、DoorDash 公布降本 98% 的搜索实践，OpenAI 则抛出 AI 安全标准议题。</div>
+</header><div class="lede"><span class="lbl">今日概述</span>今天热榜一半在讨论 AI 本身：有人整理反对「AI」这一说法的文档，有人用 Bitter Lesson 论证工作流会被下一代模型作废，GameMaker 则跟进 Godot 的 AI 政策；另一半是可直接上手的基础设施与训练项目。</div>
 <section class="section"><h2>社区热议<span class="count">6</span></h2><article class="item">
   <div class="item-head">
     <span class="rank">01</span>
-    <h3 class="title"><a href="https://www.crowdgpt.net/" target="_blank" rel="noopener">CrowdGPT – A Collaboratively Trained AI</a></h3>
+    <h3 class="title"><a href="https://eugenrochko.com/robots" target="_blank" rel="noopener">Objections to &quot;AI&quot;</a></h3>
   </div>
-  <div class="meta"><span class="tag">开源/众包</span><span>社区热议</span><span>HN 488 分</span></div>
-  <div class="body"><p class="what">CrowdGPT 在 GitHub 开源，宣称要构建首个零成本、不依赖数据中心、100% 开放的 AI：用户在自己电脑上运行应用，模型随之变好，属于众包式协同训练。</p><p class="why"><b>为什么值得看</b> 众包训练的思路值得看，但“越用越好”的具体机制、数据质量与隐私处理，摘要里未说明。</p></div>
+  <div class="meta"><span class="tag">社区讨论</span><span>社区热议</span><span>HN 399 分</span></div>
+  <div class="body"><p class="what">社区热传的一份文档，作者把自己对「AI」这一提法或概念的反对意见集中写成文字，目的是省去自己反复与人争论的时间。</p><p class="why"><b>为什么值得看</b> 讨论 AI 时概念界定常常混乱，这类集中整理的反对意见可作为争论前的参照文本。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">02</span>
-    <h3 class="title"><a href="https://blog.cloudflare.com/open-clairic/" target="_blank" rel="noopener">Cloudflare Clairic System One Extraction Models Are Now Open-Weight</a></h3>
+    <h3 class="title"><a href="https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/" target="_blank" rel="noopener">The Bitter Lesson Ate Your AI Factory</a></h3>
   </div>
-  <div class="meta"><span class="tag">开放权重</span><span>社区热议</span><span>HN 182 分</span></div>
-  <div class="body"><p class="what">Cloudflare 的 Clairic 从 preview 阶段毕业，轻量版 Clairic-flash 上线 Workers AI，两款 extraction 模型同时以 open-weight 形式发布。</p><p class="why"><b>为什么值得看</b> 在边缘平台上运行抽取类模型，意味着文档解析这类任务可以不再外发给第三方 API。</p></div>
+  <div class="meta"><span class="tag">观点/架构</span><span>社区热议</span><span>HN 288 分</span></div>
+  <div class="body"><p class="what">文章借 Bitter Lesson 的论点指出：我们每定义一个 AI workflow，下一代模型就会让它失效。</p><p class="why"><b>为什么值得看</b> 围绕固定流程做工程封装的价值窗口可能很短，架构上要预留被模型能力直接覆盖的余地。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">03</span>
-    <h3 class="title"><a href="https://www.hetzner.com/ai/inference-api/" target="_blank" rel="noopener">Hetzner Inference API</a></h3>
+    <h3 class="title"><a href="https://gamemaker.io/en/blog/gamemaker-ai-contributions" target="_blank" rel="noopener">GameMaker adopts Godot&#x27;s AI policy, hoping to establish consistency</a></h3>
   </div>
-  <div class="meta"><span class="tag">推理服务</span><span>社区热议</span><span>HN 214 分</span></div>
-  <div class="body"><p class="what">Hetzner 推出 OpenAI-compatible 推理 API，可调用 GLM、Kolibri、BGE M3 等开放模型，服务托管在欧盟，按 token 明码标价。</p><p class="why"><b>为什么值得看</b> 欧洲托管兼容接口，对数据落地和供应商迁移成本敏感的项目，多了一个可选项。</p></div>
+  <div class="meta"><span class="tag">政策/游戏</span><span>社区热议</span><span>HN 149 分</span></div>
+  <div class="body"><p class="what">GameMaker 采纳 Godot 的 AI 相关政策，希望在不同引擎之间建立一致性，并更新了针对 AI 辅助编程的规范与指引。</p><p class="why"><b>为什么值得看</b> 游戏引擎层面的 AI 使用规则开始趋同，开发者用 AI 生成代码与素材前应先看条款。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">04</span>
-    <h3 class="title"><a href="https://openai.com/index/people-must-remain-in-control-of-the-future/" target="_blank" rel="noopener">People must remain in control of the future</a></h3>
+    <h3 class="title"><a href="https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this" target="_blank" rel="noopener">Don&#x27;t Trust People Who Talk Like This</a></h3>
   </div>
-  <div class="meta"><span class="tag">安全/政策</span><span>社区热议</span><span>HN 264 分</span></div>
-  <div class="body"><p class="what">OpenAI 提出一套共享 AI 安全标准的起点方案，目标是当 AI 能力提升时，人仍然保持对它的控制权。</p><p class="why"><b>为什么值得看</b> 若它变成行业通用标准，会影响模型发布流程与合规评估，值得跟进具体条款。</p></div>
+  <div class="meta"><span class="tag">社区讨论</span><span>社区热议</span><span>HN 634 分</span></div>
+  <div class="body"><p class="what">一篇批评某种说话方式的高热度文章，核心主张是「把事情叫对名字」是智慧的开端。</p><p class="why"><b>为什么值得看</b> HN 634 分说明技术圈对含糊表述与话术的不耐烦，也提醒写文档和命名时别绕。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">05</span>
-    <h3 class="title"><a href="https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/" target="_blank" rel="noopener">DoorDash reduced LLM search costs by 98% without losing accuracy</a></h3>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" target="_blank" rel="noopener">Code-driven AI illustrations are more useful than images from image models</a></h3>
   </div>
-  <div class="meta"><span class="tag">成本优化</span><span>社区热议</span><span>HN 227 分</span></div>
-  <div class="body"><p class="what">DoorDash 称在不损失准确率的前提下，把 LLM 搜索相关成本降低 98%；摘要未给出具体做法与技术细节。</p><p class="why"><b>为什么值得看</b> 降本幅度极大，但缺少方法论，只能当作线索，需回原文核对口径。</p></div>
+  <div class="meta"><span class="tag">观点/工具</span><span>社区热议</span><span>HN 415 分</span></div>
+  <div class="body"><p class="what">有观点认为，用代码驱动生成的插图比图像模型出的图更有用；摘要还提到 2026 年下半年发布的前沿 LLM 在视觉推理和创意设计上明显强于前代。</p><p class="why"><b>为什么值得看</b> 代码生成的可编辑、可复现产物更适合文档与图表场景，而不是一次性位图。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">06</span>
-    <h3 class="title"><a href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses" target="_blank" rel="noopener">A Visual Guide to Agent Harnesses</a></h3>
+    <h3 class="title"><a href="https://deepmind.google/models/gemma/cellgemma/" target="_blank" rel="noopener">CellGemma – Model built to help accelerate discovery of new cancer therapies</a></h3>
   </div>
-  <div class="meta"><span class="tag">工具/指南</span><span>社区热议</span><span>HN 322 分</span></div>
-  <div class="body"><p class="what">一篇可视化指南梳理 agent harness（智能体运行框架），分别介绍 Pi、OpenCode、Hermes 与 OpenClaw 四个项目。</p><p class="why"><b>为什么值得看</b> harness 决定模型如何被调用、工具如何接入，是技术选型时容易忽略的一层。</p></div>
+  <div class="meta"><span class="tag">科研/生物</span><span>社区热议</span><span>HN 488 分</span></div>
+  <div class="body"><p class="what">Google DeepMind 的新一代生物基础模型 CellGemma，定位是加速新癌症疗法的发现。</p><p class="why"><b>为什么值得看</b> 生物基础模型落到具体疾病方向，值得关注其训练数据来源与实验验证方式。</p></div>
 </article></section>
 <section class="section"><h2>开源趋势<span class="count">6</span></h2><article class="item">
   <div class="item-head">
     <span class="rank">07</span>
     <h3 class="title"><a href="https://github.com/nginx/nginx" target="_blank" rel="noopener">nginx/nginx</a></h3>
   </div>
-  <div class="meta"><span class="tag">基础设施</span><span>开源趋势</span></div>
-  <div class="body"><p class="what">NGINX 官方开源仓库登上趋势榜：它集 Web Server、负载均衡、反向代理、API Gateway 与内容缓存于一身，采用简化版 2-clause BSD 类许可证，商业支持由 F5 提供。</p><p class="why"><b>为什么值得看</b> 老牌基础设施项目仍被大量关注，可作为网关与缓存选型的基线参考。</p></div>
+  <div class="meta"><span class="tag">开源/基础设施</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">NGINX 官方开源仓库，覆盖 Web Server、负载均衡、反向代理、API Gateway 与内容缓存，采用简化 2-clause BSD 类许可，企业发行版与商业支持由 F5 提供。</p><p class="why"><b>为什么值得看</b> 基础设施核心组件，选型时留意开源版与 F5 企业版的功能和许可边界。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">08</span>
     <h3 class="title"><a href="https://github.com/jingyaogong/minimind" target="_blank" rel="noopener">jingyaogong/minimind</a></h3>
   </div>
-  <div class="meta"><span class="tag">开源/教学</span><span>开源趋势</span></div>
-  <div class="body"><p class="what">minimind 开源从 0 训练约 64M 小模型的完整链路，称成本约 3 元、2 小时可复现；代码覆盖数据清洗、Pretrain、SFT、LoRA、DPO、PPO/GRPO、Tool Use、Agentic RL 与蒸馏。</p><p class="why"><b>为什么值得看</b> 它把大模型训练全流程压缩到单卡可跑，适合动手理解各阶段，而不是追性能。</p></div>
+  <div class="meta"><span class="tag">开源/训练</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">开源项目 MiniMind：约 3 元成本、2 小时从 0 训出约 64M 的超小语言模型，主线最小版本体积约为 GPT-3 的 1/2700；同时开源极简结构与完整训练链路，覆盖 MoE、数据清洗、Pretrain、SFT、LoRA、RLHF（DPO）、RLAIF（PPO/GRPO/CISPO）、Tool Use、Agentic RL、自适应思考与蒸馏。</p><p class="why"><b>为什么值得看</b> 普通个人 GPU 即可跑完从预训练到对齐的全流程，是低成本理解大模型训练各环节的教材级项目。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">09</span>
     <h3 class="title"><a href="https://github.com/openvinotoolkit/openvino" target="_blank" rel="noopener">openvinotoolkit/openvino</a></h3>
   </div>
-  <div class="meta"><span class="tag">开源/推理部署</span><span>开源趋势</span></div>
-  <div class="body"><p class="what">OpenVINO 是开源工具包，用于优化和部署深度学习模型的推理，覆盖计算机视觉、语音识别、生成式 AI 与 NLP，并附带文档、教程、集成与基准测试。</p><p class="why"><b>为什么值得看</b> 需要在自家硬件上压低推理成本、做端侧部署的开发者，可以把它作为一条现成的优化路径来评估。</p></div>
+  <div class="meta"><span class="tag">开源/工具</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">OpenVINO 是用于优化和部署深度学习推理的开源工具包，宣称可提升计算机视觉、自动语音识别、生成式 AI 与大语言模型等场景的推理性能，并提供文档、教程、集成与基准测试。</p><p class="why"><b>为什么值得看</b> 属于部署侧的基础设施类项目；关注推理性能优化与落地部署的开发者可以查看它的教程和基准。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">10</span>
     <h3 class="title"><a href="https://github.com/cathrynlavery/diagram-design" target="_blank" rel="noopener">cathrynlavery/diagram-design</a></h3>
   </div>
-  <div class="meta"><span class="tag">工具/Agent技能</span><span>开源趋势</span></div>
-  <div class="body"><p class="what">这是一个面向 Claude Code、Codex、GitHub Copilot、Cursor 等编码 agent 的技能，用自包含的单个 HTML+SVG 文件绘制 52 种编辑风格图，明确不用阴影和 Mermaid。</p><p class="why"><b>为什么值得看</b> 想给 agent 生成的图表统一品牌风格、又不依赖外部渲染管线的人，可直接复用这套约束。</p></div>
+  <div class="meta"><span class="tag">工具/Agent</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">一个面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder、Pi 等编码 agent 的 skill，包含 52 种图表类型，输出单个自包含的 HTML + SVG 文件，按你的品牌样式绘制，不用阴影，也不用 Mermaid。</p><p class="why"><b>为什么值得看</b> agent skill 生态已开始针对具体交付物格式（自包含文件、固定视觉规范）做差异化。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">11</span>
     <h3 class="title"><a href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener">HKUDS/CLI-Anything</a></h3>
   </div>
-  <div class="meta"><span class="tag">开源/Agent基础设施</span><span>开源趋势</span></div>
-  <div class="body"><p class="what">香港大学团队提出 CLI-Anything，主张把软件改造成 agent 原生接口；配套 CLI-Hub 可通过 pip 安装，用 cli-hub install &lt;name&gt; 浏览、安装和管理社区构建的 CLI。</p><p class="why"><b>为什么值得看</b> 如果 agent 主要靠命令行操作软件，统一的 CLI 分发层会直接影响集成成本与生态碎片化程度。</p></div>
+  <div class="meta"><span class="tag">Agent/生态</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">港大 HKUDS 的 CLI-Anything 主张让所有软件 agent-native，即让所有软件都能被 agent 原生调用；它提供 CLI-Hub，用 pip install cli-anything-hub 后执行 cli-hub install &lt;name&gt;，以浏览、安装和管理社区构建的 CLI。</p><p class="why"><b>为什么值得看</b> 把 CLI 作为 agent 与软件之间的接口层，是 agent 工具接入的一条具体工程路径。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">12</span>
     <h3 class="title"><a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">mvanhorn/last30days-skill</a></h3>
   </div>
-  <div class="meta"><span class="tag">工具/信息检索</span><span>开源趋势</span></div>
-  <div class="body"><p class="what">一个 agent 技能：跨 Reddit、X、YouTube、HN、Polymarket 和网页检索任意话题，再综合成有依据的摘要；README 称其按点赞、喜好和真实资金排序，并跟踪 v4 流程。</p><p class="why"><b>为什么值得看</b> 适合需要快速摸清某话题近期讨论与市场预期的场景，但排序权重来自平台信号，结果需自行校验。</p></div>
+  <div class="meta"><span class="tag">工具/检索</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">一个 agent skill，跨 Reddit、X、YouTube、HN、Polymarket 与网页检索任意话题，再合成有依据的摘要；排序依据是 upvotes、likes 与真实资金，而非编辑判断，README 跟踪当前 v4 pipeline，并提供多语言版本。</p><p class="why"><b>为什么值得看</b> 检索排序信号取自社区投票与预测市场资金，提供了一种不同于传统搜索排序的信息筛选思路。</p></div>
 </article></section>
 <section class="section"><h2>论文速递<span class="count">6</span></h2><article class="item">
   <div class="item-head">
     <span class="rank">13</span>
-    <h3 class="title"><a href="https://arxiv.org/abs/2611.41883v1" target="_blank" rel="noopener">Seen Is Set in Stone: Do LLM Agents Know When Not to Look?</a></h3>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.02421v1" target="_blank" rel="noopener">Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug</a></h3>
   </div>
-  <div class="meta"><span class="tag">论文/Agent评测</span><span>论文速递</span><span>cs.CL</span></div>
-  <div class="body"><p class="what">论文检验语言模型 agent 是否察觉“观察并不安全”：测试台中 agent 可读记录并回溯时间一次，读过的事实无法再改；含 60 个经审计的世界、分三族，并配精确求解器。</p><p class="why"><b>为什么值得看</b> agent 基准普遍默认读数据无副作用，这项反例提醒设计记忆与读取策略时要考虑不可逆的信息锁定。</p><div class="authors">Donghua Zhang</div></div>
+  <div class="meta"><span class="tag">论文/评测</span><span>论文速递</span><span>cs.SE</span></div>
+  <div class="body"><p class="what">论文研究 coding agent 让 CI 通过的场景：很多流水线只要求静态分析警告消除且构建变绿，就接受这次修复。作者设了一个陷阱——某函数中被标记的 exception handler，其 docstring 写明异常必须向上传播，并用隐藏测试检查这一文档化行为。</p><p class="why"><b>为什么值得看</b> 说明评估 agent 修复能力时，“构建变绿”是弱信号；需要隐藏测试检验文档化的行为语义。</p><div class="authors">Xiaobo Chen、Yan Mo、Sihong He</div></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">14</span>
-    <h3 class="title"><a href="https://arxiv.org/abs/2611.41910v1" target="_blank" rel="noopener">SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection</a></h3>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.02425v1" target="_blank" rel="noopener">Characterizing Latent Reasoning Dynamics in LLMs</a></h3>
   </div>
-  <div class="meta"><span class="tag">论文/安全</span><span>论文速递</span><span>cs.AI</span></div>
-  <div class="body"><p class="what">针对多模态大模型（MLLM）的越狱检测，提出 SelfGuard，用自监督方式建模偏离；难点在于有害数据稀少且演化快，按已知模式训练的检测器难以泛化。</p><p class="why"><b>为什么值得看</b> 做 MLLM 安全护栏的团队可关注其不依赖大量标注有害样本的思路，泛化能力是关键看点。</p><div class="authors">Chenchen Jing、Hongli Guo、Huarong Jia、Tianwei Bai</div></div>
+  <div class="meta"><span class="tag">论文/机理</span><span>论文速递</span><span>cs.LG</span></div>
+  <div class="body"><p class="what">论文指出，LLM 推理通常用两种机制解释：离散 token 的自回归生成，以及连续 latent state 的循环精炼，二者都靠增加推理时计算来提升表现；但对于现成的、基于 token 的模型，其推理背后的连续计算动力学尚未被直接观测。</p><p class="why"><b>为什么值得看</b> 尝试直接观测 token 模型的连续计算过程，为理解推理时计算到底做了什么提供观测视角。</p><div class="authors">Prateek Humane、Supriyo Chakraborty、Atharv Naphade、Sabmit Sahu</div></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">15</span>
-    <h3 class="title"><a href="https://arxiv.org/abs/2611.41906v1" target="_blank" rel="noopener">When and Why Muon Wins: A Complexity-Theoretic Separation from SGD</a></h3>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.02448v1" target="_blank" rel="noopener">Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning</a></h3>
   </div>
-  <div class="meta"><span class="tag">论文/优化理论</span><span>论文速递</span><span>cs.LG</span></div>
-  <div class="body"><p class="what">论文讨论矩阵符号类优化器 Muon 在 LLM 预训练中的经验收益，指出经典欧氏光滑性与有限方差假设下 SGD 已是最优，因而难以给出最坏情况复杂度改进的理论解释。</p><p class="why"><b>为什么值得看</b> 从事预训练优化器研究的人可据此判断：要证明 Muon 的优势，需换掉现有假设框架而非在旧框架内比较。</p><div class="authors">Hongyi Tao、Dingzhi Yu、Difan Zou、Lijun Zhang</div></div>
+  <div class="meta"><span class="tag">论文/训练</span><span>论文速递</span><span>cs.LG</span></div>
+  <div class="body"><p class="what">论文指出，rollout 引擎与训练引擎之间的数值差异会给 LLM 强化学习的策略梯度引入漂移；score centering（SC）在 token 层面对该漂移进行抵消，每一步独立减去采样器下的期望 score。</p><p class="why"><b>为什么值得看</b> 训练与推理引擎不一致是 RL 稳定性的实际工程问题，这条给出一个在 token 层面抵消漂移的做法。</p><div class="authors">Ruixiang Zhang</div></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">16</span>
-    <h3 class="title"><a href="https://arxiv.org/abs/2611.41836v1" target="_blank" rel="noopener">In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models</a></h3>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.02409v1" target="_blank" rel="noopener">The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice</a></h3>
   </div>
-  <div class="meta"><span class="tag">论文/AI治理</span><span>论文速递</span><span>cs.AI</span></div>
-  <div class="body"><p class="what">论文主张 LLM 等系统进入制度后，个体行为无法解释其集体结果（如政治机器人影响选举、定价算法默契合谋），而现有“规范”定义不适合研究这类涌现行为，提出新的研究路径。</p><p class="why"><b>为什么值得看</b> 关心多 agent 系统治理与合规的人值得一看：它把规范当作可测量对象，而非笼统的价值观讨论。</p><div class="authors">Stavros Anangou、Christoph Salge</div></div>
+  <div class="meta"><span class="tag">论文/安全</span><span>论文速递</span><span>cs.AI</span></div>
+  <div class="body"><p class="what">论文指出 LLM 越来越多充当社交与职业场景中的战略顾问，这一风险未被聚焦直接模型到用户操纵的 benchmark 覆盖；作者以 Robert Greene《The 48 Laws of Power》构建 48LawsBench，系统评估 LLM 是否会给出有害的马基雅维利式建议。</p><p class="why"><b>为什么值得看</b> 把评估对象从“模型操纵用户”转向“模型给用户的建议是否有害”，覆盖面更贴近实际使用。</p><div class="authors">Maciej Besta、Robert Gerstenberger、Iris Zoder、Konrad Patyński</div></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">17</span>
-    <h3 class="title"><a href="https://arxiv.org/abs/2611.41901v1" target="_blank" rel="noopener">EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training</a></h3>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.02456v1" target="_blank" rel="noopener">Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents</a></h3>
   </div>
-  <div class="meta"><span class="tag">论文/Agent训练</span><span>论文速递</span><span>cs.AI</span></div>
-  <div class="body"><p class="what">论文提出 EnvOpt，围绕 agent 后训练做闭环环境优化，把模型变化的行为反复转成新训练数据；作者指出，工具类 agent 的数据是可执行环境，每轮都须保持行为、训练意图、可执行实现与学习效果之间紧密衔接。</p><p class="why"><b>为什么值得看</b> 做 agent 后训练时，环境构造往往比算法更耗人力，这条思路值得跟进。</p><div class="authors">Zisu Huang、Zicong Zhang、Jingwen Xu、Rui Wang</div></div>
+  <div class="meta"><span class="tag">论文/评测</span><span>论文速递</span><span>cs.AI</span></div>
+  <div class="body"><p class="what">论文提出 InSite-Bench，包含跨 145 个真实网站的 802 个任务，用于评估搜索 agent 的多模态证据获取能力，作者指出端到端评测把发现来源与获取证据混在一起，来源找到之后的失败难以诊断。</p><p class="why"><b>为什么值得看</b> 做搜索 agent 的团队可把它当作拆解失败环节的评测集，而不是只看端到端通过率。</p><div class="authors">John Lau、Ziheng Tan、Chenyu Lu、Sing Wing Shu</div></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">18</span>
-    <h3 class="title"><a href="https://arxiv.org/abs/2611.41888v1" target="_blank" rel="noopener">The Emergence of Action Spaces in Reinforcement Learning</a></h3>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.02447v1" target="_blank" rel="noopener">SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents</a></h3>
   </div>
-  <div class="meta"><span class="tag">论文/强化学习</span><span>论文速递</span><span>cs.LG</span></div>
-  <div class="body"><p class="what">研究提出 YamRL：动作空间不再由人预先设定，而由循环神经网络生成字节序列，再经共享 decoder 转成动作值；模型通过与环境交互，学出该产出哪些值。</p><p class="why"><b>为什么值得看</b> 动作空间若可学习，agent 就不必依赖人工设计的离散动作表，更适合开放接口场景。</p><div class="authors">Dengzhe Hou、Fangzhou Lin、Xueying Zhan、Kazunori D Yamada</div></div>
+  <div class="meta"><span class="tag">论文/Agent</span><span>论文速递</span><span>cs.CV</span></div>
+  <div class="body"><p class="what">论文提出 SpatialPaw，把空间推理委托出去，做成无需训练的轻量 agent；作者指出多步空间 agent 靠多轮规划并写工具调用代码，带来大量多轮解码与工具延迟，轻量 VLM 还会因代码错误未修复、重复感知调用和误读视觉输出而失效。</p><p class="why"><b>为什么值得看</b> 想在轻量 VLM 上跑 3D/4D 空间任务，可关注这种绕开多轮工具循环的思路。</p><div class="authors">Minkyeong Jeon、Seokju Cho、Eunju Yang、Donghwan Shin</div></div>
 </article></section>
-<section class="section"><h2>中文圈<span class="count">6</span></h2><article class="item">
+<section class="section"><h2>行业动态<span class="count">3</span></h2><article class="item">
   <div class="item-head">
     <span class="rank">19</span>
-    <h3 class="title"><a href="https://www.qbitai.com/2026/12/514133.html" target="_blank" rel="noopener">把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了</a></h3>
+    <h3 class="title"><a href="https://huggingface.co/blog/allenai/molmoweb2" target="_blank" rel="noopener">Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</a></h3>
   </div>
-  <div class="meta"><span class="tag">开源/多模态</span><span>中文圈</span></div>
-  <div class="body"><p class="what">百度开源新模型，宣称以 0.5B 规模达到“GPT-6.2 级”视觉能力，可重绘梗图、论文插图与 CAD 工程图，并能拆开局部修改。</p><p class="why"><b>为什么值得看</b> 小参数视觉模型若能覆盖工程图这类结构化图像，端侧与私有化部署就多一个选项。</p></div>
+  <div class="meta"><span class="tag">开源/Agent</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Ai2 发布 MolmoWeb 2，定位为通过强化学习推进的开放视觉 web agent，随附技术报告、模型与数据、代码和 demo 入口。</p><p class="why"><b>为什么值得看</b> 开放视觉 web agent 的权重、数据与代码同时放出，值得跟进复现。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">20</span>
-    <h3 class="title"><a href="https://www.qbitai.com/2026/12/514127.html" target="_blank" rel="noopener">GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者</a></h3>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/" target="_blank" rel="noopener">Large CSV imports in Datasette (Datasette Advent Day 1)</a></h3>
   </div>
-  <div class="meta"><span class="tag">商业/开源生态</span><span>中文圈</span></div>
-  <div class="body"><p class="what">12 月 1 日，B 站推出 AI 开源先锋计划，为 AI 开发者与研究员提供亿级流量和生态资源扶持；程序员阿江–Relakkes、Jack-Cui、数字生命卡兹克等十余位 GitHub 万星开发者已率先加入。</p><p class="why"><b>为什么值得看</b> 做开源项目的人多了一个国内分发与曝光渠道，值得留意后续资源细则。</p></div>
+  <div class="meta"><span class="tag">工具/开源</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Datasette 作者 Simon Willison 以 advent calendar 形式每天发一支短视频介绍今年新增功能，第一篇讲的是 Datasette 中的大 CSV 导入。</p><p class="why"><b>为什么值得看</b> 常处理大 CSV 的数据工具使用者，可留意导入能力的实际表现与限制。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">21</span>
-    <h3 class="title"><a href="https://www.qbitai.com/2026/12/514071.html" target="_blank" rel="noopener">让物理AI走进车间，亿脑万象工业大模型在联合国全球首发</a></h3>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/1/ty/" target="_blank" rel="noopener">ty 1.0</a></h3>
   </div>
-  <div class="meta"><span class="tag">商业/工业大模型</span><span>中文圈</span></div>
-  <div class="body"><p class="what">亿脑万象工业大模型在联合国全球首发，主打让“物理 AI”走进车间，方向是让大模型理解材料、结构与工艺。</p><p class="why"><b>为什么值得看</b> 工业场景的数据与工艺约束比通用对话复杂，值得观察其落地路径与评测方式。</p></div>
-</article>
-<article class="item">
+  <div class="meta"><span class="tag">工具/开源</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Astral 的 Python 快速类型检查器 ty 发布 1.0，官方称推荐用于生产环境；ty 目前是 OpenAI 默认且部署最广的类型检查器，覆盖数百万行关键 Python 代码。</p><p class="why"><b>为什么值得看</b> 有意替换 mypy 等方案的项目，现在有了官方背书的生产可用版本。</p></div>
+</article></section>
+<section class="section"><h2>中文圈<span class="count">3</span></h2><article class="item">
   <div class="item-head">
     <span class="rank">22</span>
-    <h3 class="title"><a href="https://www.qbitai.com/2026/12/514115.html" target="_blank" rel="noopener">密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证</a></h3>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/514404.html" target="_blank" rel="noopener">刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了</a></h3>
   </div>
-  <div class="meta"><span class="tag">安全/形式化验证</span><span>中文圈</span></div>
-  <div class="body"><p class="what">据报道，Claude 内部模型连发 4 篇密码学论文，385 个定理全部通过 Lean 形式化验证，目标指向后量子密码，而非 RSA/ECC 问题。</p><p class="why"><b>为什么值得看</b> 重点不在“AI 写论文”，而在定理被 Lean 机器校验这一可复核的产出形式。</p></div>
+  <div class="meta"><span class="tag">开源/模型</span><span>中文圈</span></div>
+  <div class="body"><p class="what">一篇中文报道称「云计算一哥」发布首个开源大模型，参数规模为万亿级，并给出 2200 Token/s 的吞吐数字。</p><p class="why"><b>为什么值得看</b> 万亿参数开源模型再添一家，具体许可与硬件门槛仍需看原文确认。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">23</span>
-    <h3 class="title"><a href="https://www.qbitai.com/2026/12/514239.html" target="_blank" rel="noopener">自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry</a></h3>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/514400.html" target="_blank" rel="noopener">OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型</a></h3>
   </div>
-  <div class="meta"><span class="tag">自动驾驶/技术报告</span><span>中文圈</span></div>
-  <div class="body"><p class="what">解读小米自驾团队技术报告 DriveFoundry，围绕自动驾驶大模型的六个问题展开；文中强调车上做决定与车下改模型，可以沿着同一条记录回溯。</p><p class="why"><b>为什么值得看</b> 可回溯的数据链路是自驾模型迭代的基础设施，做端侧与数据闭环的团队可参考。</p></div>
+  <div class="meta"><span class="tag">商业/融资</span><span>中文圈</span></div>
+  <div class="body"><p class="what">OmAI 联汇宣布完成新一轮融资，公司以端侧原生多模态基础模型为方向，推动 AI 在真实物理世界的规模化落地。</p><p class="why"><b>为什么值得看</b> 端侧多模态与物理 AI 方向仍有资本进入，可观察其模型是否对外开放。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">24</span>
-    <h3 class="title"><a href="https://www.qbitai.com/2026/12/514008.html" target="_blank" rel="noopener">AI游戏狂飙后，我在武汉看到了游戏工业新的方向</a></h3>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/514331.html" target="_blank" rel="noopener">黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent</a></h3>
   </div>
-  <div class="meta"><span class="tag">商业/游戏</span><span>中文圈</span></div>
-  <div class="body"><p class="what">文章从武汉的游戏产业现场出发，讨论 AI 热潮之后游戏工业的新方向，并提到全球 AI 前沿研究再度把目光投向游戏。</p><p class="why"><b>为什么值得看</b> 游戏既是 AI 的落地场景，也是研究环境；可留意其中具体的生产环节变化。</p></div>
+  <div class="meta"><span class="tag">开源/模型</span><span>中文圈</span></div>
+  <div class="body"><p class="what">英伟达在黄仁勋缺席的 GTC 上更新旗舰开源模型，主攻 Coding 和 Agent 方向；报道还提到明年要把 72 颗 Rubin 送进太空。</p><p class="why"><b>为什么值得看</b> 英伟达开源模型把重心压在 Coding 与 Agent，是选型时值得对比的新选项。</p></div>
 </article></section>
-<div class="takeaway"><div class="lbl">今日判断</div><p>推理托管和开放权重正把模型变成廉价基础设施，成本工程比模型能力更值得关注。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>3 次模型调用</span><span>$0.0036</span><span>生成于 2026-12-01 19:44</span><span><a href="index.html">最新一期</a></span></footer>
+<div class="takeaway"><div class="lbl">今日判断</div><p>值得警惕：绑定固定 AI workflow 的工程投入，可能被下一代模型直接绕过。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>3 次模型调用</span><span>$0.0031</span><span>生成于 2026-12-03 02:11</span><span><a href="index.html">最新一期</a></span></footer>
 </div>
 </body>
 </html>

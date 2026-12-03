@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-03 02:11",
-  "lede": "今天热榜一半在讨论 AI 本身：有人整理反对「AI」这一说法的文档，有人用 Bitter Lesson 论证工作流会被下一代模型作废，GameMaker 则跟进 Godot 的 AI 政策；另一半是可直接上手的基础设施与训练项目。",
-  "takeaway": "值得警惕：绑定固定 AI workflow 的工程投入，可能被下一代模型直接绕过。",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-04 06:05",
+  "lede": "今日热帖在两端拉扯：一端是 Prelude 9B、MiniMind 这类可复现的开源模型与完整训练链路，另一端是对“开源落后多少”“别再谈治愈癌症”的反思；安全侧 Tailscale 把后量子密钥交换推进到组网层。",
+  "takeaway": "最该注意 Tailscale 的后量子密钥交换：先存后解已从假设变成今天就该处理的工程项。",
   "degraded": false,
   "usage": {
     "requests": 3,
     "failures": 0,
-    "prompt_tokens": 3232,
-    "completion_tokens": 4416,
-    "cache_hit_tokens": 384,
-    "cost_usd": 0.003078,
+    "prompt_tokens": 3315,
+    "completion_tokens": 7242,
+    "cache_hit_tokens": 0,
+    "cost_usd": 0.004842,
     "peak": false
   },
   "sources": [
     {
       "source": "hn",
       "category": "社区热议",
-      "got": 20,
+      "got": 16,
       "error": null
     },
     {
@@ -29,8 +29,8 @@
     {
       "source": "arxiv",
       "category": "论文速递",
-      "got": 20,
-      "error": null
+      "got": 0,
+      "error": "fetch failed: https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.CL+OR+cat%3Acs.LG+OR+cat%3Acs.SE&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending :: HTTP Error 42"
     },
     {
       "source": "hf-blog",
@@ -59,99 +59,99 @@
   ],
   "items": [
     {
-      "title": "Objections to \"AI\"",
-      "url": "https://eugenrochko.com/robots",
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-02T14:34:39+00:00",
-      "points": 399,
-      "score": 4.3281,
-      "summary": "A document to save me time arguing about this.",
+      "published": "2026-12-03T17:20:53+00:00",
+      "points": 459,
+      "score": 4.3031,
+      "summary": "Today we're opening Rex up to everyone and removing the waitlist. No invite or account needed.\nYou can download it now .",
       "authors": [],
       "analysis": {
-        "what": "社区热传的一份文档，作者把自己对「AI」这一提法或概念的反对意见集中写成文字，目的是省去自己反复与人争论的时间。",
-        "why": "讨论 AI 时概念界定常常混乱，这类集中整理的反对意见可作为争论前的参照文本。",
-        "tag": "社区讨论"
+        "what": "Rex 取消 waitlist，向所有人开放，无需邀请或账号即可直接下载；摘要未说明其具体功能与收费方式。",
+        "why": "从控量邀请转为完全放开，说明其进入拉新阶段；能力与限制摘要未提，需自行试用判断。",
+        "tag": "产品动态"
       }
     },
     {
-      "title": "The Bitter Lesson Ate Your AI Factory",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "url": "https://www.grilled.media/feed-a-bee/",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-02T11:52:13+00:00",
-      "points": 288,
-      "score": 4.0375,
-      "summary": "For every AI workflow we define, the next model makes it useless.",
+      "published": "2026-12-03T14:43:06+00:00",
+      "points": 466,
+      "score": 4.1334,
+      "summary": "Consultants hired by the pesticide giant boasted of plans to \"own the conversation online,\" documents reveal",
       "authors": [],
       "analysis": {
-        "what": "文章借 Bitter Lesson 的论点指出：我们每定义一个 AI workflow，下一代模型就会让它失效。",
-        "why": "围绕固定流程做工程封装的价值窗口可能很短，架构上要预留被模型能力直接覆盖的余地。",
-        "tag": "观点/架构"
+        "what": "文件显示，Bayer 雇用的顾问曾声称要“own the conversation online”，其“Feed a Bee”活动被用于对抗蜜蜂保护相关措施。",
+        "why": "企业公益营销被当作政策博弈工具；涉及舆情与公共数据的项目，需留意这类资金来源与话术。",
+        "tag": "商业调查"
       }
     },
     {
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-02T14:48:05+00:00",
-      "points": 149,
-      "score": 3.9872,
-      "summary": "An update on the policies and guidelines set in place for GameMaker in the future of AI-Assisted programming.",
+      "published": "2026-12-03T18:29:02+00:00",
+      "points": 196,
+      "score": 4.0723,
+      "summary": "Tailscale 1.106 adds post-quantum key exchange to protect against “harvest now, decrypt later” attacks.",
       "authors": [],
       "analysis": {
-        "what": "GameMaker 采纳 Godot 的 AI 相关政策，希望在不同引擎之间建立一致性，并更新了针对 AI 辅助编程的规范与指引。",
-        "why": "游戏引擎层面的 AI 使用规则开始趋同，开发者用 AI 生成代码与素材前应先看条款。",
-        "tag": "政策/游戏"
+        "what": "Tailscale 1.106 加入后量子密钥交换，用于防御“harvest now, decrypt later”式的先收集、后解密攻击。",
+        "why": "PQC 在组网层先落地，对需要长期保密的传输链路是成本较低的升级路径。",
+        "tag": "安全"
       }
     },
     {
-      "title": "Don't Trust People Who Talk Like This",
-      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-02T12:37:23+00:00",
-      "points": 634,
-      "score": 3.7745,
-      "summary": "The beginning of wisdom is calling things by their right names.",
+      "published": "2026-12-03T17:32:51+00:00",
+      "points": 589,
+      "score": 3.3885,
+      "summary": "We're proud to announce Prelude 9B, the first official model from the OpenEuroLLM consortium.",
       "authors": [],
       "analysis": {
-        "what": "一篇批评某种说话方式的高热度文章，核心主张是「把事情叫对名字」是智慧的开端。",
-        "why": "HN 634 分说明技术圈对含糊表述与话术的不耐烦，也提醒写文档和命名时别绕。",
-        "tag": "社区讨论"
+        "what": "OpenEuroLLM 联盟发布首个官方模型 Prelude 9B，将其定位为开放的欧洲模型；摘要未给出具体评测结果。",
+        "why": "欧洲公共资金支持的开放权重模型开始出成品，值得与现有开源基线做同条件对比。",
+        "tag": "开源模型"
       }
     },
     {
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "title": "I wish we’d stop talking about how we’re going to cure cancer",
+      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-02T01:56:11+00:00",
-      "points": 415,
-      "score": 3.5084,
-      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …",
+      "published": "2026-12-03T12:40:15+00:00",
+      "points": 1205,
+      "score": 3.315,
+      "summary": "",
       "authors": [],
       "analysis": {
-        "what": "有观点认为，用代码驱动生成的插图比图像模型出的图更有用；摘要还提到 2026 年下半年发布的前沿 LLM 在视觉推理和创意设计上明显强于前代。",
-        "why": "代码生成的可编辑、可复现产物更适合文档与图表场景，而不是一次性位图。",
-        "tag": "观点/工具"
+        "what": "一篇获 HN 1205 分的帖子，作者主张不要再反复讨论“我们将如何治愈癌症”这类说法，本条无摘要。",
+        "why": "高分反映读者对科研宣传话术的疲劳，具体论点与论据需读原文核对。",
+        "tag": "社区热议"
       }
     },
     {
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-02T08:41:23+00:00",
-      "points": 488,
-      "score": 3.0824,
-      "summary": "Google DeepMind's next-generation biological foundation model built to help accelerate discovery of new cancer therapies",
+      "published": "2026-12-03T16:22:57+00:00",
+      "points": 395,
+      "score": 3.2204,
+      "summary": "",
       "authors": [],
       "analysis": {
-        "what": "Google DeepMind 的新一代生物基础模型 CellGemma，定位是加速新癌症疗法的发现。",
-        "why": "生物基础模型落到具体疾病方向，值得关注其训练数据来源与实验验证方式。",
-        "tag": "科研/生物"
+        "what": "一篇讨论开放权重模型究竟落后多少的帖子，获 HN 395 分，本条未提供摘要与具体数据。",
+        "why": "开源与闭源的差距是关键判断指标，但本条没有可引用数字，不宜据此下结论。",
+        "tag": "开源模型"
       }
     },
     {
@@ -165,9 +165,9 @@
       "summary": "The official NGINX Open Source repository.\nNGINX (pronounced \"engine x\" or \"en-jin-eks\") is the world's most popular Web Server, high performance Load Balancer, Reverse Proxy, API Gateway and Content Cache.\nNGINX is free and open source software, distributed under the terms of a simplified 2-clause BSD-like license .\nEnterprise distributions, commercial support and training are available from F5, Inc .\nImportant\nThe…",
       "authors": [],
       "analysis": {
-        "what": "NGINX 官方开源仓库，覆盖 Web Server、负载均衡、反向代理、API Gateway 与内容缓存，采用简化 2-clause BSD 类许可，企业发行版与商业支持由 F5 提供。",
-        "why": "基础设施核心组件，选型时留意开源版与 F5 企业版的功能和许可边界。",
-        "tag": "开源/基础设施"
+        "what": "NGINX 官方开源仓库的介绍：Web Server、负载均衡、反向代理、API 网关与内容缓存，采用简化 2-clause BSD 类许可，商业支持由 F5 提供。",
+        "why": "作为流量入口的标准组件，许可证宽松、生态成熟，选型时仍是默认参照。",
+        "tag": "开源项目"
       }
     },
     {
@@ -181,9 +181,9 @@
       "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n\"大道至简\"\n中文 | English\n此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。\nMiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\\frac{1}{2700}$，力求让普通个人 GPU 也能快速完成训练与复现。\n项目同时开源了大模型的极简结构与完整训练链路，覆盖 MoE、数据清洗、预训练（Pretrain）、监督微调（SFT）、LoRA、RLHF（DPO）、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等全过程代码。",
       "authors": [],
       "analysis": {
-        "what": "开源项目 MiniMind：约 3 元成本、2 小时从 0 训出约 64M 的超小语言模型，主线最小版本体积约为 GPT-3 的 1/2700；同时开源极简结构与完整训练链路，覆盖 MoE、数据清洗、Pretrain、SFT、LoRA、RLHF（DPO）、RLAIF（PPO/GRPO/CISPO）、Tool Use、Agentic RL、自适应思考与蒸馏。",
-        "why": "普通个人 GPU 即可跑完从预训练到对齐的全流程，是低成本理解大模型训练各环节的教材级项目。",
-        "tag": "开源/训练"
+        "what": "MiniMind 称仅用约 3 元成本、2 小时即可从 0 训出约 64M 参数小模型，并开源 MoE、预训练、SFT、LoRA、DPO 与 PPO/GRPO 等全链路代码。",
+        "why": "规模很小但流程完整，适合在个人 GPU 上跑通大模型训练与对齐的每一步。",
+        "tag": "开源教程"
       }
     },
     {
@@ -197,9 +197,9 @@
       "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference\nOpen-source software toolkit for optimizing and deploying deep learning models.\nDocumentation • Blog • Key Features • Tutorials • Integrations • Benchmarks • Generative AI\nInference Optimization : Boost deep learning performance in computer vision, automatic speech recognition, generative AI, natural language processing with large and small…",
       "authors": [],
       "analysis": {
-        "what": "OpenVINO 是用于优化和部署深度学习推理的开源工具包，宣称可提升计算机视觉、自动语音识别、生成式 AI 与大语言模型等场景的推理性能，并提供文档、教程、集成与基准测试。",
-        "why": "属于部署侧的基础设施类项目；关注推理性能优化与落地部署的开发者可以查看它的教程和基准。",
-        "tag": "开源/工具"
+        "what": "OpenVINO 是优化与部署 AI 推理的开源工具包，面向计算机视觉、语音识别、生成式 AI 和 NLP 的大模型与小模型，文档、教程、集成和基准测试均有入口。",
+        "why": "模型要落到生产或边缘设备时，推理优化工具直接影响延迟与吞吐，可先看其基准测试和集成列表。",
+        "tag": "工具/推理优化"
       }
     },
     {
@@ -210,12 +210,12 @@
       "published": null,
       "points": 0,
       "score": 1.7776,
-      "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\nAn agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.\n52 diagram types. No shadows.",
+      "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\nAn agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.\n54 diagram types. No shadows.",
       "authors": [],
       "analysis": {
-        "what": "一个面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder、Pi 等编码 agent 的 skill，包含 52 种图表类型，输出单个自包含的 HTML + SVG 文件，按你的品牌样式绘制，不用阴影，也不用 Mermaid。",
-        "why": "agent skill 生态已开始针对具体交付物格式（自包含文件、固定视觉规范）做差异化。",
-        "tag": "工具/Agent"
+        "what": "一个面向 Claude Code、Codex、GitHub Copilot、Cursor 等编码 agent 的图表技能，含 54 种图表类型，输出单文件 HTML + SVG，作者明确不用 Mermaid。",
+        "why": "agent 做可视化常卡在样式可控性，单文件 HTML + SVG 便于嵌入与复用，可当作自建 skill 的模板。",
+        "tag": "Agent/可视化"
       }
     },
     {
@@ -229,9 +229,9 @@
       "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\nCLI-Anything: Making ALL Software Agent-Native\nToday's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖.\nCLI-Anything: Bridging the Gap Between AI Agents and the World's Software\n🌐 CLI-Hub : pip install cli-anything-hub then cli-hub install <name> — browse, install, and manage all community-built CLIs.",
       "authors": [],
       "analysis": {
-        "what": "港大 HKUDS 的 CLI-Anything 主张让所有软件 agent-native，即让所有软件都能被 agent 原生调用；它提供 CLI-Hub，用 pip install cli-anything-hub 后执行 cli-hub install <name>，以浏览、安装和管理社区构建的 CLI。",
-        "why": "把 CLI 作为 agent 与软件之间的接口层，是 agent 工具接入的一条具体工程路径。",
-        "tag": "Agent/生态"
+        "what": "HKUDS 的 CLI-Anything 主张让所有软件变成 agent 原生，配套 CLI-Hub：pip install cli-anything-hub 后用 cli-hub install <name> 浏览、安装和管理社区构建的 CLI。",
+        "why": "把软件接口统一收敛到 CLI，是让 agent 调用工具的低成本路径，CLI-Hub 的包管理思路值得参考。",
+        "tag": "开源/Agent"
       }
     },
     {
@@ -245,227 +245,209 @@
       "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary\n/last30days\nEnglish | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский | Українська\nAn AI agent-led search engine scored by upvotes, likes, and real money - not editors.\nThis README tracks the current v4 pipeline.",
       "authors": [],
       "analysis": {
-        "what": "一个 agent skill，跨 Reddit、X、YouTube、HN、Polymarket 与网页检索任意话题，再合成有依据的摘要；排序依据是 upvotes、likes 与真实资金，而非编辑判断，README 跟踪当前 v4 pipeline，并提供多语言版本。",
-        "why": "检索排序信号取自社区投票与预测市场资金，提供了一种不同于传统搜索排序的信息筛选思路。",
+        "what": "一个 AI agent 技能，跨 Reddit、X、YouTube、Hacker News、Polymarket 和网页检索话题，再综合成有依据的摘要，排序依据是点赞与真实下注金额而非编辑。",
+        "why": "用社区投票和预测市场做信源加权，是检索类 skill 中少见的排序设计，可参考其信号取舍。",
         "tag": "工具/检索"
       }
     },
     {
-      "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
-      "url": "https://arxiv.org/abs/2612.02421v1",
-      "category": "论文速递",
-      "source": "arxiv",
-      "published": "2026-12-01T18:54:17+00:00",
-      "points": 0,
-      "score": 1.7577,
-      "summary": "Coding agents are asked to make continuous integration (CI) pass, and many pipelines accept a repair once the static-analysis warning is gone and the build is green. We ask whether a green build means the bug is fixed. We study one trap: a flagged exception handler in a function whose docstring says the exception must propagate. Hidden tests check the documented behavior.",
-      "authors": [
-        "Xiaobo Chen",
-        "Yan Mo",
-        "Sihong He"
-      ],
-      "analysis": {
-        "what": "论文研究 coding agent 让 CI 通过的场景：很多流水线只要求静态分析警告消除且构建变绿，就接受这次修复。作者设了一个陷阱——某函数中被标记的 exception handler，其 docstring 写明异常必须向上传播，并用隐藏测试检查这一文档化行为。",
-        "why": "说明评估 agent 修复能力时，“构建变绿”是弱信号；需要隐藏测试检验文档化的行为语义。",
-        "tag": "论文/评测"
-      }
-    },
-    {
-      "title": "Characterizing Latent Reasoning Dynamics in LLMs",
-      "url": "https://arxiv.org/abs/2612.02425v1",
-      "category": "论文速递",
-      "source": "arxiv",
-      "published": "2026-12-01T18:56:32+00:00",
-      "points": 0,
-      "score": 1.7358,
-      "summary": "Reasoning in LLMs is typically explained through two distinct mechanisms: the autoregressive generation of discrete tokens, and the looped refinement of a continuous latent state. Both improve performance by increasing inference-time computation, yet the continuous computational dynamics underlying an off-the-shelf, token-based model's reasoning have not been directly observed.",
-      "authors": [
-        "Prateek Humane",
-        "Supriyo Chakraborty",
-        "Atharv Naphade",
-        "Sabmit Sahu"
-      ],
-      "analysis": {
-        "what": "论文指出，LLM 推理通常用两种机制解释：离散 token 的自回归生成，以及连续 latent state 的循环精炼，二者都靠增加推理时计算来提升表现；但对于现成的、基于 token 的模型，其推理背后的连续计算动力学尚未被直接观测。",
-        "why": "尝试直接观测 token 模型的连续计算过程，为理解推理时计算到底做了什么提供观测视角。",
-        "tag": "论文/机理"
-      }
-    },
-    {
-      "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.02448v1",
-      "category": "论文速递",
-      "source": "arxiv",
-      "published": "2026-12-01T18:59:31+00:00",
-      "points": 0,
-      "score": 1.5239,
-      "summary": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler.",
-      "authors": [
-        "Ruixiang Zhang"
-      ],
-      "analysis": {
-        "what": "论文指出，rollout 引擎与训练引擎之间的数值差异会给 LLM 强化学习的策略梯度引入漂移；score centering（SC）在 token 层面对该漂移进行抵消，每一步独立减去采样器下的期望 score。",
-        "why": "训练与推理引擎不一致是 RL 稳定性的实际工程问题，这条给出一个在 token 层面抵消漂移的做法。",
-        "tag": "论文/训练"
-      }
-    },
-    {
-      "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
-      "url": "https://arxiv.org/abs/2612.02409v1",
-      "category": "论文速递",
-      "source": "arxiv",
-      "published": "2026-12-01T18:47:45+00:00",
-      "points": 0,
-      "score": 1.5156,
-      "summary": "Large language models (LLMs) increasingly act as strategic advisers in social and professional settings, creating a safety risk poorly captured by benchmarks focused on direct model-to-user manipulation. We introduce 48LawsBench, which operationalizes Robert Greene's The 48 Laws of Power, a distillation of three millennia of power seeking, to systematically evaluate whether LLMs act as harmful Machiavellian advisers.…",
-      "authors": [
-        "Maciej Besta",
-        "Robert Gerstenberger",
-        "Iris Zoder",
-        "Konrad Patyński"
-      ],
-      "analysis": {
-        "what": "论文指出 LLM 越来越多充当社交与职业场景中的战略顾问，这一风险未被聚焦直接模型到用户操纵的 benchmark 覆盖；作者以 Robert Greene《The 48 Laws of Power》构建 48LawsBench，系统评估 LLM 是否会给出有害的马基雅维利式建议。",
-        "why": "把评估对象从“模型操纵用户”转向“模型给用户的建议是否有害”，覆盖面更贴近实际使用。",
-        "tag": "论文/安全"
-      }
-    },
-    {
-      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
-      "url": "https://arxiv.org/abs/2612.02456v1",
-      "category": "论文速递",
-      "source": "arxiv",
-      "published": "2026-12-01T18:59:57+00:00",
-      "points": 0,
-      "score": 1.4765,
-      "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-world websites.",
-      "authors": [
-        "John Lau",
-        "Ziheng Tan",
-        "Chenyu Lu",
-        "Sing Wing Shu"
-      ],
-      "analysis": {
-        "what": "论文提出 InSite-Bench，包含跨 145 个真实网站的 802 个任务，用于评估搜索 agent 的多模态证据获取能力，作者指出端到端评测把发现来源与获取证据混在一起，来源找到之后的失败难以诊断。",
-        "why": "做搜索 agent 的团队可把它当作拆解失败环节的评测集，而不是只看端到端通过率。",
-        "tag": "论文/评测"
-      }
-    },
-    {
-      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
-      "url": "https://arxiv.org/abs/2612.02447v1",
-      "category": "论文速递",
-      "source": "arxiv",
-      "published": "2026-12-01T18:59:27+00:00",
-      "points": 0,
-      "score": 1.4762,
-      "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, repeated perception calls, and misread visual outputs.",
-      "authors": [
-        "Minkyeong Jeon",
-        "Seokju Cho",
-        "Eunju Yang",
-        "Donghwan Shin"
-      ],
-      "analysis": {
-        "what": "论文提出 SpatialPaw，把空间推理委托出去，做成无需训练的轻量 agent；作者指出多步空间 agent 靠多轮规划并写工具调用代码，带来大量多轮解码与工具延迟，轻量 VLM 还会因代码错误未修复、重复感知调用和误读视觉输出而失效。",
-        "why": "想在轻量 VLM 上跑 3D/4D 空间任务，可关注这种绕开多轮工具循环的思路。",
-        "tag": "论文/Agent"
-      }
-    },
-    {
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
       "category": "行业动态",
       "source": "hf-blog",
-      "published": "2026-12-02T15:59:23+00:00",
+      "published": "2026-12-03T15:55:32+00:00",
       "points": 0,
-      "score": 1.6343,
-      "summary": "📄 Tech Report | 🤗 Models and data | 💻 Code | 🌐 Demo",
+      "score": 1.2303,
+      "summary": "📄 Tech Report | 🤗 Models and data | 💻 Code | 🌐 Demo | ✨ Explainer",
       "authors": [],
       "analysis": {
-        "what": "Ai2 发布 MolmoWeb 2，定位为通过强化学习推进的开放视觉 web agent，随附技术报告、模型与数据、代码和 demo 入口。",
-        "why": "开放视觉 web agent 的权重、数据与代码同时放出，值得跟进复现。",
-        "tag": "开源/Agent"
+        "what": "Molmo 3 把 3D 理解与 grounding 引入开放视觉语言模型，随发布提供技术报告、模型与数据、代码以及在线 demo 入口。",
+        "why": "3D grounding 是开放 VLM 的新竞争点，做空间指代类任务的可重点看其模型与数据是否可用。",
+        "tag": "论文/多模态"
       }
     },
     {
-      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
       "category": "行业动态",
-      "source": "simonwillison",
-      "published": "2026-12-01T23:59:01+00:00",
+      "source": "hf-blog",
+      "published": "2026-12-03T05:01:31+00:00",
       "points": 0,
-      "score": 1.4919,
-      "summary": "Large CSV imports in Datasette (Datasette Advent Day 1)\nMy open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem.\nToday's covers a feat…",
+      "score": 1.0183,
+      "summary": "Today, Tether AI Research is proud to announce VisionPsy2, the next generation of our lightweight, on-device multimodal model family.",
       "authors": [],
       "analysis": {
-        "what": "Datasette 作者 Simon Willison 以 advent calendar 形式每天发一支短视频介绍今年新增功能，第一篇讲的是 Datasette 中的大 CSV 导入。",
-        "why": "常处理大 CSV 的数据工具使用者，可留意导入能力的实际表现与限制。",
+        "what": "Tether AI Research 发布 VisionPsy2，称其为轻量端侧多模态模型家族的下一代，主打 sub-1B 参数规模的前沿位置。",
+        "why": "参数压到 1B 以下意味着端侧离线多模态更可行，后续应关注其精度与硬件要求的披露。",
+        "tag": "模型/端侧"
+      }
+    },
+    {
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-03T05:06:41+00:00",
+      "points": 0,
+      "score": 1.326,
+      "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.\n— Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-qu…",
+      "authors": [],
+      "analysis": {
+        "what": "Cloudflare CEO Matthew Prince 就八家大厂联合声明表态：不要忽视、不要低估，“是件大事”但细节暂不能公开，呼吁尽快将加密系统迁移到 post-quantum 标准。",
+        "why": "多厂联署意味着后量子迁移从标准讨论进入工程时间表，长期保存加密数据的系统需提前评估。",
+        "tag": "安全/加密"
+      }
+    },
+    {
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-02T23:59:03+00:00",
+      "points": 0,
+      "score": 0.8924,
+      "summary": "Datasette Charts: Datasette Advent Day 2\nDatasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.\nI recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts.\nTags: visualization , youtube , datasette , datasette-charts",
+      "authors": [],
+      "analysis": {
+        "what": "Datasette Charts 是 Datasette 的新插件，按数据结构自动推荐图表；配套 demo 用 iNaturalist 的褐鹈鹕观测记录演示地图、折线图、柱状图、日历热力图和箱线图。",
+        "why": "做开放数据快速探索时，自动选图省去手工配置，适合先看数据形状再决定分析方向。",
+        "tag": "工具/可视化"
+      }
+    },
+    {
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "url": "https://www.qbitai.com/2026/12/514545.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-03T06:41:33+00:00",
+      "points": 0,
+      "score": 1.2294,
+      "summary": "AI数据行业的游戏规则变了",
+      "authors": [],
+      "analysis": {
+        "what": "中文圈讨论 AI 数据行业规则变化：有中国团队对标估值 200 亿美元的独角兽 Mercor，做高阶数据业务，并称实现了 10 倍增长。",
+        "why": "高阶数据供给正成为模型能力差异化的上游环节，值得关注其客户结构与增长口径能否持续。",
+        "tag": "商业/数据"
+      }
+    },
+    {
+      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+      "url": "https://www.qbitai.com/2026/12/514531.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-03T04:59:37+00:00",
+      "points": 0,
+      "score": 1.0991,
+      "summary": "跻身300B量级第一梯队",
+      "authors": [],
+      "analysis": {
+        "what": "上海创智学院的学生团队从零训练出千亿参数级开源基础模型，称已跻身 300B 量级第一梯队。",
+        "why": "学生团队独立完成 300B 级训练，说明工程与算力门槛在变化，其开源权重值得跟进验证。",
+        "tag": "开源/基模"
+      }
+    },
+    {
+      "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+      "url": "https://www.qbitai.com/2026/12/514540.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-03T06:05:26+00:00",
+      "points": 0,
+      "score": 0.9351,
+      "summary": "魏牌迈向全动力布局",
+      "authors": [],
+      "analysis": {
+        "what": "魏牌一次发布三款车，首款纯电旗舰开启预订，搭载混合固液电池，宣称 5 分钟补能 260km，品牌迈向全动力布局。",
+        "why": "混合固液电池的上车节奏是判断半固态路线量产进度的直接信号，补能数据仍需以实测为准。",
+        "tag": "新能源车"
+      }
+    },
+    {
+      "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+      "url": "https://www.qbitai.com/2026/12/514527.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-03T02:25:05+00:00",
+      "points": 0,
+      "score": 0.8593,
+      "summary": "异构智能计算联合实验室在浙江杭州正式揭牌",
+      "authors": [],
+      "analysis": {
+        "what": "太初元碁与北航杭州创新研究院共建的异构智能计算联合实验室，在浙江杭州正式揭牌。",
+        "why": "国产 AI 芯片厂商绑定高校做异构计算研究，指向软件栈与编译生态补课，可观察后续是否有开源产出。",
+        "tag": "芯片/产学研"
+      }
+    },
+    {
+      "title": "2020 年没有实现的 Android 开发梦想，几年后我用 AI 实现了，而且没用 Android Studio",
+      "url": "https://www.v2ex.com/t/1262031#reply0",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-03T18:38:46+00:00",
+      "points": 0,
+      "score": 1.1934,
+      "summary": "以前一直被一些臃肿的 APK 折磨，明明很简单的功能，但是体积和内存占用好大。\n我一直有个想法：等哪天有空了，自己用 Android Studio 写一个原生 APK。\n其实我在 2020 年初就尝试过学习 Android 开发。\n当时还是去 B 站找教程，从 Java、XML 开始学。结果发现很多课程的 Android Studio 版本和自己安装的版本不一样，基本都是几年前的课程偷跑上来的，导致视频里面的东西在我这里怎么找都找不到。\n还有 Gradle 和 SDK，下载起来也特别慢，光是配置环境就能把人折磨死，后来就慢慢放弃了。\n前阵子我还在古法编程，Copilot 基本就是帮忙补全一下代码。\n最近看群友都在用 AI，尝试了一下 AI+Agent Coding，发现这玩意数值太超标了。",
+      "authors": [
+        "xiaoeyv"
+      ],
+      "analysis": {
+        "what": "作者回顾 2020 年学 Android 开发时被 Gradle、SDK 和过期教程劝退，近日改用 AI+Agent Coding 做出原生应用，全程没用 Android Studio。",
+        "why": "一手体验：Agent 正在把配环境这类沉没成本从个人项目中挤出去，可对照自己的工具链评估。",
+        "tag": "工具/开发"
+      }
+    },
+    {
+      "title": "下个月不会续订 Codex 了",
+      "url": "https://www.v2ex.com/t/1262003#reply16",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-03T13:41:02+00:00",
+      "points": 0,
+      "score": 1.1392,
+      "summary": "我感觉现在的 Gpt 简直是人工智障，在我的所有任务上，我是说所有任务，sol6.2 都远远不如 ds4.1flash，比如让他解决一个 bug，sol6.2 回复得很快，但是会给一些假大空的泛泛之谈，不像是 agent 反倒是 chatbot，反观 ds，能够不断思考、执行，很久之后会给我找到 bug 的解决办法。可能给 sol 更全的提示词也能做到，但是 ds 更简单的提示词就能完成啊（缺点就是真的很慢），更别提 opus5.5 了，我简直不敢相信在评分上，sol6.2 竟然跟 opus5.5 是同一等级的模型，在我的体验上完全是天壤之别啊！\n而在 chat 上，额度跟 agent 合并了不说，速度是真的很慢啊，回答一个问题，gemini 早就好了 gpt 还在那思考，经过我对比，给出的回答不比 neon 好多少，两者完全伯仲之间，但是 neon 速度快多了好吧。",
+      "authors": [
+        "siyemao"
+      ],
+      "analysis": {
+        "what": "作者称在所有任务上 sol6.2 都不如 ds4.1flash：前者回复快但只给泛泛之谈，像 chatbot；后者能持续执行并最终定位 bug，因此决定不再续订 Codex。",
+        "why": "评分榜与 agent 真实任务体感脱节是老问题，订阅前应拿自己的任务做 A/B，而不是看排行榜。",
+        "tag": "工具/体验"
+      }
+    },
+    {
+      "title": "终于把 rustcal 日程管理工具的 安卓版搞定了！ 欢迎使用体验",
+      "url": "https://www.v2ex.com/t/1262032#reply0",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-03T18:52:45+00:00",
+      "points": 0,
+      "score": 0.8692,
+      "summary": "导入导出 ics 日历格式\n导入导出 json 格式\n支持与 CalDAV \\ WebDAV 同步\n按年、月、周、日视图查看日程，并搜索关键字即时过滤所有日程",
+      "authors": [
+        "maichaide"
+      ],
+      "analysis": {
+        "what": "作者发布 rustcal 日程管理工具的安卓版，支持 ics、json 格式导入导出，可与 CalDAV、WebDAV 同步，提供年、月、周、日视图和关键字即时过滤。",
+        "why": "CalDAV 同步与 ics 互操作是日历工具能否替代系统日历的关键，适合自建日程的用户试用。",
         "tag": "工具/开源"
       }
     },
     {
-      "title": "ty 1.0",
-      "url": "https://simonwillison.net/2026/Dec/1/ty/",
-      "category": "行业动态",
-      "source": "simonwillison",
-      "published": "2026-12-01T21:53:09+00:00",
-      "points": 0,
-      "score": 1.384,
-      "summary": "ty 1.0\nAstral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\".\nty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python.",
-      "authors": [],
-      "analysis": {
-        "what": "Astral 的 Python 快速类型检查器 ty 发布 1.0，官方称推荐用于生产环境；ty 目前是 OpenAI 默认且部署最广的类型检查器，覆盖数百万行关键 Python 代码。",
-        "why": "有意替换 mypy 等方案的项目，现在有了官方背书的生产可用版本。",
-        "tag": "工具/开源"
-      }
-    },
-    {
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "title": "看到很多人反应 Agy pro 消耗快，大概是 Claude code pro 的一半，比 codex 多一些",
+      "url": "https://www.v2ex.com/t/1262014#reply6",
       "category": "中文圈",
-      "source": "qbitai",
-      "published": "2026-12-02T06:22:10+00:00",
+      "source": "v2ex",
+      "published": "2026-12-03T14:43:28+00:00",
       "points": 0,
-      "score": 1.7394,
-      "summary": "万亿参数，2200 Token/s",
-      "authors": [],
+      "score": 0.869,
+      "summary": "想听听大家的体感，有使用其中两款 pro 或三款 pro 订阅的朋友说一下。\n我个人感觉 codex pro 也就 claude code 的 1/3。",
+      "authors": [
+        "thlynn"
+      ],
       "analysis": {
-        "what": "一篇中文报道称「云计算一哥」发布首个开源大模型，参数规模为万亿级，并给出 2200 Token/s 的吞吐数字。",
-        "why": "万亿参数开源模型再添一家，具体许可与硬件门槛仍需看原文确认。",
-        "tag": "开源/模型"
-      }
-    },
-    {
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-      "url": "https://www.qbitai.com/2026/12/514400.html",
-      "category": "中文圈",
-      "source": "qbitai",
-      "published": "2026-12-02T06:04:44+00:00",
-      "points": 0,
-      "score": 1.4547,
-      "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
-      "authors": [],
-      "analysis": {
-        "what": "OmAI 联汇宣布完成新一轮融资，公司以端侧原生多模态基础模型为方向，推动 AI 在真实物理世界的规模化落地。",
-        "why": "端侧多模态与物理 AI 方向仍有资本进入，可观察其模型是否对外开放。",
-        "tag": "商业/融资"
-      }
-    },
-    {
-      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-      "url": "https://www.qbitai.com/2026/12/514331.html",
-      "category": "中文圈",
-      "source": "qbitai",
-      "published": "2026-12-02T00:05:16+00:00",
-      "points": 0,
-      "score": 1.4364,
-      "summary": "明年要把72颗Rubin送进太空",
-      "authors": [],
-      "analysis": {
-        "what": "英伟达在黄仁勋缺席的 GTC 上更新旗舰开源模型，主攻 Coding 和 Agent 方向；报道还提到明年要把 72 颗 Rubin 送进太空。",
-        "why": "英伟达开源模型把重心压在 Coding 与 Agent，是选型时值得对比的新选项。",
-        "tag": "开源/模型"
+        "what": "有用户称 Agy pro 的额度消耗约为 Claude Code pro 的一半、比 Codex pro 多一些，并征集同时订阅两款或三款 pro 的用户提供使用感受。",
+        "why": "订阅额度缺乏官方统一标准，只能横向对比；选型时应把单位任务的额度消耗而非月费作为基准。",
+        "tag": "订阅/商业"
       }
     }
   ]

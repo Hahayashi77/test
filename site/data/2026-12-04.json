@@ -1,0 +1,470 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04 19:31",
+  "lede": "今天的热度集中在两头：一头是算力与资本上的现实约束，OpenAI 融资遇阻，748B 模型被塞进单张 4090 显卡；另一头是门槛快速下探，单人用 coding agent 造物理引擎，3 元训出 64M 模型。",
+  "takeaway": "优先深挖 [4]：单卡服务 748B 模型若凭证可复现，推理成本的基本假设需要重算。",
+  "degraded": false,
+  "usage": {
+    "requests": 3,
+    "failures": 0,
+    "prompt_tokens": 3364,
+    "completion_tokens": 5110,
+    "cache_hit_tokens": 384,
+    "cost_usd": 0.003514,
+    "peak": false
+  },
+  "sources": [
+    {
+      "source": "hn",
+      "category": "社区热议",
+      "got": 20,
+      "error": null
+    },
+    {
+      "source": "github-trending",
+      "category": "开源趋势",
+      "got": 16,
+      "error": null
+    },
+    {
+      "source": "arxiv",
+      "category": "论文速递",
+      "got": 20,
+      "error": null
+    },
+    {
+      "source": "hf-blog",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "simonwillison",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "qbitai",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    },
+    {
+      "source": "v2ex",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-04T00:55:48+00:00",
+      "points": 624,
+      "score": 5.7112,
+      "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.",
+      "authors": [],
+      "analysis": {
+        "what": "一位有 23 年硬件背景的工程师今年 4 月离开大厂，首次做软件：由 LLM 生成符号残差方程 R(x)=0，由确定性求解器负责全部数学求解，他单人构建第一性原理工程物理引擎。",
+        "why": "把 LLM 限定在建模、把数值交给确定性求解器，是一条可控的 agent 分工思路；也说明单人做底层工具的门槛在降。",
+        "tag": "AI工程/工具"
+      }
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-04T07:24:44+00:00",
+      "points": 185,
+      "score": 4.0207,
+      "summary": "Who bears the cost when people and institutions stop cultivating real expertise?",
+      "authors": [],
+      "analysis": {
+        "what": "文章讨论生成式 AI 造成的“智识债务”：当个人与机构不再亲自培养真正的专业能力，这份成本最终由谁承担。",
+        "why": "提醒团队区分产出速度与能力积累，把被外部化的理解成本显式记账。",
+        "tag": "观点/思考"
+      }
+    },
+    {
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-04T04:14:12+00:00",
+      "points": 236,
+      "score": 3.9079,
+      "summary": "OpenAI is struggling to hit a recent fundraising target even after lowering it, as investors continue to be skeptical about its spending.",
+      "authors": [],
+      "analysis": {
+        "what": "报道称 OpenAI 在调低目标后仍未完成最近一轮融资，投资者对其支出规模持续存疑，文中引述“泡沫里的空气已经泄了”。",
+        "why": "融资节奏与算力开支错配，是判断模型公司估值和 API 定价走向的观察点。",
+        "tag": "商业/资本"
+      }
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-03T20:30:54+00:00",
+      "points": 344,
+      "score": 3.7385,
+      "summary": "The full 748-billion-parameter model at its release precision, served by the Axel Engine on one machine with a single 24 GB RTX 4090 and one CPU socket. We filmed the run and published the receipt.",
+      "authors": [],
+      "analysis": {
+        "what": "该项目称用 Axel Engine 在一台配单张 24GB RTX 4090 和一颗 CPU 的机器上，以发布精度服务完整 748B 参数模型，并公开了运行录像与凭证。",
+        "why": "若凭证可复现，说明除量化与 offload 外还有别的服务路径，先看其吞吐与延迟数据。",
+        "tag": "推理/工程"
+      }
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-03T17:20:53+00:00",
+      "points": 895,
+      "score": 3.5927,
+      "summary": "Today we're opening Rex up to everyone and removing the waitlist. No invite or account needed.\nYou can download it now .",
+      "authors": [],
+      "analysis": {
+        "what": "Rex 宣布向所有人开放并取消等待名单，无需邀请码或账号即可下载；摘要未说明其具体产品形态与功能范围。",
+        "why": "取消邀请制往往是容量或商业模式调整的信号，值得关注后续定价与限流策略。",
+        "tag": "产品/发布"
+      }
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-03T18:29:02+00:00",
+      "points": 446,
+      "score": 3.4772,
+      "summary": "Tailscale 1.106 adds post-quantum key exchange to protect against “harvest now, decrypt later” attacks.",
+      "authors": [],
+      "analysis": {
+        "what": "Tailscale 1.106 加入后量子密钥交换，用于防御“先收集、后解密”（harvest now, decrypt later）类攻击。",
+        "why": "组网与 VPN 层是后量子密钥交换较早落地的场景，自建网络栈的团队可参考其迁移方式。",
+        "tag": "安全/网络"
+      }
+    },
+    {
+      "title": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 2.5147,
+      "summary": "The official NGINX Open Source repository.\nNGINX (pronounced \"engine x\" or \"en-jin-eks\") is the world's most popular Web Server, high performance Load Balancer, Reverse Proxy, API Gateway and Content Cache.\nNGINX is free and open source software, distributed under the terms of a simplified 2-clause BSD-like license .\nEnterprise distributions, commercial support and training are available from F5, Inc .\nImportant\nThe…",
+      "authors": [],
+      "analysis": {
+        "what": "NGINX 官方开源仓库：Web 服务器、负载均衡、反向代理、API 网关与内容缓存，采用简化 2-clause BSD 类许可证，企业发行版与商业支持由 F5 提供。",
+        "why": "老牌基础设施仍在趋势榜，提醒区分开源版与 F5 商业发行版的功能边界。",
+        "tag": "开源/基础设施"
+      }
+    },
+    {
+      "title": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 2.4379,
+      "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n\"大道至简\"\n中文 | English\n此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。\nMiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\\frac{1}{2700}$，力求让普通个人 GPU 也能快速完成训练与复现。\n项目同时开源了大模型的极简结构与完整训练链路，覆盖 MoE、数据清洗、预训练（Pretrain）、监督微调（SFT）、LoRA、RLHF（DPO）、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等全过程代码。",
+      "authors": [],
+      "analysis": {
+        "what": "MiniMind 开源从零训练约 64M 参数小模型的完整链路，称 2 小时、约 3 元成本即可复现，覆盖 MoE、数据清洗、预训练、SFT、LoRA、DPO、PPO/GRPO、Tool Use 与蒸馏。",
+        "why": "个人 GPU 能跑通全流程，适合作为理解 RLHF 与 agentic RL 各环节的教学和实验基线。",
+        "tag": "开源/训练"
+      }
+    },
+    {
+      "title": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.803,
+      "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference\nOpen-source software toolkit for optimizing and deploying deep learning models.\nDocumentation • Blog • Key Features • Tutorials • Integrations • Benchmarks • Generative AI\nInference Optimization : Boost deep learning performance in computer vision, automatic speech recognition, generative AI, natural language processing with large and small…",
+      "authors": [],
+      "analysis": {
+        "what": "OpenVINO 是开源工具包，用于优化和部署深度学习模型推理，覆盖计算机视觉、语音识别、生成式 AI 与自然语言处理，并附带文档、教程、集成与基准测试入口。",
+        "why": "在本地或异构硬件上运行推理时，可作为部署层选型，重点看它支持哪些模型与后端。",
+        "tag": "开源/推理部署"
+      }
+    },
+    {
+      "title": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.7776,
+      "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\nAn agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.\n54 diagram types. No shadows.",
+      "authors": [],
+      "analysis": {
+        "what": "该项目是给 Claude Code、Codex、Copilot、Cursor 等编码 agent 用的技能，用自包含的 HTML+SVG 绘制编辑风格的图表，支持 54 种图表类型，明确不用 Mermaid，也不加阴影。",
+        "why": "它把图表输出改成 agent 可直接生成的一体化文件，省去渲染依赖；如果想自定样式，可参考它的做法。",
+        "tag": "工具/agent 技能"
+      }
+    },
+    {
+      "title": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.5745,
+      "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\nCLI-Anything: Making ALL Software Agent-Native\nToday's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖.\nCLI-Anything: Bridging the Gap Between AI Agents and the World's Software\n🌐 CLI-Hub : pip install cli-anything-hub then cli-hub install <name> — browse, install, and manage all community-built CLIs.",
+      "authors": [],
+      "analysis": {
+        "what": "港大团队提出 CLI-Anything，目标是让软件对 agent 原生可用，主张未来用户是 agent，并给出 CLI-Hub：pip 安装后可用 cli-hub install 浏览、安装和管理社区构建的 CLI。",
+        "why": "它为 agent 调用现成软件提供统一入口，值得看其 CLI 封装约定能否成为通用适配方式。",
+        "tag": "开源/agent 基础设"
+      }
+    },
+    {
+      "title": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.5745,
+      "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.\n/last30days\nEnglish | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский | Українська\nThe #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.\nThis README tracks the curren…",
+      "authors": [],
+      "analysis": {
+        "what": "这是一个 agent 技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15 个以上来源上调研任意话题，按点赞、浏览量等指标打分排序，不依赖编辑筛选，README 提供多语言版本。",
+        "why": "适合做话题快速扫描；但评分依据是社交指标，结论的可信度需要自己再核实。",
+        "tag": "工具/信息检索"
+      }
+    },
+    {
+      "title": "Agentic Geometric Perception",
+      "url": "https://arxiv.org/abs/2612.06322v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-03T18:59:57+00:00",
+      "points": 0,
+      "score": 1.7543,
+      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies.…",
+      "authors": [
+        "Seokju Cho",
+        "Chan Hee Song",
+        "Abhishek Badki",
+        "Hang Su"
+      ],
+      "analysis": {
+        "what": "论文研究 agent 在几何感知中的应用：从视觉观测恢复三维结构和运动。作者指出，真实场景拍摄的图片和视频可能需要不同的证据来源与推理策略，agent 可动态组合工具、检查中间结果并调整策略。",
+        "why": "它把“动态组合工具”从通用 agent 落到 3D 感知任务上，可关注其任务拆解与工具选择方式。",
+        "tag": "论文/多模态"
+      }
+    },
+    {
+      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+      "url": "https://arxiv.org/abs/2612.06311v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-03T18:59:22+00:00",
+      "points": 0,
+      "score": 1.6691,
+      "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere approach to text-to-image generation while leveraging the latent space of a standard frozen visual encoder.",
+      "authors": [
+        "Ruchit Rawal",
+        "Menglin Jia",
+        "Kaiyu Yue",
+        "Tom Goldstein"
+      ],
+      "analysis": {
+        "what": "论文把 sphere encoder 方法扩展到文本到图像生成，用标准冻结视觉编码器的潜空间，从而原生支持单步生成，不必像常见做法那样从多步扩散模型蒸馏或微调。",
+        "why": "单步生成若可行，会直接影响出图延迟与成本；需要看它在质量上与蒸馏方案的对比。",
+        "tag": "论文/生成模型"
+      }
+    },
+    {
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "url": "https://arxiv.org/abs/2612.06312v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-03T18:59:23+00:00",
+      "points": 0,
+      "score": 1.6409,
+      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility.",
+      "authors": [
+        "Jerry Xiong",
+        "Ying Shen",
+        "Ismini Lourentzou"
+      ],
+      "analysis": {
+        "what": "论文针对自回归视频扩散世界模型训练成本高的问题，提出可从零开始训练的表达性视频扩散世界模型，标题给出的训练预算为 50 GPU 小时以内。",
+        "why": "低成本从零训练能降低开源研究的门槛，不必只做微调；具体效果需看实验部分。",
+        "tag": "论文/世界模型"
+      }
+    },
+    {
+      "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
+      "url": "https://arxiv.org/abs/2612.06303v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-03T18:58:53+00:00",
+      "points": 0,
+      "score": 1.6406,
+      "summary": "Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. We probe trained networks at inference without retraining: each block is applied R times with step 1/R, which keeps the integration horizon and only refines the resolution.",
+      "authors": [
+        "Jaume Ivars Grimalt"
+      ],
+      "analysis": {
+        "what": "论文探讨训练后的残差网络是否真在积分 ODE：残差块 x+f(x) 形式上是一次显式 Euler 步。作者不重新训练，只在推理时把每个块以步长 1/R 重复 R 次，保持积分区间不变、只细化分辨率，以观察特征动态。",
+        "why": "这提供了不重训就能探测网络内部动态的手段，对理解 weight-tied 与 untied 结构的差异有参考价值。",
+        "tag": "论文/网络理论"
+      }
+    },
+    {
+      "title": "Learning to Learn Experiential Knowledge",
+      "url": "https://arxiv.org/abs/2612.06319v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-03T18:59:55+00:00",
+      "points": 0,
+      "score": 1.5562,
+      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks.",
+      "authors": [
+        "Tong Chen",
+        "Teng Xiao",
+        "Mohan Cao",
+        "Chuanyang Jin"
+      ],
+      "analysis": {
+        "what": "论文研究“经验知识积累”：把此前任务的轨迹转换成自由文本形式的可复用知识，用来提升模型在后续任务上的表现；作者指出，语言模型在一连串任务中依靠经验持续改进的能力仍然有限。",
+        "why": "如果经验能以文本形式沉淀并复用，就不必每次重新训练；值得关注它如何表示这些知识、又如何评估效果。",
+        "tag": "论文"
+      }
+    },
+    {
+      "title": "Linear? Representation? Hypothesis?",
+      "url": "https://arxiv.org/abs/2612.06321v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-03T18:59:56+00:00",
+      "points": 0,
+      "score": 1.4714,
+      "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment criteria for each.",
+      "authors": [
+        "Benjamin Heinzerling",
+        "Kentaro Inui"
+      ],
+      "analysis": {
+        "what": "论文指出，线性表征假设（LRH）的各种用法混用了对“线性”“表征”的不同且往往隐含的假设，因此提出的经验性主张并不相同；作者据此建立框架，把这些主张归为七类，并为每一类定义评估标准。",
+        "why": "LRH 常被当作解释模型内部结构的默认前提；有了这套分类和评估标准，才能判断某个结论究竟在说什么。",
+        "tag": "论文"
+      }
+    },
+    {
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "url": "https://www.qbitai.com/2026/12/514926.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-04T03:57:24+00:00",
+      "points": 0,
+      "score": 1.6783,
+      "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图\n2026 年，AI 行业的关键词正在从「模型能力」切换为「工程落地」。当 Agent 走出演示视频、进入真实业务流程，摆在行业面前的问题也随之改变：不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险。",
+      "authors": [],
+      "analysis": {
+        "what": "AICon 北京 2026 即将开幕，设 13 个专题、58 场演讲；摘要称行业关键词正从“模型能力”转向“工程落地”，问题变成哪些工作可交给 Agent、如何验收结果、如何管理权限、成本与风险。",
+        "why": "议题清单本身就可以当作一份参考，用来了解 Agent 进入生产所需经过的工程环节。",
+        "tag": "会议"
+      }
+    },
+    {
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "url": "https://www.qbitai.com/2026/12/514978.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-04T06:30:35+00:00",
+      "points": 0,
+      "score": 1.4657,
+      "summary": "全组共用一个AI同事，超丝滑！\n量子位|公众号QbitAI",
+      "authors": [],
+      "analysis": {
+        "what": "豆包推出面向团队的工作型“AI 同事”，摘要提到它可以进入通讯录、走审批流程，主打全组共用一个 AI 同事的形态；给定信息只有这些，具体功能并未展开说明。",
+        "why": "“进通讯录、走审批”意味着 AI 在组织内被当作一个有身份的对象，权限与流程如何接入是落地的关键。",
+        "tag": "产品"
+      }
+    },
+    {
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "url": "https://www.qbitai.com/2026/12/515018.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-04T06:37:47+00:00",
+      "points": 0,
+      "score": 1.3555,
+      "summary": "量子位|公众号QbitAI\n硅谷老冤家奥特曼和马斯克突然握手言和了？？",
+      "authors": [],
+      "analysis": {
+        "what": "该条标题称奥特曼与马斯克“握手言和”，Grok Build 重新获得全系 GPT-6；摘要正文只有一句带问号的感叹，没有给出时间、协议内容或双方表态等可核实细节。",
+        "why": "目前只有标题层面的说法，缺少可核实信息，建议等正式来源出现后再判断。",
+        "tag": "行业动态"
+      }
+    },
+    {
+      "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+      "url": "https://www.qbitai.com/2026/12/514932.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-04T06:17:48+00:00",
+      "points": 0,
+      "score": 1.3485,
+      "summary": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资\n近日，国内头部科技创新基础设施服务商开源中国完成D轮融资，学大教育、广投资本、上海半导体产投、瑞福资本、相兴私募、艾想投资、青创伯乐、瀚海投资等多家机构联合投资。至此，公司累计融资规模突破25亿元，年内完成股份制改造，下一步将推进Pre-IPO融资、冲刺A股，目标打造“开源AI第一股”。",
+      "authors": [],
+      "analysis": {
+        "what": "开源中国完成 D 轮融资，投资方包括学大教育、广投资本、上海半导体产投等多家机构；累计融资规模突破 25 亿元，年内完成股份制改造，下一步推进 Pre-IPO 融资、冲刺 A 股，并提出打造“开源 AI 第一股”的目标。",
+        "why": "开源基础设施服务商走向 A 股，说明国内开源商业化与资本市场正在加快衔接。",
+        "tag": "融资"
+      }
+    },
+    {
+      "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+      "url": "https://www.qbitai.com/2026/12/514914.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-04T03:23:36+00:00",
+      "points": 0,
+      "score": 1.2339,
+      "summary": "许华哲创业最新交卷",
+      "authors": [],
+      "analysis": {
+        "what": "破壳机器人（许华哲的创业项目）的 Poke-Aurora 在 Robocurve 具身模型实测榜上登顶；给定信息没有披露参评模型数量、评测任务和具体分数。",
+        "why": "具身模型开始出现“实测榜”这类横向比较的标准，值得关注其评测方法与可复现性。",
+        "tag": "具身模型"
+      }
+    },
+    {
+      "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
+      "url": "https://www.qbitai.com/2026/12/514970.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-04T06:29:50+00:00",
+      "points": 0,
+      "score": 1.1273,
+      "summary": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
+      "authors": [],
+      "analysis": {
+        "what": "SuperLink 2026 于 12 月 2-3 日在北京举行，由清科控股（01945.HK）与投资界主办；摘要称有千位一线投资人到场，主题是链接创投生态。",
+        "why": "创投侧活动密集，可以和前面的融资消息、榜单消息对照，观察资金流向。",
+        "tag": "创投"
+      }
+    }
+  ]
+}

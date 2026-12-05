@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>每日技术简报 · 2026-12-05</title>
+<meta property="og:title" content="每日技术简报 · 2026-12-05">
+<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-12-05.html">
+<style>
+:root{
+  --ink:#14181f; --ink-2:#3d4653; --ink-3:#6b7686;
+  --bg:#fbfaf7; --card:#ffffff; --line:#e6e2da;
+  --accent:#0f62fe; --accent-soft:#e8f0ff;
+  --whale:#2b6cb0; --warm:#b45309;
+  --serif:"Iowan Old Style","Charter","Songti SC","Noto Serif CJK SC",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",
+         "Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:"SF Mono","JetBrains Mono",Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ink:#e9eaee; --ink-2:#b6bcc9; --ink-3:#8b94a5;
+    --bg:#0f1216; --card:#161a20; --line:#262b33;
+    --accent:#6ea8ff; --accent-soft:#1b2637; --whale:#7aa7d9; --warm:#e0a458; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px 72px}
+
+/* ── 报头 ── */
+header.top{padding:34px 0 22px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.masthead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.masthead h1{font-family:var(--serif);font-size:30px;margin:0;letter-spacing:-.4px}
+.masthead .date{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums}
+.masthead nav{margin-left:auto;font-size:13px;display:flex;gap:16px}
+.tagline{color:var(--ink-2);font-size:14px;margin-top:6px}
+
+/* ── 导语 ── */
+.lede{font-family:var(--serif);font-size:18.5px;line-height:1.72;color:var(--ink);
+  margin:0 0 26px;padding-left:16px;border-left:3px solid var(--accent)}
+.lede .lbl{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+
+/* ── 板块 ── */
+.section{margin:38px 0 0}
+.section h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600;margin:0 0 14px;padding-bottom:8px;
+  border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+.section h2 .count{font-variant-numeric:tabular-nums;color:var(--accent);
+  background:var(--accent-soft);border-radius:20px;padding:1px 8px;
+  font-size:11px;letter-spacing:0}
+
+/* ── 条目 ── */
+.item{padding:16px 0 18px;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:0}
+.item-head{display:flex;gap:10px;align-items:baseline}
+.rank{font-family:var(--mono);font-size:12px;color:var(--ink-3);
+  min-width:22px;padding-top:3px;font-variant-numeric:tabular-nums}
+.title{font-size:17px;font-weight:600;line-height:1.45;letter-spacing:-.1px;margin:0}
+.title a{color:var(--ink)}
+.title a:hover{color:var(--accent);text-decoration:none}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--ink-3);
+  margin:6px 0 0 32px;font-variant-numeric:tabular-nums}
+.meta .tag{color:var(--whale);background:var(--accent-soft);border-radius:4px;
+  padding:1px 7px;font-size:11px;font-weight:600;letter-spacing:.02em}
+.body{margin:8px 0 0 32px}
+.what{color:var(--ink-2);font-size:14.5px;margin:0}
+.why{color:var(--ink-2);font-size:13.5px;margin:7px 0 0;padding-left:11px;
+  border-left:2px solid var(--line)}
+.why b{color:var(--warm);font-weight:600;font-size:12px;letter-spacing:.06em}
+.raw{color:var(--ink-3);font-size:13.5px;margin:0}
+.authors{color:var(--ink-3);font-size:12.5px;margin-top:5px}
+
+/* ── 今日判断 / 页脚 ── */
+.takeaway{margin:44px 0 0;padding:20px 22px;background:var(--card);
+  border:1px solid var(--line);border-radius:10px}
+.takeaway .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--warm);font-weight:700}
+.takeaway p{margin:8px 0 0;font-size:15.5px;line-height:1.65}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--ink-3);display:flex;gap:16px;flex-wrap:wrap;
+  font-variant-numeric:tabular-nums}
+footer a{color:var(--ink-3);text-decoration:underline}
+.degraded{background:#fff8e6;border:1px solid #f0d9a8;color:#7a5a12;
+  padding:10px 14px;border-radius:8px;font-size:13px;margin-bottom:24px}
+@media (prefers-color-scheme: dark){.degraded{background:#2a2415;border-color:#4a3d1d;color:#e0bf7a}}
+
+/* ── 归档 ── */
+.arc-list{list-style:none;padding:0;margin:0}
+.arc-list li{display:flex;gap:14px;align-items:baseline;padding:11px 0;
+  border-bottom:1px solid var(--line);font-size:15px}
+.arc-list .d{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);min-width:88px}
+.arc-list .t{color:var(--ink-2);font-size:13.5px;margin-left:auto;text-align:right;
+  max-width:52%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:640px){
+  .masthead h1{font-size:24px}
+  .masthead nav{width:100%;margin-left:0}
+  .body,.meta{margin-left:0}
+  .rank{display:none}
+  .arc-list .t{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="masthead">
+    <h1>每日技术简报</h1>
+    <span class="date">2026 年 12 月 5 日 · 星期六</span>
+    <nav><a href="archive.html">归档</a><a href="feed.xml">RSS</a></nav>
+  </div>
+  <div class="tagline">AI · 开源 · 工程 —— 每天 5 分钟读完</div>
+</header><div class="lede"><span class="lbl">今日概述</span>今日热帖集中在两类：安全方面，Claude 对旧越狱漏洞的报告似乎没有回应，P-256 疑似被破解的传闻引发后量子迁移讨论；工具效率方面，Rust 重写的 Pandoc 和两小时训出 64M 小模型。</div>
+<section class="section"><h2>社区热议<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">01</span>
+    <h3 class="title"><a href="https://spectrum.ieee.org/anthropic-ipo-security" target="_blank" rel="noopener">Claude still falls for old jailbreak exploits</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全</span><span>社区热议</span><span>HN 324 分</span></div>
+  <div class="body"><p class="what">HN 热帖称，有报告指出 Claude 聊天机器人存在既有漏洞，但开发方似乎未作回应，旧的越狱手法据称仍然奏效。</p><p class="why"><b>为什么值得看</b> 若漏洞长期未修，把 Claude 当作安全边界的产品就不能只依赖厂商，需要自行做越狱回归测试。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">02</span>
+    <h3 class="title"><a href="https://echo.ls/dots-cwc/" target="_blank" rel="noopener">My OpenAI Dot made a discovery without me asking</a></h3>
+  </div>
+  <div class="meta"><span class="tag">硬件产品</span><span>社区热议</span><span>HN 299 分</span></div>
+  <div class="body"><p class="what">一位用户称，其 OpenAI Dot 在 12 月 4 日下午 4 点主动推送了一条它自行发现的内容，而此前推送的更新大多可以直接忽略。</p><p class="why"><b>为什么值得看</b> 如果属实，硬件就从被动的通知器变成主动的发现者，交互设计和隐私边界都需要重新评估。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">03</span>
+    <h3 class="title"><a href="https://ritmps.github.io/chumps/" target="_blank" rel="noopener">Open Source Volumetric Capture</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源</span><span>社区热议</span><span>HN 135 分</span></div>
+  <div class="body"><p class="what">Aidan Montag 与 Flip Phillips 开源了一套面向生产应用的体积捕捉（volumetric capture）系统，代码公开可用。</p><p class="why"><b>为什么值得看</b> 体积视频此前多是闭源的高价方案，开源实现降低了 3D 内容与动作捕捉的制作门槛。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">04</span>
+    <h3 class="title"><a href="https://github.com/weavon/weavon" target="_blank" rel="noopener">Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具</span><span>社区热议</span><span>HN 240 分</span></div>
+  <div class="body"><p class="what">Weavon：用 safe Rust 写的 Pandoc 3.13 替代品，宣称兼容 99.93%，单文件 9.3 MB，速度快 15-50 倍，输出 PDF 不依赖 TeX。</p><p class="why"><b>为什么值得看</b> 用来替代 195 MB 的二进制文件和数 GB 的 TeX Live，可给 CI 或文档流水线瘦身，但格式覆盖范围需要自行测试。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">05</span>
+    <h3 class="title"><a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" target="_blank" rel="noopener">I just heard from a reliable source that ECC P-256 was broken</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全</span><span>社区热议</span><span>HN 331 分</span></div>
+  <div class="body"><p class="what">HN 帖称，作者从可靠信源听说 ECC P-256 已被破解，并引用 NSA 关于向后量子密码迁移的新闻稿作为背景。</p><p class="why"><b>为什么值得看</b> 传闻尚未证实，但 NSA 的迁移建议确实存在，可以先梳理 P-256 依赖点和迁移成本。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">06</span>
+    <h3 class="title"><a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys" target="_blank" rel="noopener">How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全</span><span>社区热议</span><span>HN 168 分</span></div>
+  <div class="body"><p class="what">这篇文章给出排查并升级 SSH、PGP 密钥的具体步骤，涉及 P-256、ED25519 与 Curve25519，并把 Google 关于根与中间 CA 证书的公告当作旁证。</p><p class="why"><b>为什么值得看</b> 不管传闻真假，密钥轮换清单都能直接照着做，长期有效的证书与密钥是首先要处理的风险点。</p></div>
+</article></section>
+<section class="section"><h2>开源趋势<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">07</span>
+    <h3 class="title"><a href="https://github.com/nginx/nginx" target="_blank" rel="noopener">nginx/nginx</a></h3>
+  </div>
+  <div class="meta"><span class="tag">基础设施</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">nginx/nginx 进入开源趋势榜，这是 NGINX 官方开源仓库，涵盖 Web 服务器、负载均衡、反向代理、API 网关与内容缓存，采用类 BSD 双条款许可。</p><p class="why"><b>为什么值得看</b> 老牌项目重新上榜，说明网关与流量入口仍是开发者最常查阅的基础设施代码。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">08</span>
+    <h3 class="title"><a href="https://github.com/jingyaogong/minimind" target="_blank" rel="noopener">jingyaogong/minimind</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源项目</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">jingyaogong/minimind 开源从零训练 64M 小模型的完整链路，称成本约 3 元、耗时 2 小时，涵盖预训练、SFT、LoRA、RLHF（DPO）、PPO/GRPO 与蒸馏。</p><p class="why"><b>为什么值得看</b> 在个人 GPU 上就能复现全流程，适合当作理解 LLM 各训练阶段的教材式代码库。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">09</span>
+    <h3 class="title"><a href="https://github.com/openvinotoolkit/openvino" target="_blank" rel="noopener">openvinotoolkit/openvino</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/推理部署</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">OpenVINO 是开源工具包，用于优化并部署深度学习模型推理，覆盖计算机视觉、语音识别、生成式 AI 与大语言模型等场景，并附文档、教程、集成与基准测试资源。</p><p class="why"><b>为什么值得看</b> 若要在 Intel 硬件上落地推理，它是少数提供完整优化与部署链路的开源选项，可先看 benchmarks 与 GenAI 部分。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">10</span>
+    <h3 class="title"><a href="https://github.com/cathrynlavery/diagram-design" target="_blank" rel="noopener">cathrynlavery/diagram-design</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/agent ski</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">这是一个面向 Claude Code、Codex、GitHub Copilot、Cursor 等编码 agent 的 skill，用自包含的 HTML 加 SVG 文件绘制 54 种图表，并强调不用阴影，以及不用 Mermaid 这类写法。</p><p class="why"><b>为什么值得看</b> 图表产物是单个 HTML 文件、能套用品牌样式，适合嵌进文档或报告；也示范了 skill 如何约束 agent 的输出质量。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">11</span>
+    <h3 class="title"><a href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener">HKUDS/CLI-Anything</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/agent 接口</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">HKUDS 的 CLI-Anything 主张让所有软件都对 agent 原生可用，提供 CLI-Hub 站点，并可用 pip 安装 cli-anything-hub 后通过 cli-hub 浏览、安装和管理社区构建的 CLI。</p><p class="why"><b>为什么值得看</b> 它把 CLI 当作 agent 调用软件的通用接口，配套的分发机制值得关注，但生态成熟度还需观察。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">12</span>
+    <h3 class="title"><a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">mvanhorn/last30days-skill</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/信息检索</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">这是一个 agent skill，名为 last30days，宣称可在 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15 个以上来源上调研任意话题，并按点赞、浏览量等指标排序，支持多种语言。</p><p class="why"><b>为什么值得看</b> 适合做舆情或话题快速摸底；摘要中的“第一”“真实资金”等说法属项目自述，使用时需自行验证数据来源。</p></div>
+</article></section>
+<section class="section"><h2>论文速递<span class="count">5</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">13</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.06322v1" target="_blank" rel="noopener">Agentic Geometric Perception</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/三维视觉</span><span>论文速递</span><span>cs.CV</span></div>
+  <div class="body"><p class="what">论文探讨 agent 在几何感知任务中的表现，即从图像和视频恢复三维结构与运动；这类真实场景素材可能需要不同的证据来源与推理策略，因此 agent 会动态组合工具、检查中间结果并调整策略。</p><p class="why"><b>为什么值得看</b> 它把 agent 的“动态编排工具”能力放到三维视觉任务上检验，为几何感知提供了一条不同于固定流程的思路。</p><div class="authors">Seokju Cho、Chan Hee Song、Abhishek Badki、Hang Su</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">14</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.06311v1" target="_blank" rel="noopener">Sphere Encoders for One-Step Text-to-Image Generation</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/生成模型</span><span>论文速递</span><span>cs.CV</span></div>
+  <div class="body"><p class="what">一步式文本生成图像通常要从预训练的多步扩散模型蒸馏或微调而来；论文把新兴的 sphere encoder 路线扩展到文生图，并借助标准冻结视觉编码器的 latent space。</p><p class="why"><b>为什么值得看</b> 若成立，一步生成可绕开扩散蒸馏流程；摘要未给出质量与速度数据，需读正文确认效果。</p><div class="authors">Ruchit Rawal、Menglin Jia、Kaiyu Yue、Tom Goldstein</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">15</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.06312v1" target="_blank" rel="noopener">Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/视频生成</span><span>论文速递</span><span>cs.CV</span></div>
+  <div class="body"><p class="what">论文针对自回归视频扩散世界模型训练成本高的问题，提出从零开始训练的方案，标题称可在 50 GPU 小时以内完成，以降低开源研究只能微调或做推理期改动的限制。</p><p class="why"><b>为什么值得看</b> 训练成本是视频世界模型开源研究的主要门槛，若该预算可复现，会实质降低入场成本。</p><div class="authors">Jerry Xiong、Ying Shen、Ismini Lourentzou</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">16</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.06303v1" target="_blank" rel="noopener">What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/网络理论</span><span>论文速递</span><span>cs.LG</span></div>
+  <div class="body"><p class="what">残差块计算 x + f(x)，形式等同一次显式 Euler 步，但训练后的残差网络是否真像 ODE 积分器仍有争议；作者在推理时不重训，把每个块以 1/R 步长重复 R 次，保持积分区间只细化分辨率来探测。</p><p class="why"><b>为什么值得看</b> 这是一种不重训的诊断手段，可帮开发者判断残差网络的推理行为是否符合连续化假设。</p><div class="authors">Jaume Ivars Grimalt</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">17</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.06319v1" target="_blank" rel="noopener">Learning to Learn Experiential Knowledge</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文</span><span>论文速递</span><span>cs.CL</span></div>
+  <div class="body"><p class="what">论文研究“经验知识积累”：把此前任务轨迹转成自由文本形态的可复用知识，用来提升后续任务表现；作者指出语言模型在连续任务流中依靠经验自我改进的能力仍然有限。</p><p class="why"><b>为什么值得看</b> 若能把轨迹沉淀为文本知识而非改动权重，多任务连续迭代的成本会明显下降；值得关注其知识表示方式与迁移评测设计。</p><div class="authors">Tong Chen、Teng Xiao、Mohan Cao、Chuanyang Jin</div></div>
+</article></section>
+<section class="section"><h2>行业动态<span class="count">3</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">18</span>
+    <h3 class="title"><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model" target="_blank" rel="noopener">Ash: a leading Physical AI model built for the edge</a></h3>
+  </div>
+  <div class="meta"><span class="tag">边缘AI</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Multiverse Computing 在 Hugging Face 发布博客，介绍 Ash，称其是为边缘端构建的 Physical AI 模型。摘要仅说明这是一篇博客文章，未给出参数规模、性能指标或部署方式。</p><p class="why"><b>为什么值得看</b> Physical AI 走向边缘端意味着模型要同时兼顾功耗与延迟；但这条只有发布信息，缺少技术细节，需要回到原文核对。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">19</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/4/talk-python/" target="_blank" rel="noopener">Talk Python: Hello Python 3.15, now we can use 3.11</a></h3>
+  </div>
+  <div class="meta"><span class="tag">Python生态</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Talk Python 播客新一期，嘉宾谈到 Python 3.15 发布后自己可以开始使用 3.11 的理由，还聊到 Datasette Lite、Datasette Agent，并为 PSF 年度募捐与 PyCon US 2027 演讲征集做了宣传。</p><p class="why"><b>为什么值得看</b> 版本支持策略的取舍对需要维护多版本兼容的开发者有直接参考价值；具体理由在那篇博客里，播客只是引子。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">20</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/4/datasette-lite/" target="_blank" rel="noopener">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Datasette Advent 第四天：Datasette Lite 借助 WebAssembly 与 Pyodide，把服务端的 Datasette Python Web 应用完整跑在浏览器里，附有视频介绍，演示数据取自 2019 年松鼠普查。</p><p class="why"><b>为什么值得看</b> 不用后端就能运行整套 Python Web 应用，适合做数据展示与离线 demo；也是把服务端工具搬到浏览器端的一条可复用路径。</p></div>
+</article></section>
+<section class="section"><h2>中文圈<span class="count">4</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">21</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/514926.html" target="_blank" rel="noopener">AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题</a></h3>
+  </div>
+  <div class="meta"><span class="tag">会议</span><span>中文圈</span></div>
+  <div class="body"><p class="what">AICon 北京 2026 即将开幕，设 13 个专题、58 场演讲。议题重心从“模型能力”转向“工程落地”，关注哪些工作可以交给 Agent、如何验收结果，以及权限、成本与风险如何管理。</p><p class="why"><b>为什么值得看</b> 议程本身就是一份企业侧问题清单，可作为评估 Agent 项目落地时自查项的参照，比看 demo 更接近真实约束。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">22</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/514978.html" target="_blank" rel="noopener">豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样</a></h3>
+  </div>
+  <div class="meta"><span class="tag">产品</span><span>中文圈</span></div>
+  <div class="body"><p class="what">量子位报道豆包推出“AI 同事”，可加入通讯录、走审批流程，主打全组共用一个 AI 同事的团队协作形态。摘要未展开具体能力边界与接入方式。</p><p class="why"><b>为什么值得看</b> Agent 一旦进入通讯录与审批流，权限划分和责任归属就成了设计核心；但目前是宣传说法，需要看实际产品文档。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">23</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/515018.html" target="_blank" rel="noopener">奥特曼马斯克握手言和！Grok Build重获全系GPT-6</a></h3>
+  </div>
+  <div class="meta"><span class="tag">行业</span><span>中文圈</span></div>
+  <div class="body"><p class="what">量子位报道称奥特曼与马斯克“握手言和”，标题提到 Grok Build 重获全系 GPT-6；摘要只有一句设问，未给出双方声明或具体条款内容。</p><p class="why"><b>为什么值得看</b> 若模型互通的说法成立，会影响 API 与工具选型；但现有信息不足以判断，等官方公告再定论。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">24</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/514932.html" target="_blank" rel="noopener">开源中国D轮融资完成 穿越周期筑牢开发者底座</a></h3>
+  </div>
+  <div class="meta"><span class="tag">商业</span><span>中文圈</span></div>
+  <div class="body"><p class="what">开源中国完成 D 轮融资，学大教育、广投资本、上海半导体产投等联合投资；累计融资超 25 亿元，年内完成股份制改造，下一步推进 Pre-IPO 融资、冲刺 A 股，提出“开源 AI 第一股”目标。</p><p class="why"><b>为什么值得看</b> 开源基础设施服务商被推向东资本市场，说明国内开源商业化路径在成形；开发者可留意其后续产品方向与社区政策是否变化。</p></div>
+</article></section>
+<div class="takeaway"><div class="lbl">今日判断</div><p>P-256 被破解尚无确证，但 SSH 与 PGP 密钥的自查清单可以先照着做。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>3 次模型调用</span><span>$0.0036</span><span>生成于 2026-12-05 12:15</span><span><a href="index.html">最新一期</a></span></footer>
+</div>
+</body>
+</html>

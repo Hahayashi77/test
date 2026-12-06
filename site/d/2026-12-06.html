@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>每日技术简报 · 2026-12-06</title>
+<meta property="og:title" content="每日技术简报 · 2026-12-06">
+<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-12-06.html">
+<style>
+:root{
+  --ink:#14181f; --ink-2:#3d4653; --ink-3:#6b7686;
+  --bg:#fbfaf7; --card:#ffffff; --line:#e6e2da;
+  --accent:#0f62fe; --accent-soft:#e8f0ff;
+  --whale:#2b6cb0; --warm:#b45309;
+  --serif:"Iowan Old Style","Charter","Songti SC","Noto Serif CJK SC",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",
+         "Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:"SF Mono","JetBrains Mono",Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ink:#e9eaee; --ink-2:#b6bcc9; --ink-3:#8b94a5;
+    --bg:#0f1216; --card:#161a20; --line:#262b33;
+    --accent:#6ea8ff; --accent-soft:#1b2637; --whale:#7aa7d9; --warm:#e0a458; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px 72px}
+
+/* ── 报头 ── */
+header.top{padding:34px 0 22px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.masthead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.masthead h1{font-family:var(--serif);font-size:30px;margin:0;letter-spacing:-.4px}
+.masthead .date{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums}
+.masthead nav{margin-left:auto;font-size:13px;display:flex;gap:16px}
+.tagline{color:var(--ink-2);font-size:14px;margin-top:6px}
+
+/* ── 导语 ── */
+.lede{font-family:var(--serif);font-size:18.5px;line-height:1.72;color:var(--ink);
+  margin:0 0 26px;padding-left:16px;border-left:3px solid var(--accent)}
+.lede .lbl{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+
+/* ── 板块 ── */
+.section{margin:38px 0 0}
+.section h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600;margin:0 0 14px;padding-bottom:8px;
+  border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+.section h2 .count{font-variant-numeric:tabular-nums;color:var(--accent);
+  background:var(--accent-soft);border-radius:20px;padding:1px 8px;
+  font-size:11px;letter-spacing:0}
+
+/* ── 条目 ── */
+.item{padding:16px 0 18px;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:0}
+.item-head{display:flex;gap:10px;align-items:baseline}
+.rank{font-family:var(--mono);font-size:12px;color:var(--ink-3);
+  min-width:22px;padding-top:3px;font-variant-numeric:tabular-nums}
+.title{font-size:17px;font-weight:600;line-height:1.45;letter-spacing:-.1px;margin:0}
+.title a{color:var(--ink)}
+.title a:hover{color:var(--accent);text-decoration:none}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--ink-3);
+  margin:6px 0 0 32px;font-variant-numeric:tabular-nums}
+.meta .tag{color:var(--whale);background:var(--accent-soft);border-radius:4px;
+  padding:1px 7px;font-size:11px;font-weight:600;letter-spacing:.02em}
+.body{margin:8px 0 0 32px}
+.what{color:var(--ink-2);font-size:14.5px;margin:0}
+.why{color:var(--ink-2);font-size:13.5px;margin:7px 0 0;padding-left:11px;
+  border-left:2px solid var(--line)}
+.why b{color:var(--warm);font-weight:600;font-size:12px;letter-spacing:.06em}
+.raw{color:var(--ink-3);font-size:13.5px;margin:0}
+.authors{color:var(--ink-3);font-size:12.5px;margin-top:5px}
+
+/* ── 今日判断 / 页脚 ── */
+.takeaway{margin:44px 0 0;padding:20px 22px;background:var(--card);
+  border:1px solid var(--line);border-radius:10px}
+.takeaway .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--warm);font-weight:700}
+.takeaway p{margin:8px 0 0;font-size:15.5px;line-height:1.65}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--ink-3);display:flex;gap:16px;flex-wrap:wrap;
+  font-variant-numeric:tabular-nums}
+footer a{color:var(--ink-3);text-decoration:underline}
+.degraded{background:#fff8e6;border:1px solid #f0d9a8;color:#7a5a12;
+  padding:10px 14px;border-radius:8px;font-size:13px;margin-bottom:24px}
+@media (prefers-color-scheme: dark){.degraded{background:#2a2415;border-color:#4a3d1d;color:#e0bf7a}}
+
+/* ── 归档 ── */
+.arc-list{list-style:none;padding:0;margin:0}
+.arc-list li{display:flex;gap:14px;align-items:baseline;padding:11px 0;
+  border-bottom:1px solid var(--line);font-size:15px}
+.arc-list .d{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);min-width:88px}
+.arc-list .t{color:var(--ink-2);font-size:13.5px;margin-left:auto;text-align:right;
+  max-width:52%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:640px){
+  .masthead h1{font-size:24px}
+  .masthead nav{width:100%;margin-left:0}
+  .body,.meta{margin-left:0}
+  .rank{display:none}
+  .arc-list .t{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="masthead">
+    <h1>每日技术简报</h1>
+    <span class="date">2026 年 12 月 6 日 · 星期日</span>
+    <nav><a href="archive.html">归档</a><a href="feed.xml">RSS</a></nav>
+  </div>
+  <div class="tagline">AI · 开源 · 工程 —— 每天 5 分钟读完</div>
+</header><div class="lede"><span class="lbl">今日概述</span>今天热度分两端：一端是 agent 记忆与编码 agent 的新方案，另一端是 DKIM 弱密钥、ESLint 是否用 Rust 重写这类旧问题。开源侧 nginx 与 minimind 分别对应基础设施和低成本训练。</div>
+<section class="section"><h2>社区热议<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">01</span>
+    <h3 class="title"><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank" rel="noopener">The bitter lesson for agent memory</a></h3>
+  </div>
+  <div class="meta"><span class="tag">AI/agent</span><span>社区热议</span><span>HN 159 分</span></div>
+  <div class="body"><p class="what">一篇社区文章主张，让 agent 直接查询自己的事件日志（event logs）来充当记忆，在各大 memory benchmark 上都达到 SOTA，且效果随模型智能提升而提升。</p><p class="why"><b>为什么值得看</b> 如果该结论成立，自建向量库或记忆模块的必要性就会下降，值得先验证日志检索这条更简单的路径。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">02</span>
+    <h3 class="title"><a href="https://mistral.ai/products/vibe/" target="_blank" rel="noopener">Mistral Vibe: The coding agent for chonky codebases</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/AI编码</span><span>社区热议</span><span>HN 347 分</span></div>
+  <div class="body"><p class="what">Mistral 发布名为 Vibe 的编码 agent，定位是处理大型代码库（chonky codebases）；条目摘要本身只有一句话介绍，HN 讨论达 347 分。</p><p class="why"><b>为什么值得看</b> 编码 agent 的竞争正转向大仓库场景，值得关注它对上下文选取与代码检索的具体处理方式。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">03</span>
+    <h3 class="title"><a href="https://dreamstation.systems/personal/dkimdebian.html" target="_blank" rel="noopener">DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全</span><span>社区热议</span><span>HN 187 分</span></div>
+  <div class="body"><p class="what">文章认为 DKIM 诞生的时机不巧，并借 CVE-2008-0166（Debian OpenSSL 弱随机数）二十周年指出：仍有数十个域名使用可被轻易破解的弱 DKIM 密钥。</p><p class="why"><b>为什么值得看</b> 邮件签名密钥强度仍是现实攻击面，运维应核查自有域名的 DKIM key 长度与生成来源。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">04</span>
+    <h3 class="title"><a href="https://toolbox.rss.here.now/" target="_blank" rel="noopener">RSS Still Works</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/生态</span><span>社区热议</span><span>HN 271 分</span></div>
+  <div class="body"><p class="what">一个持续维护的 RSS 目录，收录阅读器、feed 生成器、监控工具、目录站与相关标准，作者以此说明 RSS 生态仍在正常运转。</p><p class="why"><b>为什么值得看</b> 对想摆脱平台算法分发的开发者，RSS 仍是最低成本、可控的自建信息管道。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">05</span>
+    <h3 class="title"><a href="https://www.openbridge.no" target="_blank" rel="noopener">OpenBridge, a modern standard for industrial UIs</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/设计系统</span><span>社区热议</span><span>HN 222 分</span></div>
+  <div class="body"><p class="what">OpenBridge 是面向海事与工业界面的开源模块化设计系统，强调安全与可扩展，通过研究与社区协作构建。</p><p class="why"><b>为什么值得看</b> 工业与海事 HMI 长期缺少公开设计规范，这类系统可减少各厂商重复造轮子。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">06</span>
+    <h3 class="title"><a href="https://github.com/eslint/eslint/discussions/21626" target="_blank" rel="noopener">Why not rewrite ESLint in Rust?</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/工程</span><span>社区热议</span><span>HN 246 分</span></div>
+  <div class="body"><p class="what">ESLint 作者回应“为什么不用 Rust 重写”：近两年他多次被问到这个问题，但多数提问者没有想清楚重写的代价，而 Rust 版替代品还在不断出现。</p><p class="why"><b>为什么值得看</b> 在 JS 工具链 Rust 化热潮中，这类来自维护者的成本论证比性能数字更有参考价值。</p></div>
+</article></section>
+<section class="section"><h2>开源趋势<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">07</span>
+    <h3 class="title"><a href="https://github.com/nginx/nginx" target="_blank" rel="noopener">nginx/nginx</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/基础设施</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">NGINX 官方开源仓库，覆盖 Web 服务器、负载均衡、反向代理、API 网关与内容缓存，采用简化的 2-clause BSD 类许可证，企业发行版与商业支持由 F5 提供。</p><p class="why"><b>为什么值得看</b> 作为基础设施基本盘，跟踪该仓库的提交有助于提前感知配置与模块层面的变更。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">08</span>
+    <h3 class="title"><a href="https://github.com/jingyaogong/minimind" target="_blank" rel="noopener">jingyaogong/minimind</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/训练</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">开源项目 MiniMind 称约 3 元成本、2 小时即可从 0 训练出约 64M 参数小模型，并开源 MoE、预训练、SFT、LoRA、DPO、PPO/GRPO、Tool Use 等完整链路代码。</p><p class="why"><b>为什么值得看</b> 适合在个人 GPU 上跑通全流程，用于理解训练管线各环节，而非追求模型效果。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">09</span>
+    <h3 class="title"><a href="https://github.com/openvinotoolkit/openvino" target="_blank" rel="noopener">openvinotoolkit/openvino</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/推理部署</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">OpenVINO 是开源工具包，用于优化和部署深度学习模型的推理，覆盖计算机视觉、语音识别、生成式 AI 与自然语言处理等场景，项目提供文档、教程、集成与基准测试。</p><p class="why"><b>为什么值得看</b> 需要在本地或自有硬件上压缩、加速推理的开发者，可把它当作部署环节的现成选项。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">10</span>
+    <h3 class="title"><a href="https://github.com/cathrynlavery/diagram-design" target="_blank" rel="noopener">cathrynlavery/diagram-design</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/agent技能</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">这是一个供 Claude Code、Codex、GitHub Copilot、Cursor 等编码 agent 使用的技能，可生成 54 种编辑风格图表，产出为单个自包含的 HTML + SVG 文件，不使用阴影效果，作者明确拒绝 Mermaid 式输出。</p><p class="why"><b>为什么值得看</b> 给 agent 加一条可复用的图表生成技能，省去手写 SVG 或调整图表样式的工作。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">11</span>
+    <h3 class="title"><a href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener">HKUDS/CLI-Anything</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/agent接口</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">CLI-Anything 提出“让所有软件成为 agent 原生”的目标，认为今天的软件服务于人、未来的用户是 agent；配套 CLI-Hub 可通过 pip 安装后浏览、安装和管理社区构建的 CLI。</p><p class="why"><b>为什么值得看</b> 把命令行界面当作 agent 与软件之间的接口层，这一思路值得做工具集成的开发者参考。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">12</span>
+    <h3 class="title"><a href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener">mvanhorn/last30days-skill</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/信息检索</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">这是一个 agent 技能，可跨 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15 个以上来源检索同一话题，号称按点赞、浏览量等真实互动排序而非编辑挑选，README 提供多语言版本。</p><p class="why"><b>为什么值得看</b> 做话题调研或舆情跟踪时，可把多平台检索这一段交给 agent 执行。</p></div>
+</article></section>
+<section class="section"><h2>行业动态<span class="count">4</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">13</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/5/datasette-llm/" target="_blank" rel="noopener">datasette-llm 0.2a0</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/发布</span><span>行业动态</span></div>
+  <div class="body"><p class="what">datasette-llm 0.2a0 发布；安装 Datasette Agent 会一并引入 datasette-llm 依赖，而后者又引入 LLM。新版本为 Datasette 增加 datasette llm 子命令，使 LLM 的标准命令都可用。</p><p class="why"><b>为什么值得看</b> SQLite 数据工具与 LLM 命令行打通，便于在既有 Datasette 工作流里调用模型。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">14</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/5/datasette-agent/" target="_blank" rel="noopener">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/数据分析</span><span>行业动态</span></div>
+  <div class="body"><p class="what">这是 Datasette Agent 的视频介绍，该 agent 用于分析和探索 SQLite 数据库中的数据；演示还展示它与 Datasette Charts 的集成，包括让 agent 在图表上添加注释来解释数据中的断档。</p><p class="why"><b>为什么值得看</b> 可直观看到数据 agent 与图表联动的实际用法，适合评估是否引入自己的分析流程。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">15</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/4/talk-python/" target="_blank" rel="noopener">Talk Python: Hello Python 3.15, now we can use 3.11</a></h3>
+  </div>
+  <div class="meta"><span class="tag">行业/播客</span><span>行业动态</span></div>
+  <div class="body"><p class="what">作者作为嘉宾参加 Talk Python 播客，谈及 Datasette Lite 与 Datasette Agent、他关于 Python 3.15 意味着可以开始用 3.11 的文章，以及若干其他话题，并为 PSF 年度募捐和 PyCon US 2027 议题征集做了宣传。</p><p class="why"><b>为什么值得看</b> 想了解 Datasette 系列走向与 Python 版本选择讨论，可听这一期播客。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">16</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/5/lawrence-lessig/" target="_blank" rel="noopener">Quoting Lawrence Lessig</a></h3>
+  </div>
+  <div class="meta"><span class="tag">观点/AI与写作</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Lawrence Lessig 的一段引述：社会中有不少重要人物长期让别人代写文稿、代拟发言与准备材料，大家都通过忽略“作品并非署名者独立完成”这一事实来适应现实。</p><p class="why"><b>为什么值得看</b> 讨论 AI 代写与署名归属时，这段话提供了把问题放回既有代笔传统里的视角。</p></div>
+</article></section>
+<section class="section"><h2>中文圈<span class="count">8</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">17</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/515519.html" target="_blank" rel="noopener">上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文</span><span>中文圈</span></div>
+  <div class="body"><p class="what">网友翻出1999年武汉理工的一篇国产Agent论文，文中已出现记忆、多Agent等当下热门概念，引发讨论。</p><p class="why"><b>为什么值得看</b> 说明Agent的不少设计思路早有积累，回看老论文或能找到被忽略的出发点。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">18</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/515552.html" target="_blank" rel="noopener">DeepSeek爆改成循环Transformer！4张GPU就能循环8轮</a></h3>
+  </div>
+  <div class="meta"><span class="tag">模型实验</span><span>中文圈</span></div>
+  <div class="body"><p class="what">有人把DeepSeek V4.1-Flash改造成近期流行的Loop Transformer，在编码器内做8轮循环，仅用4张GPU完成。</p><p class="why"><b>为什么值得看</b> 作者同时追问循环放进编码器是否真有用，适合关注低成本架构复现的人。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">19</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/515507.html" target="_blank" rel="noopener">刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！</a></h3>
+  </div>
+  <div class="meta"><span class="tag">数学</span><span>中文圈</span></div>
+  <div class="body"><p class="what">OpenAI宣称证伪四维光滑庞加莱猜想，称沿两条技术路线寻找四维空间的反例，该难题已困扰数学家数十年。</p><p class="why"><b>为什么值得看</b> 若成立是AI辅助数学的强信号，但目前只是宣称，需等同行验证后再下结论。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">20</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/515458.html" target="_blank" rel="noopener">刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源</span><span>中文圈</span></div>
+  <div class="body"><p class="what">国产开源模型MiniCPM5-15B-A2.5B发布，总参数15B、激活2.5B，官方称达到奥数金牌水平且手机可跑。</p><p class="why"><b>为什么值得看</b> 端侧可跑的推理模型若真达竞赛级，会直接影响本地Agent与离线应用选型。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">21</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/515539.html" target="_blank" rel="noopener">Claude预训练loss曲线公开！烧掉的算力远低预期</a></h3>
+  </div>
+  <div class="meta"><span class="tag">训练</span><span>中文圈</span></div>
+  <div class="body"><p class="what">Anthropic公开历代Claude的预训练loss曲线，显示实际烧掉的算力明显低于外界预期，为估算训练成本提供参照。</p><p class="why"><b>为什么值得看</b> 关于算力投入与scaling law的判断可据此修正，也便于对比自身训练效率。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">22</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1262496#reply1" target="_blank" rel="noopener">ChatGPT Dot 新玩法：在抖音/B 站收藏视频，自动触发 Dot 讨论</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者用CLI插件监听抖音/B站指定收藏夹，自动下载并转录视频，再通过MCP Event主动触发ChatGPT Dot讨论内容。</p><p class="why"><b>为什么值得看</b> 演示了“收藏即触发Agent”的工作流，串联转录、抽帧与MCP事件，值得借鉴。</p><div class="authors">1874w</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">23</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1262442#reply19" target="_blank" rel="noopener">claude pro 被封过程记录，帮排坑</a></h3>
+  </div>
+  <div class="meta"><span class="tag">风控</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者记录Claude Pro账号被封过程：iOS注册、北美机房IP、美区App Store余额支付、无KYC，并列出自己的多模型订阅清单。</p><p class="why"><b>为什么值得看</b> 可对照自查注册环境与支付路径的风险点，尤其是机房IP叠加跨区订阅。</p><div class="authors">andie</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">24</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1262487#reply6" target="_blank" rel="noopener">土区正常上车 Google AI Ultra 一周被封，申诉被拒且卡死验证循环，求支招</a></h3>
+  </div>
+  <div class="meta"><span class="tag">风控</span><span>中文圈</span></div>
+  <div class="body"><p class="what">用户在土区正常订阅Google AI Ultra 5X，使用约一周后账号被封，申诉次日被拒，登录卡在短信验证循环，至今未收到退款。</p><p class="why"><b>为什么值得看</b> 跨区订阅的封号与退款处理经验稀缺，对依赖单一账号的开发者是明确风险提示。</p><div class="authors">behappy</div></div>
+</article></section>
+<div class="takeaway"><div class="lbl">今日判断</div><p>在重写 ESLint 或自建 agent 记忆层之前，先判断现有方案为何还够用。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>3 次模型调用</span><span>$0.0030</span><span>生成于 2026-12-06 11:53</span><span><a href="index.html">最新一期</a></span></footer>
+</div>
+</body>
+</html>

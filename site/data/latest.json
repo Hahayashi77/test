@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06 11:53",
-  "lede": "今天热度分两端：一端是 agent 记忆与编码 agent 的新方案，另一端是 DKIM 弱密钥、ESLint 是否用 Rust 重写这类旧问题。开源侧 nginx 与 minimind 分别对应基础设施和低成本训练。",
-  "takeaway": "在重写 ESLint 或自建 agent 记忆层之前，先判断现有方案为何还够用。",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07 12:12",
+  "lede": "今天的热议集中在 AI 工具的落地细节：LLM 生成界面的通病、token 成本归属的争议，以及面向数学研究的开源模型；开源趋势侧则是 Apple Silicon 本地推理与桌面端训练工具。",
+  "takeaway": "最该先查的是 Claude Code 默认用你自己的 token 生成反馈草稿，建议核对本地配置与用量。",
   "degraded": false,
   "usage": {
     "requests": 3,
     "failures": 0,
-    "prompt_tokens": 3619,
-    "completion_tokens": 4127,
-    "cache_hit_tokens": 128,
-    "cost_usd": 0.003,
+    "prompt_tokens": 3502,
+    "completion_tokens": 3694,
+    "cache_hit_tokens": 0,
+    "cost_usd": 0.002742,
     "peak": false
   },
   "sources": [
     {
       "source": "hn",
       "category": "社区热议",
-      "got": 12,
+      "got": 15,
       "error": null
     },
     {
       "source": "github-trending",
       "category": "开源趋势",
-      "got": 16,
+      "got": 11,
       "error": null
     },
     {
@@ -59,195 +59,232 @@
   ],
   "items": [
     {
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-06T00:06:28+00:00",
-      "points": 159,
-      "score": 3.8327,
-      "summary": "Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.",
+      "published": "2026-12-06T13:36:11+00:00",
+      "points": 825,
+      "score": 3.8229,
+      "summary": "LLM UI Smells. GitHub Gist: instantly share code, notes, and snippets.",
       "authors": [],
       "analysis": {
-        "what": "一篇社区文章主张，让 agent 直接查询自己的事件日志（event logs）来充当记忆，在各大 memory benchmark 上都达到 SOTA，且效果随模型智能提升而提升。",
-        "why": "如果该结论成立，自建向量库或记忆模块的必要性就会下降，值得先验证日志检索这条更简单的路径。",
-        "tag": "AI/agent"
+        "what": "一份 GitHub Gist 整理“LLM UI smells”，即 LLM 生成的界面里反复出现的不良设计模式，在 HN 获得 825 分。",
+        "why": "前端开发者可据此对照识别 AI 生成代码留下的界面痕迹，并在评审中提前拦截。",
+        "tag": "前端/设计"
       }
     },
     {
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe/",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-05T15:38:36+00:00",
-      "points": 347,
-      "score": 3.5731,
-      "summary": "Vibe\nThe coding agent for chonky codebases.",
+      "published": "2026-12-06T22:53:09+00:00",
+      "points": 218,
+      "score": 3.6951,
+      "summary": "by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted).\nWe are literally the product. Insane. $ANT 🤯",
       "authors": [],
       "analysis": {
-        "what": "Mistral 发布名为 Vibe 的编码 agent，定位是处理大型代码库（chonky codebases）；条目摘要本身只有一句话介绍，HN 讨论达 347 分。",
-        "why": "编码 agent 的竞争正转向大仓库场景，值得关注它对上下文选取与代码检索的具体处理方式。",
-        "tag": "工具/AI编码"
+        "what": "社区帖称 Claude Code 默认在未提示的情况下，消耗用户自己的 token 来起草提交给 Anthropic 的反馈。该帖在 HN 获 218 分。",
+        "why": "涉及工具默认行为与成本归属，使用前应确认是否会为非任务请求消耗额度。",
+        "tag": "商业/争议"
       }
     },
     {
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-05T19:12:56+00:00",
-      "points": 187,
-      "score": 3.095,
-      "summary": "Dozens of domains using trivially weak DKIM keys",
+      "published": "2026-12-06T21:33:36+00:00",
+      "points": 133,
+      "score": 3.4624,
+      "summary": "The firmware for MediaTek MT7601U USB NICs. Contribute to matu6968/open-mt7601u-fw development by creating an account on GitHub.",
       "authors": [],
       "analysis": {
-        "what": "文章认为 DKIM 诞生的时机不巧，并借 CVE-2008-0166（Debian OpenSSL 弱随机数）二十周年指出：仍有数十个域名使用可被轻易破解的弱 DKIM 密钥。",
-        "why": "邮件签名密钥强度仍是现实攻击面，运维应核查自有域名的 DKIM key 长度与生成来源。",
-        "tag": "安全"
+        "what": "GitHub 上出现 MediaTek MT7601U USB 无线网卡的开源固件项目 open-mt7601u-fw，HN 讨论 133 分。",
+        "why": "这类老网卡长期只有闭源固件，开源替代便于审计与长期维护。",
+        "tag": "开源/硬件"
       }
     },
     {
-      "title": "RSS Still Works",
-      "url": "https://toolbox.rss.here.now/",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-05T21:37:19+00:00",
-      "points": 271,
-      "score": 3.0916,
-      "summary": "A living directory of RSS readers, feed generators, monitoring tools, directories, and standards.",
+      "published": "2026-12-06T20:21:36+00:00",
+      "points": 526,
+      "score": 3.1863,
+      "summary": "Commerce Secretary Howard Lutnick reportedly interfered in multiple investigations into Nvidia chip smuggling.",
       "authors": [],
       "analysis": {
-        "what": "一个持续维护的 RSS 目录，收录阅读器、feed 生成器、监控工具、目录站与相关标准，作者以此说明 RSS 生态仍在正常运转。",
-        "why": "对想摆脱平台算法分发的开发者，RSS 仍是最低成本、可控的自建信息管道。",
-        "tag": "工具/生态"
+        "what": "报道称美国商务部长 Howard Lutnick 多次干预针对 Nvidia 芯片走私的多项调查，其副手因此前往 FBI。HN 526 分。",
+        "why": "出口管制执行若受政治干预，会直接影响芯片合规路径与供应链风险评估。",
+        "tag": "政策/芯片"
       }
     },
     {
-      "title": "OpenBridge, a modern standard for industrial UIs",
-      "url": "https://www.openbridge.no",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-05T21:31:51+00:00",
-      "points": 222,
-      "score": 3.0342,
-      "summary": "OpenBridge offers an open-source, modular design system for safe, scalable maritime and industrial interfaces, built through research and community collaboration.",
+      "published": "2026-12-07T01:58:58+00:00",
+      "points": 162,
+      "score": 3.1442,
+      "summary": "",
       "authors": [],
       "analysis": {
-        "what": "OpenBridge 是面向海事与工业界面的开源模块化设计系统，强调安全与可扩展，通过研究与社区协作构建。",
-        "why": "工业与海事 HMI 长期缺少公开设计规范，这类系统可减少各厂商重复造轮子。",
-        "tag": "开源/设计系统"
+        "what": "一条匿名发布的奇点消解（resolution of singularities）Lean 证明，条目本身无摘要，HN 讨论 162 分。",
+        "why": "若证明成立，是形式化数学在高难定理上的进展；但目前缺少署名与评审信息。",
+        "tag": "论文/形式化"
       }
     },
     {
-      "title": "Why not rewrite ESLint in Rust?",
-      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-05T13:19:55+00:00",
-      "points": 246,
-      "score": 2.9964,
-      "summary": "I’ve been asked this question multiple times over the last couple of years, which is natural considering Rust-based alternatives keep popping up. Unfortunately, most people who ask haven’t thought ...",
+      "published": "2026-12-06T16:04:41+00:00",
+      "points": 822,
+      "score": 3.0726,
+      "summary": "",
       "authors": [],
       "analysis": {
-        "what": "ESLint 作者回应“为什么不用 Rust 重写”：近两年他多次被问到这个问题，但多数提问者没有想清楚重写的代价，而 Rust 版替代品还在不断出现。",
-        "why": "在 JS 工具链 Rust 化热潮中，这类来自维护者的成本论证比性能数字更有参考价值。",
-        "tag": "开源/工程"
+        "what": "一条关于让开源模型成为数学家可靠研究助手的讨论，条目无摘要，在 HN 获得 822 分。",
+        "why": "数学场景对正确性要求极高，是检验开源模型可靠性与验证流程的典型压力测试。",
+        "tag": "论文/AI"
       }
     },
     {
-      "title": "nginx/nginx",
-      "url": "https://github.com/nginx/nginx",
+      "title": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
       "category": "开源趋势",
       "source": "github-trending",
       "published": null,
       "points": 0,
-      "score": 2.5147,
-      "summary": "The official NGINX Open Source repository.\nNGINX (pronounced \"engine x\" or \"en-jin-eks\") is the world's most popular Web Server, high performance Load Balancer, Reverse Proxy, API Gateway and Content Cache.\nNGINX is free and open source software, distributed under the terms of a simplified 2-clause BSD-like license .\nEnterprise distributions, commercial support and training are available from F5, Inc .\nImportant\nThe…",
+      "score": 2.874,
+      "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar\noMLX\nLLM inference, optimized for your Mac\nContinuous batching and tiered KV caching, managed directly from your menu bar.\njunkim.dot@gmail.com · https://omlx.ai/me\nInstall · Quickstart · Features · Models · CLI Configuration · Benchmarks · oMLX.ai\nEnglish · 中文 · 한국어 · 日本語 · Italiano\nEvery LLM server I trie…",
       "authors": [],
       "analysis": {
-        "what": "NGINX 官方开源仓库，覆盖 Web 服务器、负载均衡、反向代理、API 网关与内容缓存，采用简化的 2-clause BSD 类许可证，企业发行版与商业支持由 F5 提供。",
-        "why": "作为基础设施基本盘，跟踪该仓库的提交有助于提前感知配置与模块层面的变更。",
-        "tag": "开源/基础设施"
+        "what": "jundot/omlx 是面向 Apple Silicon 的 LLM 推理服务器，支持 continuous batching 与 SSD 分层 KV 缓存，可从 macOS 菜单栏管理。",
+        "why": "把推理服务的调度与缓存做到本地 Mac 上，适合想脱离云端跑模型的开发者试。",
+        "tag": "工具/推理"
       }
     },
     {
-      "title": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
       "category": "开源趋势",
       "source": "github-trending",
       "published": null,
       "points": 0,
-      "score": 2.4379,
-      "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n\"大道至简\"\n中文 | English\n此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。\nMiniMind 系列极其轻量，主线最小版本体积约为 GPT-3 的 $\\frac{1}{2700}$，力求让普通个人 GPU 也能快速完成训练与复现。\n项目同时开源了大模型的极简结构与完整训练链路，覆盖 MoE、数据清洗、预训练（Pretrain）、监督微调（SFT）、LoRA、RLHF（DPO）、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等全过程代码。",
+      "score": 2.0062,
+      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.\nUnsloth is the first desktop app to run and train models.\nFeatures • Quickstart • Notebooks • Documentation\n⚡ Get started\nDownload the native Unsloth Desktop app for your operating system\nPlatform\nLink\nWindows (x64 and ARM64)\nDownload\nmacOS\nDownload\nLinux / Ubuntu (deb)\nDownload\nLinux / U…",
       "authors": [],
       "analysis": {
-        "what": "开源项目 MiniMind 称约 3 元成本、2 小时即可从 0 训练出约 64M 参数小模型，并开源 MoE、预训练、SFT、LoRA、DPO、PPO/GRPO、Tool Use 等完整链路代码。",
-        "why": "适合在个人 GPU 上跑通全流程，用于理解训练管线各环节，而非追求模型效果。",
-        "tag": "开源/训练"
+        "what": "unslothai/unsloth 推出本地桌面应用，可运行和训练 LLM 与扩散模型，支持 GGUF、MLX 及多个模型系列。",
+        "why": "训练与推理从 notebook 走向桌面 App，降低了本地微调的环境配置门槛。",
+        "tag": "工具/开源"
       }
     },
     {
-      "title": "openvinotoolkit/openvino",
-      "url": "https://github.com/openvinotoolkit/openvino",
-      "category": "开源趋势",
-      "source": "github-trending",
-      "published": null,
-      "points": 0,
-      "score": 1.803,
-      "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference\nOpen-source software toolkit for optimizing and deploying deep learning models.\nDocumentation • Blog • Key Features • Tutorials • Integrations • Benchmarks • Generative AI\nInference Optimization : Boost deep learning performance in computer vision, automatic speech recognition, generative AI, natural language processing with large and small…",
-      "authors": [],
-      "analysis": {
-        "what": "OpenVINO 是开源工具包，用于优化和部署深度学习模型的推理，覆盖计算机视觉、语音识别、生成式 AI 与自然语言处理等场景，项目提供文档、教程、集成与基准测试。",
-        "why": "需要在本地或自有硬件上压缩、加速推理的开发者，可把它当作部署环节的现成选项。",
-        "tag": "开源/推理部署"
-      }
-    },
-    {
-      "title": "cathrynlavery/diagram-design",
-      "url": "https://github.com/cathrynlavery/diagram-design",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "category": "开源趋势",
       "source": "github-trending",
       "published": null,
       "points": 0,
       "score": 1.7776,
-      "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\nAn agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand.\n54 diagram types. No shadows.",
+      "summary": "Chrome DevTools for coding agents\nChrome DevTools for agents\nChrome DevTools for agents ( chrome-devtools-mcp ) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a CLI .",
       "authors": [],
       "analysis": {
-        "what": "这是一个供 Claude Code、Codex、GitHub Copilot、Cursor 等编码 agent 使用的技能，可生成 54 种编辑风格图表，产出为单个自包含的 HTML + SVG 文件，不使用阴影效果，作者明确拒绝 Mermaid 式输出。",
-        "why": "给 agent 加一条可复用的图表生成技能，省去手写 SVG 或调整图表样式的工作。",
-        "tag": "工具/agent技能"
+        "what": "chrome-devtools-mcp 让编码 agent（如 Antigravity、Claude、Cursor、Copilot）控制并检查运行中的 Chrome 浏览器，提供 Model-Context-Protocol server 与 CLI 两种形态。",
+        "why": "浏览器调试能力被标准化成 MCP 接口，agent 可复用它做页面检查与操作，减少自建工具链。",
+        "tag": "工具/MCP"
       }
     },
     {
-      "title": "HKUDS/CLI-Anything",
-      "url": "https://github.com/HKUDS/CLI-Anything",
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.676,
+      "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.\nRun powerful AI on your own computer.\nChat, code and work with images, locally.\nModels · Install · Hardware · Tools · Help · Support\nEnglish · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski\nFree, open source, and yours to run.",
+      "authors": [],
+      "analysis": {
+        "what": "Strata 是开源推理引擎，宣称可在 Windows、Linux、Mac 上一键安装，支持 Intel、AMD、Nvidia 与 Apple 硬件，本地完成聊天、写代码和图像相关工作。",
+        "why": "跨厂商硬件统一支持是本地部署的关键卖点，值得验证其实际后端与性能边界。",
+        "tag": "开源/本地推理"
+      }
+    },
+    {
+      "title": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
       "category": "开源趋势",
       "source": "github-trending",
       "published": null,
       "points": 0,
       "score": 1.5745,
-      "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/\nCLI-Anything: Making ALL Software Agent-Native\nToday's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖.\nCLI-Anything: Bridging the Gap Between AI Agents and the World's Software\n🌐 CLI-Hub : pip install cli-anything-hub then cli-hub install <name> — browse, install, and manage all community-built CLIs.",
+      "summary": "OpenWorker\nA Desktop App for everyday work.\nA Harness SDK to power your AI ideas.\nopenworker.com · Desktop App · Harness SDK · Issues\nUse the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the OpenWorker Harness SDK .\nBring your choice of cloud or local models.",
       "authors": [],
       "analysis": {
-        "what": "CLI-Anything 提出“让所有软件成为 agent 原生”的目标，认为今天的软件服务于人、未来的用户是 agent；配套 CLI-Hub 可通过 pip 安装后浏览、安装和管理社区构建的 CLI。",
-        "why": "把命令行界面当作 agent 与软件之间的接口层，这一思路值得做工具集成的开发者参考。",
-        "tag": "开源/agent接口"
+        "what": "openworker 包含面向日常工作的桌面应用，以及用于构建 agentic 桌面与 Web 应用的 Harness SDK，可自选云端或本地模型，覆盖调研、写作、代码审查等任务。",
+        "why": "同时提供成品应用与 SDK，说明 agent 产品正把“可复用执行框架”当作核心交付物。",
+        "tag": "工具/Agent"
       }
     },
     {
-      "title": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
+      "title": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
       "category": "开源趋势",
       "source": "github-trending",
       "published": null,
       "points": 0,
-      "score": 1.5745,
-      "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.\n/last30days\nEnglish | Français | Deutsch | Español | Português (Brasil) | 日本語 | 简体中文 | العربية | فارسی | Türkçe | Tiếng Việt | Русский | Українська\nThe #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.\nThis README tracks the curren…",
+      "score": 1.3205,
+      "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.\nVoiceStudio\nAI voice studio. On your device.\nClone, design, dub, dictate, transcribe and narrate in 646 languages.\nRuns on your laptop, desktop, servers, phone, tablets and more\nWebsite · Download · Get started · Docs · VoiceStudio Pro · Voice…",
       "authors": [],
       "analysis": {
-        "what": "这是一个 agent 技能，可跨 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15 个以上来源检索同一话题，号称按点赞、浏览量等真实互动排序而非编辑挑选，README 提供多语言版本。",
-        "why": "做话题调研或舆情跟踪时，可把多平台检索这一段交给 agent 执行。",
-        "tag": "工具/信息检索"
+        "what": "VoiceStudio 定位为完全本地的开源 ElevenLabs 替代品，提供声音克隆、声音设计、视频配音、听写、转写与有声书制作，宣称覆盖 646 种语言，可跑在笔记本、服务器、手机和平板上。",
+        "why": "语音能力本地化可规避上传音频的隐私顾虑，多设备支持决定其实际可用范围。",
+        "tag": "开源/语音"
+      }
+    },
+    {
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "url": "https://arxiv.org/abs/2612.07926v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-04T18:31:24+00:00",
+      "points": 0,
+      "score": 0.7489,
+      "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas.",
+      "authors": [
+        "Xinyu Guo",
+        "Zelin Zhao",
+        "Cassie S. Mitchell",
+        "Yongxin Chen"
+      ],
+      "analysis": {
+        "what": "UnderPar 是 Lean Refactor Arena 闭源赛道的参赛方案，在 OpenRouter 标价下每题 3 美元预算内，用三个 Claude Opus 5.5 agent 提出补丁，要求补丁在所有列出的 toolchain 上编译并提升局部评分，以缩短 Lean 4 证明并降低 elaboration 成本，同时保持命题不变。",
+        "why": "预算上限和编译约束构成可复现的评测框架，为形式化证明的 agent 优化提供参照。",
+        "tag": "论文/形式化"
+      }
+    },
+    {
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-06T21:40:29+00:00",
+      "points": 0,
+      "score": 1.7122,
+      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\nDatasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.\nIn this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.\nRead more about the plugin in…",
+      "authors": [],
+      "analysis": {
+        "what": "Datasette Apps 是运行在 Datasette 沙箱内的 HTML+JavaScript 应用，可受控地对所挂载数据库执行查询；演示中用其针对 iNaturalist 鹈鹕观测数据构建了自定义仪表盘。",
+        "why": "把前端应用与数据同置一处并限制访问范围，为轻量数据产品提供了低成本的构建路径。",
+        "tag": "工具/数据"
       }
     },
     {
@@ -257,195 +294,169 @@
       "source": "simonwillison",
       "published": "2026-12-05T23:12:52+00:00",
       "points": 0,
-      "score": 2.3294,
+      "score": 1.3632,
       "summary": "Release: datasette-llm 0.2a0\nInstalling Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM .\ndatasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available.",
       "authors": [],
       "analysis": {
-        "what": "datasette-llm 0.2a0 发布；安装 Datasette Agent 会一并引入 datasette-llm 依赖，而后者又引入 LLM。新版本为 Datasette 增加 datasette llm 子命令，使 LLM 的标准命令都可用。",
-        "why": "SQLite 数据工具与 LLM 命令行打通，便于在既有 Datasette 工作流里调用模型。",
-        "tag": "工具/发布"
+        "what": "datasette-llm 0.2a0 发布；安装 Datasette Agent 会引入 datasette-llm 依赖、并间接引入 LLM。新版本为 Datasette 增加 datasette llm 子命令，使标准 LLM 命令可直接使用。",
+        "why": "LLM 命令行能力被收进 Datasette 主入口，减少在数据项目里切换工具的成本。",
+        "tag": "工具/版本发布"
       }
     },
     {
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
       "category": "行业动态",
       "source": "simonwillison",
       "published": "2026-12-05T23:57:34+00:00",
       "points": 0,
-      "score": 2.1014,
-      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)\nA video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.\nThis demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data.\nI recorded the video…",
+      "score": 1.2413,
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)\nA video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.\nThis demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data.\nI recorded the video…",
       "authors": [],
       "analysis": {
-        "what": "这是 Datasette Agent 的视频介绍，该 agent 用于分析和探索 SQLite 数据库中的数据；演示还展示它与 Datasette Charts 的集成，包括让 agent 在图表上添加注释来解释数据中的断档。",
-        "why": "可直观看到数据 agent 与图表联动的实际用法，适合评估是否引入自己的分析流程。",
+        "what": "Datasette Agent 是用于分析 SQLite 数据的 AI 助手，演示视频展示其探索数据的能力，以及与 Datasette Charts 的集成——可要求 agent 在图表上添加注释，解释可视化数据中的空缺。",
+        "why": "agent 从“答问题”延伸到“标注图表”，显示数据解释环节正被纳入自动化范围。",
         "tag": "工具/数据分析"
       }
     },
     {
-      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
-      "category": "行业动态",
-      "source": "simonwillison",
-      "published": "2026-12-04T23:54:46+00:00",
-      "points": 0,
-      "score": 1.1749,
-      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11\nI'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents.\nI got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadli…",
-      "authors": [],
-      "analysis": {
-        "what": "作者作为嘉宾参加 Talk Python 播客，谈及 Datasette Lite 与 Datasette Agent、他关于 Python 3.15 意味着可以开始用 3.11 的文章，以及若干其他话题，并为 PSF 年度募捐和 PyCon US 2027 议题征集做了宣传。",
-        "why": "想了解 Datasette 系列走向与 Python 版本选择讨论，可听这一期播客。",
-        "tag": "行业/播客"
-      }
-    },
-    {
-      "title": "Quoting Lawrence Lessig",
-      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-      "category": "行业动态",
-      "source": "simonwillison",
-      "published": "2026-12-05T06:14:18+00:00",
-      "points": 0,
-      "score": 1.1747,
-      "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work.",
-      "authors": [],
-      "analysis": {
-        "what": "Lawrence Lessig 的一段引述：社会中有不少重要人物长期让别人代写文稿、代拟发言与准备材料，大家都通过忽略“作品并非署名者独立完成”这一事实来适应现实。",
-        "why": "讨论 AI 代写与署名归属时，这段话提供了把问题放回既有代笔传统里的视角。",
-        "tag": "观点/AI与写作"
-      }
-    },
-    {
-      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-      "url": "https://www.qbitai.com/2026/12/515519.html",
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "url": "https://www.qbitai.com/2026/12/515599.html",
       "category": "中文圈",
       "source": "qbitai",
-      "published": "2026-12-05T09:13:19+00:00",
+      "published": "2026-12-06T04:13:24+00:00",
       "points": 0,
-      "score": 1.3694,
-      "summary": "1999年，Agent就得有记忆了\nAI圈吭哧吭哧研究多Agent，谁曾想网友一铲子下去，挖出了中国研究人员25年前的论文。",
+      "score": 1.1052,
+      "summary": "Agent框架也有苦涩的教训",
       "authors": [],
       "analysis": {
-        "what": "网友翻出1999年武汉理工的一篇国产Agent论文，文中已出现记忆、多Agent等当下热门概念，引发讨论。",
-        "why": "说明Agent的不少设计思路早有积累，回看老论文或能找到被忽略的出发点。",
-        "tag": "论文"
+        "what": "MSRA 开源了一个新的 Agent 框架。作者称，只用一个 bash 就能跑赢三家厂商的官方 harness，标题里还提到“苦涩的教训”。",
+        "why": "如果这一说法成立，官方 harness 的优势就值得重新评估；复现成本低，适合自行测试验证。",
+        "tag": "开源/Agent"
       }
     },
     {
-      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+      "url": "https://www.qbitai.com/2026/12/515585.html",
       "category": "中文圈",
       "source": "qbitai",
-      "published": "2026-12-05T09:22:59+00:00",
+      "published": "2026-12-06T04:01:42+00:00",
       "points": 0,
-      "score": 1.2202,
-      "summary": "循环放进编码器，真的更有用吗？\n把DeepSeek V4.1-Flash爆改成最近大火的Loop Transformer，会发生什么？",
+      "score": 0.7581,
+      "summary": "皮衣换成了夹克，没变的是面临的危机。",
       "authors": [],
       "analysis": {
-        "what": "有人把DeepSeek V4.1-Flash改造成近期流行的Loop Transformer，在编码器内做8轮循环，仅用4张GPU完成。",
-        "why": "作者同时追问循环放进编码器是否真有用，适合关注低成本架构复现的人。",
-        "tag": "模型实验"
+        "what": "一篇评论文章把黄仁勋称作“硅谷最后的古典 CEO”，并讨论他正处在“二次出局路口”，摘要提到皮衣换成夹克、危机不变。",
+        "why": "这是一篇观点型文章，新增事实较少；阅读时应关注其论据，不应把标题中的判断当作结论。",
+        "tag": "商业/人物"
       }
     },
     {
-      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
-      "url": "https://www.qbitai.com/2026/12/515507.html",
-      "category": "中文圈",
-      "source": "qbitai",
-      "published": "2026-12-05T09:05:18+00:00",
-      "points": 0,
-      "score": 1.1443,
-      "summary": "两条技术路线，寻找四维空间的反例\n公众号 QbitAI\n又一个困扰人类数学家数十年的顶级难题，被AI宣称攻破了！",
-      "authors": [],
-      "analysis": {
-        "what": "OpenAI宣称证伪四维光滑庞加莱猜想，称沿两条技术路线寻找四维空间的反例，该难题已困扰数学家数十年。",
-        "why": "若成立是AI辅助数学的强信号，但目前只是宣称，需等同行验证后再下结论。",
-        "tag": "数学"
-      }
-    },
-    {
-      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-      "url": "https://www.qbitai.com/2026/12/515458.html",
-      "category": "中文圈",
-      "source": "qbitai",
-      "published": "2026-12-05T07:43:14+00:00",
-      "points": 0,
-      "score": 1.144,
-      "summary": "MiniCPM5-15B-A2.5B，了解一下~",
-      "authors": [],
-      "analysis": {
-        "what": "国产开源模型MiniCPM5-15B-A2.5B发布，总参数15B、激活2.5B，官方称达到奥数金牌水平且手机可跑。",
-        "why": "端侧可跑的推理模型若真达竞赛级，会直接影响本地Agent与离线应用选型。",
-        "tag": "开源"
-      }
-    },
-    {
-      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-      "url": "https://www.qbitai.com/2026/12/515539.html",
-      "category": "中文圈",
-      "source": "qbitai",
-      "published": "2026-12-05T09:19:34+00:00",
-      "points": 0,
-      "score": 1.0633,
-      "summary": "Anthropic公开历代Claude训练底牌",
-      "authors": [],
-      "analysis": {
-        "what": "Anthropic公开历代Claude的预训练loss曲线，显示实际烧掉的算力明显低于外界预期，为估算训练成本提供参照。",
-        "why": "关于算力投入与scaling law的判断可据此修正，也便于对比自身训练效率。",
-        "tag": "训练"
-      }
-    },
-    {
-      "title": "ChatGPT Dot 新玩法：在抖音/B 站收藏视频，自动触发 Dot 讨论",
-      "url": "https://www.v2ex.com/t/1262496#reply1",
+      "title": "我司的 AI 协作平台，欢迎体验，",
+      "url": "https://www.v2ex.com/t/1262628#reply14",
       "category": "中文圈",
       "source": "v2ex",
-      "published": "2026-12-06T03:15:16+00:00",
+      "published": "2026-12-07T01:32:27+00:00",
       "points": 0,
-      "score": 1.3243,
-      "summary": "思路流程图\n自用场景\n以前：在抖音/B 站看完一个视频后，将视频内容重点转述给 Dot 来讨论\n后来：自己开发了个 GPT 插件给 Dot 用，我丢个抖音/B 站链接，插件自动下载和转录，然后 Dot 就能拿到文字稿，还能抽帧看视频，继续讨论这个视频内容。\n现在：在 抖音/B 站 收藏视频到指定收藏夹后，相关 CLI 插件监听到后进行下载和转录，然后主动触发 MCP Event 事件给 Dot 继续聊这个视频内容。\n我自己的体验\n算是很大程度的解决了我的「收藏无用」情况，遇到感兴趣的即时收藏，即时讨论，即时让 Agent 调研。我感觉我现在最缺的就是信息\n不知道有没有人跟我差不多的需求和工作流，可以共同讨论下痛点和相关需求。\n我后续完善后也会开源出来，目前基本是自用的版本。",
+      "score": 1.7331,
+      "summary": "Free\n免费\n1,000 积分/月\n10GB 存储\n可使用基础模型\n模型支持如下\ndeepseek-v4-flash\nglm-5.4\ngemini-4-carbon\ngpt-6.2-sol\nminimax-m4\nkimi-k3.1-pro\ngemini-4-argon\nclaude-sonnet-4-5",
       "authors": [
-        "1874w"
+        "ainon"
       ],
       "analysis": {
-        "what": "作者用CLI插件监听抖音/B站指定收藏夹，自动下载并转录视频，再通过MCP Event主动触发ChatGPT Dot讨论内容。",
-        "why": "演示了“收藏即触发Agent”的工作流，串联转录、抽帧与MCP事件，值得借鉴。",
-        "tag": "工具"
+        "what": "社区用户发帖推广自家 AI 协作平台：免费档包含每月 1,000 积分、10GB 存储和基础模型，并列出 deepseek、glm、gemini、gpt、claude 等多款模型名称。",
+        "why": "这本质上是广告贴；所列模型名称需要自行核实，但积分与存储的分档方式可以参考。",
+        "tag": "工具/推广"
       }
     },
     {
-      "title": "claude pro 被封过程记录，帮排坑",
-      "url": "https://www.v2ex.com/t/1262442#reply19",
+      "title": "agent 开发到底在做什么",
+      "url": "https://www.v2ex.com/t/1262607#reply66",
       "category": "中文圈",
       "source": "v2ex",
-      "published": "2026-12-05T12:52:28+00:00",
+      "published": "2026-12-07T00:58:18+00:00",
       "points": 0,
-      "score": 1.2221,
-      "summary": "估计有很多人要进来吐槽说 claude 🐢 送钱之类的，先叠甲澄清\n我有如下订阅\ngpt 200 美元订阅 x2\ngemini 200 美元订阅 x1\nclaude 200 美元订阅 x2 + team premium x1\ndeepseek 官方余额 10000+\ngrok 30 美元订阅 x1\ncommand code goat 10 美元订阅 x1\n市面上几乎每个提得上名字的模型我都会去使用和测试\n我会详细评估每个模型以及 Harness 在我的工作里面适合什么，要用多少\n我有充分的理由在部分场景选择 claude，即使面临封号风险，它仍有不可替代性\n回归正题：记录 claude pro 账号的被封经历\n这个账号于 2026 年 11 月 13 日注册，并立即开通 pro\n全程无 kyc 和手机验证\n注册环境为 iOS + 北美机房 ip\n英文系统，东八时区\n支付方式为美区 app store 余额\n然后在指纹浏览器登录同…",
+      "score": 1.3515,
+      "summary": "因为之前一直做大数据开发，转向 Agent 领域后，我便一直在琢磨如何解决“智能问数”这个场景。我的终极期望，是做出一款像 Claude Code 或 Codex 那样通用且开箱即用的产品。\n这也引出了一个很自然的问题：既然市面上已经有了 Claude Code、Codex 这样成熟的 Agent，为什么我不直接拿来用？或者说，为什么企业还要自己下场做 Agent 开发？\n先抛一个我的“暴论”：在我看来，Agent 开发的本质其实非常简单，核心就是 LLM + 工具调用。而支撑工具调用准确性的关键，则在于上下文管理——在 Vibe Coding 的过程中大家应该都深有体会，只要给到足够完整、精确的上下文，Agent 基本都能输出令你满意的结果。因此，目前市面上层出不穷的概念（MCP、Skill、Multi-Agent、本体论，甚至自进化——尽管它们并不在同一维度上），剥开外壳看，本质上都是在围绕“上下文 + 工具调用”做文章。",
       "authors": [
-        "andie"
+        "renweilong"
       ],
       "analysis": {
-        "what": "作者记录Claude Pro账号被封过程：iOS注册、北美机房IP、美区App Store余额支付、无KYC，并列出自己的多模型订阅清单。",
-        "why": "可对照自查注册环境与支付路径的风险点，尤其是机房IP叠加跨区订阅。",
-        "tag": "风控"
+        "what": "作者从大数据开发转向 Agent，聚焦“智能问数”场景，提出 Agent 的本质是 LLM + 工具调用，而 MCP、Skill、Multi-Agent、本体论等概念最终都围绕“上下文 + 工具调用”展开。",
+        "why": "它提供了一套更聚焦的认知框架，便于判断各种 Agent 概念究竟带来了什么实际增量。",
+        "tag": "方法论/Agent"
       }
     },
     {
-      "title": "土区正常上车 Google AI Ultra 一周被封，申诉被拒且卡死验证循环，求支招",
-      "url": "https://www.v2ex.com/t/1262487#reply6",
+      "title": "我是第一个开源项目感谢 V 站的吗？",
+      "url": "https://www.v2ex.com/t/1262639#reply6",
       "category": "中文圈",
       "source": "v2ex",
-      "published": "2026-12-06T01:52:55+00:00",
+      "published": "2026-12-07T01:52:45+00:00",
       "points": 0,
-      "score": 1.0226,
-      "summary": "11 月 Google 推出 Gemini 4 的时候，跟风在土区正常订阅了 Google AI Ultra 5X 套餐（土区礼品卡非卡 bug）。正常用了差不多一周，11 月 26 号账号直接被封了。\n到现在已经过去 9 天，折腾了一圈毫无进展，目前的情况如下\n申诉被拒：11 月 27 号提交了申诉，结果直接被拒。\n验证死循环：现在尝试登录一直卡在发短信验证和 “Try another way” 之间无限循环，根本进不去。\n多方联系无果：在 X 上把能找到的 Google 相关工作人员全 @ 了一遍，也发了私信，邮件也发了，但目前完全没有收到任何回复。\n未收到退款：看网上不少卡 bug 买土区套餐的都陆续拿到退款了，反倒我这种正常付费被封的，到现在一分没退。",
+      "score": 1.1743,
+      "summary": "开源项目第一篇宣传，就是在 V 站发的帖，获得了一百多个 star，让我有了继续做下去的动力。\n也看到许多其他开源项目在 V 站宣传，但没看到有声明感谢的，所以我认为这么纯粹的社区（没有拒绝开源的推广、没有硬性的约束条件），太值得点赞了。所以我在项目 README 中对 V 站 进行了感谢，也算反馈下社区的托举。\n如今项目已经到达了 1K star ⭐ ，大量 issue 出现，也在不断地完善，希望有志之士加入一起来继续优化，也欢迎其他朋友来试下这个 AI 编程工作台，提提意见。\n地址： https://github.com/flyhero/antumi",
       "authors": [
-        "behappy"
+        "iflyapi"
       ],
       "analysis": {
-        "what": "用户在土区正常订阅Google AI Ultra 5X，使用约一周后账号被封，申诉次日被拒，登录卡在短信验证循环，至今未收到退款。",
-        "why": "跨区订阅的封号与退款处理经验稀缺，对依赖单一账号的开发者是明确风险提示。",
-        "tag": "风控"
+        "what": "作者的开源 AI 编程工作台在 V 站发布第一篇宣传帖后获得一百多 star，项目如今达到 1K star；他在 README 中致谢该社区，并征集参与者继续完善。",
+        "why": "这提供了一个小社区冷启动的样本；star 与 issue 一同增长，也意味着维护成本会上升。",
+        "tag": "开源/社区"
+      }
+    },
+    {
+      "title": "为啥不用客户端，而是用 CLI",
+      "url": "https://www.v2ex.com/t/1262621#reply32",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-07T01:26:24+00:00",
+      "points": 0,
+      "score": 1.1666,
+      "summary": "我看好多人用 ai 都是用的 CLI，这是为什么？codex 和 Antigravity 和 Claude code 也都有桌面端。CLI 有什么特别的优势吗？",
+      "authors": [
+        "zzzyk"
+      ],
+      "analysis": {
+        "what": "用户发帖提问：为什么很多人用 CLI 而不用客户端，codex、Antigravity、Claude Code 都有桌面端，他想知道 CLI 有什么特别优势。",
+        "why": "帖子本身只是提问，没有给出结论；可以作为观察 CLI 在脚本化和可组合性方面讨论的入口。",
+        "tag": "工具/讨论"
+      }
+    },
+    {
+      "title": "开发了一个网站，真实订阅付费率只有 2%左右正常吗？",
+      "url": "https://www.v2ex.com/t/1262664#reply15",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-07T02:28:26+00:00",
+      "points": 0,
+      "score": 0.9872,
+      "summary": "做了一个投研的网站，主要就是实时研报的结构化提取，使用 Agent 提取标的的投研画像，以及财务数据等的分析和 投研 Agent。\n功能上来讲，是相当不错的，用户的评价也不错。但是真实的付费率低的有点超出我预期了，全用户来看只有 2%左右，一开始有一批精准用户大概是 5%左右。当前定价是 29/59/99 三挡，大部分订阅是 59 的档位（这个也符合我预期），不知道大家做订阅类产品的付费率是多少？我这个正常吗？\n以及如果要找用户的话，有哪些推广经验。",
+      "authors": [
+        "WooooW"
+      ],
+      "analysis": {
+        "what": "作者做了投研 Agent 网站，用 Agent 做研报结构化提取和标的画像，用户评价不错，但整体付费率约为 2%；早期精准用户约为 5%。定价分为 29、59、99 三档，多数人选择 59，作者询问是否正常以及如何推广。",
+        "why": "这是一个可对照的订阅转化样本；2% 是作者自述数据，不足以当作行业基准。",
+        "tag": "商业/数据"
+      }
+    },
+    {
+      "title": "gpt 土区半价，如果长期不续费会变成正常价吗",
+      "url": "https://www.v2ex.com/t/1262700#reply6",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-07T03:23:12+00:00",
+      "points": 0,
+      "score": 0.9605,
+      "summary": "rt，最近开了 2 个日区 pro gemini，2 个 gpt 土区有点闲置，但是号又不想出，长期不续费会恢复原价吗？有佬知道吗？",
+      "authors": [
+        "frank1256"
+      ],
+      "analysis": {
+        "what": "用户询问 GPT 土耳其区订阅如果长期不续费，是否会恢复原价；他提到手上有闲置的 2 个日区 Gemini Pro 和 2 个 GPT 土耳其区账号。",
+        "why": "帖中没有实质答案；这涉及账号与地区定价问题，需要留意合规性与订阅稳定性风险。",
+        "tag": "商业/订阅"
       }
     }
   ]

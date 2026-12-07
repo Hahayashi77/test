@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "date": "2026-12-07",
+      "lede": "今天的热议集中在 AI 工具的落地细节：LLM 生成界面的通病、token 成本归属的争议，以及面向数学研究的开源模型；开源趋势侧则是 Apple Silicon 本地推理与桌面端训练工具。",
+      "takeaway": "最该先查的是 Claude Code 默认用你自己的 token 生成反馈草稿，建议核对本地配置与用量。",
+      "count": 24
+    },
+    {
       "date": "2026-12-06",
       "lede": "今天热度分两端：一端是 agent 记忆与编码 agent 的新方案，另一端是 DKIM 弱密钥、ESLint 是否用 Rust 重写这类旧问题。开源侧 nginx 与 minimind 分别对应基础设施和低成本训练。",
       "takeaway": "在重写 ESLint 或自建 agent 记忆层之前，先判断现有方案为何还够用。",

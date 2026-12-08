@@ -1,0 +1,472 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08 16:09",
+  "lede": "今日热榜两条安全披露（TeamViewer 漏洞链、Linux TCP 端口劫持）与三场“AI 是否取代个人技能”的争论并列；开源侧是 Apple Silicon 本地推理与桌面训练工具。",
+  "takeaway": "先查 Linux 内核与 TeamViewer 版本：两条漏洞披露都缺细节，但影响面广。",
+  "degraded": false,
+  "usage": {
+    "requests": 3,
+    "failures": 0,
+    "prompt_tokens": 3432,
+    "completion_tokens": 5457,
+    "cache_hit_tokens": 0,
+    "cost_usd": 0.003789,
+    "peak": false
+  },
+  "sources": [
+    {
+      "source": "hn",
+      "category": "社区热议",
+      "got": 17,
+      "error": null
+    },
+    {
+      "source": "github-trending",
+      "category": "开源趋势",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "arxiv",
+      "category": "论文速递",
+      "got": 20,
+      "error": null
+    },
+    {
+      "source": "hf-blog",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "simonwillison",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "qbitai",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    },
+    {
+      "source": "v2ex",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-07T23:34:06+00:00",
+      "points": 185,
+      "score": 3.7447,
+      "summary": "a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude.\n1. abc (over number fields, uniform, optimal to first order, Szpiro, …)\n2. effective Roth (subspace, …)\n3. effective Mordell (Shafarevich, …)\n4. Vojta (Bombieri-Lang, …)\n5. effective Zi…",
+      "authors": [],
+      "analysis": {
+        "what": "研究者称与一位暂匿名同事借助 Claude，得出 ABC（含 Szpiro）、有效 Roth、有效 Mordell、Vojta 等多个数论猜想的证明，前几日刚有 GRH 相关结果。",
+        "why": "这是尚未经同行评议的社区宣称；用 LLM 冲击顶级猜想的做法值得关注，但需谨慎核对。",
+        "tag": "论文/争议"
+      }
+    },
+    {
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-07T17:37:36+00:00",
+      "points": 616,
+      "score": 3.7404,
+      "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could \"clone it with AI\" in 25 minutes.",
+      "authors": [],
+      "analysis": {
+        "what": "一位开发者用约 3 年、3100 小时做出自己想要的时间追踪器，在 Reddit 分享计时器设计求反馈，却有人嘲讽称可用 AI 在 25 分钟内复刻。",
+        "why": "讨论点在于这种“AI 可复刻”的说法低估了长期打磨与产品细节的成本。",
+        "tag": "社区"
+      }
+    },
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-07T15:39:06+00:00",
+      "points": 310,
+      "score": 3.4068,
+      "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work.",
+      "authors": [],
+      "analysis": {
+        "what": "有开发者看了公司内的 AI 工作流分享后认为，“AI 技能”并不独立存在：产出质量几乎完全由使用者的领域知识和模型本身能力决定。",
+        "why": "这对团队评估招聘与培训有直接含义：投入领域理解可能比钻研提示技巧更划算。",
+        "tag": "观点"
+      }
+    },
+    {
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-07T11:35:17+00:00",
+      "points": 550,
+      "score": 3.2331,
+      "summary": "",
+      "authors": [],
+      "analysis": {
+        "what": "TeamViewer 客户端被指存在一条关键漏洞链；该条目在 HN 获 550 分，但摘要未提供漏洞细节、影响版本或修复情况。",
+        "why": "远程控制软件处在信任边界上，使用方应跟进厂商公告并核查自身版本。",
+        "tag": "安全"
+      }
+    },
+    {
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-08T01:43:08+00:00",
+      "points": 233,
+      "score": 3.0434,
+      "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+      "authors": [],
+      "analysis": {
+        "what": "TechCrunch 获得的一段内部视频显示，Allstate 管理层称一次大范围技术故障是“必要的”且“有意为之”，并谈到安全威胁，但未确认遭到网络攻击。",
+        "why": "把大范围中断说成主动操作，值得追问它是演练、隔离还是应急响应措施。",
+        "tag": "商业"
+      }
+    },
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-07T21:06:26+00:00",
+      "points": 572,
+      "score": 3.0414,
+      "summary": "",
+      "authors": [],
+      "analysis": {
+        "what": "有报告称自 Linux 4.11 起，非特权用户可劫持 TCP 端口；条目在 HN 获 572 分，摘要未给出具体机制与受影响发行版。",
+        "why": "本地多用户与容器共享网络的场景风险最大，需关注内核补丁进展。",
+        "tag": "安全"
+      }
+    },
+    {
+      "title": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 2.874,
+      "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar\noMLX\nLLM inference, optimized for your Mac\nContinuous batching and tiered KV caching, managed directly from your menu bar.\njunkim.dot@gmail.com · https://omlx.ai/me\nInstall · Quickstart · Features · Models · CLI Configuration · Benchmarks · oMLX.ai\nEnglish · 中文 · 한국어 · 日本語 · Italiano\nEvery LLM server I trie…",
+      "authors": [],
+      "analysis": {
+        "what": "开源项目 omlx：面向 Apple Silicon 的 LLM 推理服务，支持 continuous batching 与 SSD 缓存，可从 macOS 菜单栏管理。",
+        "why": "Mac 本地跑模型再添一个选项，KV 缓存分层对长上下文成本有实际意义。",
+        "tag": "工具"
+      }
+    },
+    {
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 2.0062,
+      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.\nUnsloth is the first desktop app to run and train models.\nFeatures • Quickstart • Notebooks • Documentation\n⚡ Get started\nDownload the native Unsloth Desktop app for your operating system\nPlatform\nLink\nWindows (x64 and ARM64)\nDownload\nmacOS\nDownload\nLinux / Ubuntu (deb)\nDownload\nLinux / U…",
+      "authors": [],
+      "analysis": {
+        "what": "unslothai/unsloth 推出本地 UI，用于运行与训练 LLM 和扩散模型，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+        "why": "把运行与训练都放进桌面应用，降低本地微调门槛，可对比现有推理前端。",
+        "tag": "开源"
+      }
+    },
+    {
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.803,
+      "summary": "Autonomous Hacking Agent for Red Team\nDecepticon — Autonomous Red Team Agent\nProject status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Compose.\n\"Another AI hacker?",
+      "authors": [],
+      "analysis": {
+        "what": "Decepticon 是面向红队的自主 hacking agent，作者称正整体移植到 Rust，并筹备 Windows/Linux/macOS 桌面应用；现有开源 CLI/TUI 仍可在本地通过 Docker Compose 使用。",
+        "why": "红队自动化工具进入“agent+桌面端”形态，安全团队可先用现有 CLI 在本地验证其能力边界。",
+        "tag": "安全/开源"
+      }
+    },
+    {
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.7776,
+      "summary": "Chrome DevTools for coding agents\nChrome DevTools for agents\nChrome DevTools for agents ( chrome-devtools-mcp ) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a CLI .",
+      "authors": [],
+      "analysis": {
+        "what": "chrome-devtools-mcp 同时提供 MCP server 和 CLI，让 Antigravity、Claude、Cursor、Copilot 等 coding agent 能够控制并检查运行中的 Chrome 浏览器。",
+        "why": "给 agent 一个真实浏览器调试回路，前端排障与端到端验证可交给 agent 自己跑。",
+        "tag": "工具/MCP"
+      }
+    },
+    {
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.676,
+      "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.\nRun powerful AI on your own computer.\nChat, code and work with images, locally.\nModels · Install · Hardware · Tools · Help · Support\nEnglish · 简体中文 · 日本語 · Deutsch · Français · Español · Português · Polski\nFree, open source, and yours to run.",
+      "authors": [],
+      "analysis": {
+        "what": "Strata 是本地推理引擎，号称在 Windows/Linux/macOS 上一键安装，支持 Intel、AMD、Nvidia 与 Apple 硬件，可在本机进行对话、写代码和处理图像。",
+        "why": "跨厂商硬件统一封装，降低了在消费级机器上跑模型的配置成本，值得对比现有本地推理方案。",
+        "tag": "工具/本地推理"
+      }
+    },
+    {
+      "title": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.5745,
+      "summary": "OpenWorker\nA Desktop App for everyday work.\nA Harness SDK to power your AI ideas.\nopenworker.com · Desktop App · Harness SDK · Issues\nUse the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the OpenWorker Harness SDK .\nBring your choice of cloud or local models.",
+      "authors": [],
+      "analysis": {
+        "what": "OpenWorker 包含桌面应用与 Harness SDK：桌面端用于研究、写作、代码审查和跨工具执行任务，SDK 用于搭建自己的 agentic 桌面与 Web 应用，可接入自选的云端或本地模型。",
+        "why": "把“agent 桌面应用”与“可复用 harness”拆成两层，开发者可先试应用再自建。",
+        "tag": "工具/Agent"
+      }
+    },
+    {
+      "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
+      "url": "https://arxiv.org/abs/2612.11667v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-07T18:48:05+00:00",
+      "points": 0,
+      "score": 1.9191,
+      "summary": "Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to business strategy. Because these conditions resist encoding as structured ratios or keyword rules, they rarely become maintained, point-in-time variables.",
+      "authors": [
+        "Olivier Gandouet",
+        "Paul Kelendji",
+        "Armelle Jezequel",
+        "Philip Gendreau"
+      ],
+      "analysis": {
+        "what": "论文针对量化选股中由复杂语义条件定义的公司特征（如与业务战略相关的生成式 AI 实质性采用），指出这类条件难以编码为结构化比率或关键词规则，因而很少成为可持续维护的 point-in-time 变量，并提出 SWELL 将 LLM 判断蒸馏为持久特征。",
+        "why": "为“语义型因子”提供了可维护、时点对齐的落地路径，量化研究者可关注其构建方式。",
+        "tag": "论文/金融"
+      }
+    },
+    {
+      "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
+      "url": "https://arxiv.org/abs/2612.11660v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-07T18:46:04+00:00",
+      "points": 0,
+      "score": 1.858,
+      "summary": "Developers increasingly customize their AI coding agents by mining past session trajectories to generate rules in agent context files (e.g., AGENTS.md) and skills. While the technical pipeline for this is well explored, the interaction design of deploying such pipelines to users remains under-examined.",
+      "authors": [
+        "Ningzhi Tang",
+        "Runxiang Cheng",
+        "Alan Ross",
+        "Andrew Macvean"
+      ],
+      "analysis": {
+        "what": "论文讨论开发者从过往会话轨迹中挖掘规则、写入 AGENTS.md 等 agent 上下文文件与 skills 来定制 coding agent；作者认为技术流水线已较成熟，但把这类流水线交付给用户时的交互设计仍缺乏研究。",
+        "why": "若你在做 agent 定制产品，瓶颈可能不在挖掘算法而在用户如何审阅、采纳这些自动生成的规则。",
+        "tag": "论文/Agent"
+      }
+    },
+    {
+      "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+      "url": "https://arxiv.org/abs/2612.11677v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-07T18:51:25+00:00",
+      "points": 0,
+      "score": 1.7709,
+      "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the efficient market hypothesis from finance and economics, we formulate the AI Efficient Market Hypothesis (AIEMH): at any snapshot in time, simple ensembling methods that respect a…",
+      "authors": [
+        "Surbhi Goel",
+        "Meena Jagadeesan",
+        "Michael Kearns",
+        "Sophia Pi"
+      ],
+      "analysis": {
+        "what": "作者类比金融有效市场假说的无套利原则，提出 AI Efficient Market Hypothesis（AIEMH），考察在给定价格下，仅靠组合市场上更便宜的模型能否显著跑赢最强单模型，并讨论 model ensemble 与 model monoculture。",
+        "why": "为“多模型 ensemble 是否划算”提供可检验框架，直接影响模型选型与路由策略的成本判断。",
+        "tag": "论文/商业"
+      }
+    },
+    {
+      "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+      "url": "https://arxiv.org/abs/2612.11688v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-07T18:54:03+00:00",
+      "points": 0,
+      "score": 1.7122,
+      "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete.",
+      "authors": [
+        "Arjun Rao",
+        "Nishant Gopinath"
+      ],
+      "analysis": {
+        "what": "论文指出 text-to-SQL 常用 execution match（EX）比较 retriever、table budget 与 generator，但当模型无法依赖熟悉的表名和键值、尤其检索不完整时，公开榜单上的 EX 会高估实际性能。",
+        "why": "用公开 EX 分数选 text-to-SQL 方案会误判，评测需加入陌生表名与不完整检索的场景。",
+        "tag": "论文/评测"
+      }
+    },
+    {
+      "title": "When Do Library Optimizations Speed Up Applications? A Historical Study with Retrobench",
+      "url": "https://arxiv.org/abs/2612.11692v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-07T18:54:45+00:00",
+      "points": 0,
+      "score": 1.6225,
+      "summary": "Microbenchmarks of individual operations often provide the only timings available to a library maintainer before release. A change elsewhere in the library can slow an application without affecting those measurements or drawing attention in the release notes. Even when a project benchmarks an entire application, an upgrade can speed up one caller and slow another.",
+      "authors": [
+        "Amin Rezaei",
+        "Pouya Parsa"
+      ],
+      "analysis": {
+        "what": "论文提出 Retrobench，用历史数据研究库优化何时真的加速应用。作者指出，库维护者发布前通常只有单项操作的微基准；库其他地方改动可能拖慢应用，却既不改变这些数字，也不写进 release notes；即使做了整应用基准，一次升级也可能让一个调用方变快、另一个变慢。",
+        "why": "提醒开发者别把微基准当性能结论；评估升级要按真实调用路径分组测量。",
+        "tag": "论文/性能基准"
+      }
+    },
+    {
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "url": "https://arxiv.org/abs/2612.11716v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-07T18:59:56+00:00",
+      "points": 0,
+      "score": 1.5648,
+      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality.",
+      "authors": [
+        "Ananta R. Bhattarai",
+        "Helge Rhodin",
+        "Vladislav Golyanik",
+        "Kaede Shiohara"
+      ],
+      "analysis": {
+        "what": "EVATalk 用经验变分自编码器做语音驱动 3D 面部动画。作者指出这是 one-to-many 问题：语音主要决定唇动，上半脸表情与头姿自由变化；确定性方法无法建模该映射，生成式方法可以，但在唇动准确度与样本多样性之间、在延迟与动画质量之间存在取舍。",
+        "why": "做虚拟人、口型驱动时，需明确优先唇动精度还是表情多样性，二者难以同时拉满。",
+        "tag": "论文/多模态生成"
+      }
+    },
+    {
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-07T23:57:32+00:00",
+      "points": 0,
+      "score": 1.9051,
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)\nI've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM .\nI demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August .\nThe first is reasoning support: LLM can now display reasoning tokens fro…",
+      "authors": [],
+      "analysis": {
+        "what": "作者在 Datasette Advent 系列第 7 天介绍 LLM CLI 工具，演示今年 LLM 0.32（8 月）落地的两项最大特性：reasoning 支持，可显示模型输出的 reasoning tokens；以及与 OpenAI endpoints、Datasette 的集成。",
+        "why": "命令行里直接看 reasoning tokens，便于调试推理型模型；与 Datasette 打通方便对数据做查询。",
+        "tag": "工具/CLI"
+      }
+    },
+    {
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-07T21:46:56+00:00",
+      "points": 0,
+      "score": 1.378,
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.\nThe new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB.",
+      "authors": [],
+      "analysis": {
+        "what": "Cohere 发布 Transcribe 2 语音转文字模型家族，含全尺寸与 nano 两个版本，均采用 Apache 2.0 许可；作者用 Claude Opus 5.5 协助搭建 Web 应用，把模型升级为支持实时转写。全尺寸模型 4.32GB，Nano 仅 933MB，在新模型在 Hugging Face OpenASR 榜单上得分不错。",
+        "why": "Apache 2.0 加 933MB 小模型，适合本地或端侧实时转写场景做验证。",
+        "tag": "开源/语音"
+      }
+    },
+    {
+      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "url": "https://www.qbitai.com/2026/12/515914.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-08T02:50:12+00:00",
+      "points": 0,
+      "score": 1.6269,
+      "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide\n当前，AI的演进正从内容生成与理解，大步迈向结构化的判断与任务决策。",
+      "authors": [],
+      "analysis": {
+        "what": "OmAI 联汇发布端侧原生多模态模型 VLX-Decide，定位面向物理 AI 的决策模型，称其为完整端侧通用大脑底座。其判断是 AI 正从内容生成与理解，转向结构化的判断与任务决策。",
+        "why": "端侧多模态从“看懂”走向“下判断”，值得关注其在设备端的算力与部署约束。",
+        "tag": "端侧/多模态"
+      }
+    },
+    {
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "url": "https://www.qbitai.com/2026/12/515936.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-08T02:58:28+00:00",
+      "points": 0,
+      "score": 1.4617,
+      "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”\n当一座 1GW 的 AI 工厂全速运转，它的电力都去了哪里？",
+      "authors": [],
+      "analysis": {
+        "what": "文章以一座 1GW 的 AI 工厂全速运转为切入点，追问电力去向，并介绍光合智能的物理 AI 引擎，称其重构算力基础设施的“确定性”，用于调度数据中心的算、电、热、冷。",
+        "why": "大规模 AI 集群的瓶颈正落在供电与散热调度，做基础设施的同学需关注其调度方案细节。",
+        "tag": "基础设施/能效"
+      }
+    },
+    {
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "url": "https://www.qbitai.com/2026/12/515954.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-08T05:59:40+00:00",
+      "points": 0,
+      "score": 1.4127,
+      "summary": "87美元搓出复杂3D大作\n量子位|公众号QbitAI",
+      "authors": [],
+      "analysis": {
+        "what": "量子位报道称 GPT-6.3 与 Sonnet 5.6 双双“偷跑”，基座模型竞争仍在加速；同一摘要还提到用 87 美元生成复杂 3D 大作，但摘要未给出模型来源、时间与评测细节。",
+        "why": "属未证实动态，看到具体版本号与价格数字时，应先核对官方发布再据此选型。",
+        "tag": "模型/动态"
+      }
+    },
+    {
+      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+      "url": "https://www.qbitai.com/2026/12/515891.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-08T01:01:02+00:00",
+      "points": 0,
+      "score": 1.2537,
+      "summary": "做出“影像云平台+大模型”长期运营新模式\n一个中国模型，把来自微软、谷歌和斯坦福一水儿的医学影像模型，全部甩在了身后。",
+      "authors": [],
+      "analysis": {
+        "what": "讯飞医疗影像大模型在哈佛 ReXrank 榜单上，以 1 万例未公开病例做盲测取得第一，超过微软、谷歌、斯坦福的医学影像模型；同时提出“影像云平台+大模型”的长期运营模式。",
+        "why": "盲测使用未公开病例，比公开集刷分更有说服力，值得关注其落地运营方式。",
+        "tag": "医疗/榜单"
+      }
+    }
+  ]
+}

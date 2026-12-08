@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>每日技术简报 · 2026-12-08</title>
+<meta property="og:title" content="每日技术简报 · 2026-12-08">
+<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-12-08.html">
+<style>
+:root{
+  --ink:#14181f; --ink-2:#3d4653; --ink-3:#6b7686;
+  --bg:#fbfaf7; --card:#ffffff; --line:#e6e2da;
+  --accent:#0f62fe; --accent-soft:#e8f0ff;
+  --whale:#2b6cb0; --warm:#b45309;
+  --serif:"Iowan Old Style","Charter","Songti SC","Noto Serif CJK SC",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",
+         "Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:"SF Mono","JetBrains Mono",Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ink:#e9eaee; --ink-2:#b6bcc9; --ink-3:#8b94a5;
+    --bg:#0f1216; --card:#161a20; --line:#262b33;
+    --accent:#6ea8ff; --accent-soft:#1b2637; --whale:#7aa7d9; --warm:#e0a458; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px 72px}
+
+/* ── 报头 ── */
+header.top{padding:34px 0 22px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.masthead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.masthead h1{font-family:var(--serif);font-size:30px;margin:0;letter-spacing:-.4px}
+.masthead .date{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums}
+.masthead nav{margin-left:auto;font-size:13px;display:flex;gap:16px}
+.tagline{color:var(--ink-2);font-size:14px;margin-top:6px}
+
+/* ── 导语 ── */
+.lede{font-family:var(--serif);font-size:18.5px;line-height:1.72;color:var(--ink);
+  margin:0 0 26px;padding-left:16px;border-left:3px solid var(--accent)}
+.lede .lbl{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+
+/* ── 板块 ── */
+.section{margin:38px 0 0}
+.section h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600;margin:0 0 14px;padding-bottom:8px;
+  border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+.section h2 .count{font-variant-numeric:tabular-nums;color:var(--accent);
+  background:var(--accent-soft);border-radius:20px;padding:1px 8px;
+  font-size:11px;letter-spacing:0}
+
+/* ── 条目 ── */
+.item{padding:16px 0 18px;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:0}
+.item-head{display:flex;gap:10px;align-items:baseline}
+.rank{font-family:var(--mono);font-size:12px;color:var(--ink-3);
+  min-width:22px;padding-top:3px;font-variant-numeric:tabular-nums}
+.title{font-size:17px;font-weight:600;line-height:1.45;letter-spacing:-.1px;margin:0}
+.title a{color:var(--ink)}
+.title a:hover{color:var(--accent);text-decoration:none}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--ink-3);
+  margin:6px 0 0 32px;font-variant-numeric:tabular-nums}
+.meta .tag{color:var(--whale);background:var(--accent-soft);border-radius:4px;
+  padding:1px 7px;font-size:11px;font-weight:600;letter-spacing:.02em}
+.body{margin:8px 0 0 32px}
+.what{color:var(--ink-2);font-size:14.5px;margin:0}
+.why{color:var(--ink-2);font-size:13.5px;margin:7px 0 0;padding-left:11px;
+  border-left:2px solid var(--line)}
+.why b{color:var(--warm);font-weight:600;font-size:12px;letter-spacing:.06em}
+.raw{color:var(--ink-3);font-size:13.5px;margin:0}
+.authors{color:var(--ink-3);font-size:12.5px;margin-top:5px}
+
+/* ── 今日判断 / 页脚 ── */
+.takeaway{margin:44px 0 0;padding:20px 22px;background:var(--card);
+  border:1px solid var(--line);border-radius:10px}
+.takeaway .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--warm);font-weight:700}
+.takeaway p{margin:8px 0 0;font-size:15.5px;line-height:1.65}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--ink-3);display:flex;gap:16px;flex-wrap:wrap;
+  font-variant-numeric:tabular-nums}
+footer a{color:var(--ink-3);text-decoration:underline}
+.degraded{background:#fff8e6;border:1px solid #f0d9a8;color:#7a5a12;
+  padding:10px 14px;border-radius:8px;font-size:13px;margin-bottom:24px}
+@media (prefers-color-scheme: dark){.degraded{background:#2a2415;border-color:#4a3d1d;color:#e0bf7a}}
+
+/* ── 归档 ── */
+.arc-list{list-style:none;padding:0;margin:0}
+.arc-list li{display:flex;gap:14px;align-items:baseline;padding:11px 0;
+  border-bottom:1px solid var(--line);font-size:15px}
+.arc-list .d{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);min-width:88px}
+.arc-list .t{color:var(--ink-2);font-size:13.5px;margin-left:auto;text-align:right;
+  max-width:52%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:640px){
+  .masthead h1{font-size:24px}
+  .masthead nav{width:100%;margin-left:0}
+  .body,.meta{margin-left:0}
+  .rank{display:none}
+  .arc-list .t{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="masthead">
+    <h1>每日技术简报</h1>
+    <span class="date">2026 年 12 月 8 日 · 星期二</span>
+    <nav><a href="archive.html">归档</a><a href="feed.xml">RSS</a></nav>
+  </div>
+  <div class="tagline">AI · 开源 · 工程 —— 每天 5 分钟读完</div>
+</header><div class="lede"><span class="lbl">今日概述</span>今日热榜两条安全披露（TeamViewer 漏洞链、Linux TCP 端口劫持）与三场“AI 是否取代个人技能”的争论并列；开源侧是 Apple Silicon 本地推理与桌面训练工具。</div>
+<section class="section"><h2>社区热议<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">01</span>
+    <h3 class="title"><a href="https://twitter.com/__alpoge__/status/2130080183470411888" target="_blank" rel="noopener">Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/争议</span><span>社区热议</span><span>HN 185 分</span></div>
+  <div class="body"><p class="what">研究者称与一位暂匿名同事借助 Claude，得出 ABC（含 Szpiro）、有效 Roth、有效 Mordell、Vojta 等多个数论猜想的证明，前几日刚有 GRH 相关结果。</p><p class="why"><b>为什么值得看</b> 这是尚未经同行评议的社区宣称；用 LLM 冲击顶级猜想的做法值得关注，但需谨慎核对。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">02</span>
+    <h3 class="title"><a href="https://news.ycombinator.com/item?id=50797973" target="_blank" rel="noopener">Ask HN: Is learning a waste of time?</a></h3>
+  </div>
+  <div class="meta"><span class="tag">社区</span><span>社区热议</span><span>HN 616 分</span></div>
+  <div class="body"><p class="what">一位开发者用约 3 年、3100 小时做出自己想要的时间追踪器，在 Reddit 分享计时器设计求反馈，却有人嘲讽称可用 AI 在 25 分钟内复刻。</p><p class="why"><b>为什么值得看</b> 讨论点在于这种“AI 可复刻”的说法低估了长期打磨与产品细节的成本。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">03</span>
+    <h3 class="title"><a href="https://news.ycombinator.com/item?id=50796504" target="_blank" rel="noopener">Ask HN: Is AI &quot;Skill&quot; Irrelevant?</a></h3>
+  </div>
+  <div class="meta"><span class="tag">观点</span><span>社区热议</span><span>HN 310 分</span></div>
+  <div class="body"><p class="what">有开发者看了公司内的 AI 工作流分享后认为，“AI 技能”并不独立存在：产出质量几乎完全由使用者的领域知识和模型本身能力决定。</p><p class="why"><b>为什么值得看</b> 这对团队评估招聘与培训有直接含义：投入领域理解可能比钻研提示技巧更划算。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">04</span>
+    <h3 class="title"><a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/" target="_blank" rel="noopener">Critical Vulnerability Chain in TeamViewer Clients</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全</span><span>社区热议</span><span>HN 550 分</span></div>
+  <div class="body"><p class="what">TeamViewer 客户端被指存在一条关键漏洞链；该条目在 HN 获 550 分，但摘要未提供漏洞细节、影响版本或修复情况。</p><p class="why"><b>为什么值得看</b> 远程控制软件处在信任边界上，使用方应跟进厂商公告并核查自身版本。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">05</span>
+    <h3 class="title"><a href="https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/" target="_blank" rel="noopener">Allstate CEO: widespread tech outage was &#x27;necessary&#x27; and done &#x27;intentionally&#x27;</a></h3>
+  </div>
+  <div class="meta"><span class="tag">商业</span><span>社区热议</span><span>HN 233 分</span></div>
+  <div class="body"><p class="what">TechCrunch 获得的一段内部视频显示，Allstate 管理层称一次大范围技术故障是“必要的”且“有意为之”，并谈到安全威胁，但未确认遭到网络攻击。</p><p class="why"><b>为什么值得看</b> 把大范围中断说成主动操作，值得追问它是演练、隔离还是应急响应措施。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">06</span>
+    <h3 class="title"><a href="https://www.openwall.com/lists/oss-security/2026/12/07/3" target="_blank" rel="noopener">Unprivileged users can hijack TCP ports on Linux kernels since 4.11</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全</span><span>社区热议</span><span>HN 572 分</span></div>
+  <div class="body"><p class="what">有报告称自 Linux 4.11 起，非特权用户可劫持 TCP 端口；条目在 HN 获 572 分，摘要未给出具体机制与受影响发行版。</p><p class="why"><b>为什么值得看</b> 本地多用户与容器共享网络的场景风险最大，需关注内核补丁进展。</p></div>
+</article></section>
+<section class="section"><h2>开源趋势<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">07</span>
+    <h3 class="title"><a href="https://github.com/jundot/omlx" target="_blank" rel="noopener">jundot/omlx</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">开源项目 omlx：面向 Apple Silicon 的 LLM 推理服务，支持 continuous batching 与 SSD 缓存，可从 macOS 菜单栏管理。</p><p class="why"><b>为什么值得看</b> Mac 本地跑模型再添一个选项，KV 缓存分层对长上下文成本有实际意义。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">08</span>
+    <h3 class="title"><a href="https://github.com/unslothai/unsloth" target="_blank" rel="noopener">unslothai/unsloth</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">unslothai/unsloth 推出本地 UI，用于运行与训练 LLM 和扩散模型，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。</p><p class="why"><b>为什么值得看</b> 把运行与训练都放进桌面应用，降低本地微调门槛，可对比现有推理前端。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">09</span>
+    <h3 class="title"><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">BitterSecurity/Decepticon</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/开源</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Decepticon 是面向红队的自主 hacking agent，作者称正整体移植到 Rust，并筹备 Windows/Linux/macOS 桌面应用；现有开源 CLI/TUI 仍可在本地通过 Docker Compose 使用。</p><p class="why"><b>为什么值得看</b> 红队自动化工具进入“agent+桌面端”形态，安全团队可先用现有 CLI 在本地验证其能力边界。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">10</span>
+    <h3 class="title"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener">ChromeDevTools/chrome-devtools-mcp</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/MCP</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">chrome-devtools-mcp 同时提供 MCP server 和 CLI，让 Antigravity、Claude、Cursor、Copilot 等 coding agent 能够控制并检查运行中的 Chrome 浏览器。</p><p class="why"><b>为什么值得看</b> 给 agent 一个真实浏览器调试回路，前端排障与端到端验证可交给 agent 自己跑。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">11</span>
+    <h3 class="title"><a href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener">Niko1221/Strata</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/本地推理</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Strata 是本地推理引擎，号称在 Windows/Linux/macOS 上一键安装，支持 Intel、AMD、Nvidia 与 Apple 硬件，可在本机进行对话、写代码和处理图像。</p><p class="why"><b>为什么值得看</b> 跨厂商硬件统一封装，降低了在消费级机器上跑模型的配置成本，值得对比现有本地推理方案。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">12</span>
+    <h3 class="title"><a href="https://github.com/andrewyng/openworker" target="_blank" rel="noopener">andrewyng/openworker</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/Agent</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">OpenWorker 包含桌面应用与 Harness SDK：桌面端用于研究、写作、代码审查和跨工具执行任务，SDK 用于搭建自己的 agentic 桌面与 Web 应用，可接入自选的云端或本地模型。</p><p class="why"><b>为什么值得看</b> 把“agent 桌面应用”与“可复用 harness”拆成两层，开发者可先试应用再自建。</p></div>
+</article></section>
+<section class="section"><h2>论文速递<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">13</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.11667v1" target="_blank" rel="noopener">SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/金融</span><span>论文速递</span><span>cs.AI</span></div>
+  <div class="body"><p class="what">论文针对量化选股中由复杂语义条件定义的公司特征（如与业务战略相关的生成式 AI 实质性采用），指出这类条件难以编码为结构化比率或关键词规则，因而很少成为可持续维护的 point-in-time 变量，并提出 SWELL 将 LLM 判断蒸馏为持久特征。</p><p class="why"><b>为什么值得看</b> 为“语义型因子”提供了可维护、时点对齐的落地路径，量化研究者可关注其构建方式。</p><div class="authors">Olivier Gandouet、Paul Kelendji、Armelle Jezequel、Philip Gendreau</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">14</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.11660v1" target="_blank" rel="noopener">Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/Agent</span><span>论文速递</span><span>cs.SE</span></div>
+  <div class="body"><p class="what">论文讨论开发者从过往会话轨迹中挖掘规则、写入 AGENTS.md 等 agent 上下文文件与 skills 来定制 coding agent；作者认为技术流水线已较成熟，但把这类流水线交付给用户时的交互设计仍缺乏研究。</p><p class="why"><b>为什么值得看</b> 若你在做 agent 定制产品，瓶颈可能不在挖掘算法而在用户如何审阅、采纳这些自动生成的规则。</p><div class="authors">Ningzhi Tang、Runxiang Cheng、Alan Ross、Andrew Macvean</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">15</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.11677v1" target="_blank" rel="noopener">The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/商业</span><span>论文速递</span><span>cs.AI</span></div>
+  <div class="body"><p class="what">作者类比金融有效市场假说的无套利原则，提出 AI Efficient Market Hypothesis（AIEMH），考察在给定价格下，仅靠组合市场上更便宜的模型能否显著跑赢最强单模型，并讨论 model ensemble 与 model monoculture。</p><p class="why"><b>为什么值得看</b> 为“多模型 ensemble 是否划算”提供可检验框架，直接影响模型选型与路由策略的成本判断。</p><div class="authors">Surbhi Goel、Meena Jagadeesan、Michael Kearns、Sophia Pi</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">16</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.11688v1" target="_blank" rel="noopener">Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/评测</span><span>论文速递</span><span>cs.IR</span></div>
+  <div class="body"><p class="what">论文指出 text-to-SQL 常用 execution match（EX）比较 retriever、table budget 与 generator，但当模型无法依赖熟悉的表名和键值、尤其检索不完整时，公开榜单上的 EX 会高估实际性能。</p><p class="why"><b>为什么值得看</b> 用公开 EX 分数选 text-to-SQL 方案会误判，评测需加入陌生表名与不完整检索的场景。</p><div class="authors">Arjun Rao、Nishant Gopinath</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">17</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.11692v1" target="_blank" rel="noopener">When Do Library Optimizations Speed Up Applications? A Historical Study with Retrobench</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/性能基准</span><span>论文速递</span><span>cs.PF</span></div>
+  <div class="body"><p class="what">论文提出 Retrobench，用历史数据研究库优化何时真的加速应用。作者指出，库维护者发布前通常只有单项操作的微基准；库其他地方改动可能拖慢应用，却既不改变这些数字，也不写进 release notes；即使做了整应用基准，一次升级也可能让一个调用方变快、另一个变慢。</p><p class="why"><b>为什么值得看</b> 提醒开发者别把微基准当性能结论；评估升级要按真实调用路径分组测量。</p><div class="authors">Amin Rezaei、Pouya Parsa</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">18</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.11716v1" target="_blank" rel="noopener">EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/多模态生成</span><span>论文速递</span><span>cs.CV</span></div>
+  <div class="body"><p class="what">EVATalk 用经验变分自编码器做语音驱动 3D 面部动画。作者指出这是 one-to-many 问题：语音主要决定唇动，上半脸表情与头姿自由变化；确定性方法无法建模该映射，生成式方法可以，但在唇动准确度与样本多样性之间、在延迟与动画质量之间存在取舍。</p><p class="why"><b>为什么值得看</b> 做虚拟人、口型驱动时，需明确优先唇动精度还是表情多样性，二者难以同时拉满。</p><div class="authors">Ananta R. Bhattarai、Helge Rhodin、Vladislav Golyanik、Kaede Shiohara</div></div>
+</article></section>
+<section class="section"><h2>行业动态<span class="count">2</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">19</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/7/llm/" target="_blank" rel="noopener">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/CLI</span><span>行业动态</span></div>
+  <div class="body"><p class="what">作者在 Datasette Advent 系列第 7 天介绍 LLM CLI 工具，演示今年 LLM 0.32（8 月）落地的两项最大特性：reasoning 支持，可显示模型输出的 reasoning tokens；以及与 OpenAI endpoints、Datasette 的集成。</p><p class="why"><b>为什么值得看</b> 命令行里直接看 reasoning tokens，便于调试推理型模型；与 Datasette 打通方便对数据做查询。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">20</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/7/transcribe-2/" target="_blank" rel="noopener">A web app for running live transcription through Cohere Transcribe 2</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/语音</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Cohere 发布 Transcribe 2 语音转文字模型家族，含全尺寸与 nano 两个版本，均采用 Apache 2.0 许可；作者用 Claude Opus 5.5 协助搭建 Web 应用，把模型升级为支持实时转写。全尺寸模型 4.32GB，Nano 仅 933MB，在新模型在 Hugging Face OpenASR 榜单上得分不错。</p><p class="why"><b>为什么值得看</b> Apache 2.0 加 933MB 小模型，适合本地或端侧实时转写场景做验证。</p></div>
+</article></section>
+<section class="section"><h2>中文圈<span class="count">4</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">21</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/515914.html" target="_blank" rel="noopener">OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座</a></h3>
+  </div>
+  <div class="meta"><span class="tag">端侧/多模态</span><span>中文圈</span></div>
+  <div class="body"><p class="what">OmAI 联汇发布端侧原生多模态模型 VLX-Decide，定位面向物理 AI 的决策模型，称其为完整端侧通用大脑底座。其判断是 AI 正从内容生成与理解，转向结构化的判断与任务决策。</p><p class="why"><b>为什么值得看</b> 端侧多模态从“看懂”走向“下判断”，值得关注其在设备端的算力与部署约束。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">22</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/515936.html" target="_blank" rel="noopener">当算力狂奔，谁来调度数据中心的”算电热冷”？</a></h3>
+  </div>
+  <div class="meta"><span class="tag">基础设施/能效</span><span>中文圈</span></div>
+  <div class="body"><p class="what">文章以一座 1GW 的 AI 工厂全速运转为切入点，追问电力去向，并介绍光合智能的物理 AI 引擎，称其重构算力基础设施的“确定性”，用于调度数据中心的算、电、热、冷。</p><p class="why"><b>为什么值得看</b> 大规模 AI 集群的瓶颈正落在供电与散热调度，做基础设施的同学需关注其调度方案细节。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">23</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/515954.html" target="_blank" rel="noopener">GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了</a></h3>
+  </div>
+  <div class="meta"><span class="tag">模型/动态</span><span>中文圈</span></div>
+  <div class="body"><p class="what">量子位报道称 GPT-6.3 与 Sonnet 5.6 双双“偷跑”，基座模型竞争仍在加速；同一摘要还提到用 87 美元生成复杂 3D 大作，但摘要未给出模型来源、时间与评测细节。</p><p class="why"><b>为什么值得看</b> 属未证实动态，看到具体版本号与价格数字时，应先核对官方发布再据此选型。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">24</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/515891.html" target="_blank" rel="noopener">1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank</a></h3>
+  </div>
+  <div class="meta"><span class="tag">医疗/榜单</span><span>中文圈</span></div>
+  <div class="body"><p class="what">讯飞医疗影像大模型在哈佛 ReXrank 榜单上，以 1 万例未公开病例做盲测取得第一，超过微软、谷歌、斯坦福的医学影像模型；同时提出“影像云平台+大模型”的长期运营模式。</p><p class="why"><b>为什么值得看</b> 盲测使用未公开病例，比公开集刷分更有说服力，值得关注其落地运营方式。</p></div>
+</article></section>
+<div class="takeaway"><div class="lbl">今日判断</div><p>先查 Linux 内核与 TeamViewer 版本：两条漏洞披露都缺细节，但影响面广。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>3 次模型调用</span><span>$0.0038</span><span>生成于 2026-12-08 16:09</span><span><a href="index.html">最新一期</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "date": "2026-12-08",
+      "lede": "今日热榜两条安全披露（TeamViewer 漏洞链、Linux TCP 端口劫持）与三场“AI 是否取代个人技能”的争论并列；开源侧是 Apple Silicon 本地推理与桌面训练工具。",
+      "takeaway": "先查 Linux 内核与 TeamViewer 版本：两条漏洞披露都缺细节，但影响面广。",
+      "count": 24
+    },
+    {
       "date": "2026-12-07",
       "lede": "今天的热议集中在 AI 工具的落地细节：LLM 生成界面的通病、token 成本归属的争议，以及面向数学研究的开源模型；开源趋势侧则是 Apple Silicon 本地推理与桌面端训练工具。",
       "takeaway": "最该先查的是 Claude Code 默认用你自己的 token 生成反馈草稿，建议核对本地配置与用量。",

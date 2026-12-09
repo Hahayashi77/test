@@ -1,0 +1,472 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09 15:39",
+  "lede": "今天的条目集中在 AI 工具链的快速铺开：Cloudflare 统一 CLI、本地模型实测、agent harness 与 token 级使用报告同日出现；与此同时，Knuth 谈 Claude、一位开发者的倦怠自述也拿到高分。",
+  "takeaway": "最该注意的不是新工具，而是 821 分级别的倦怠讨论：工具采用速度已超出部分开发者的承受节奏。",
+  "degraded": false,
+  "usage": {
+    "requests": 4,
+    "failures": 0,
+    "prompt_tokens": 4745,
+    "completion_tokens": 6046,
+    "cache_hit_tokens": 0,
+    "cost_usd": 0.004339,
+    "peak": false
+  },
+  "sources": [
+    {
+      "source": "hn",
+      "category": "社区热议",
+      "got": 17,
+      "error": null
+    },
+    {
+      "source": "github-trending",
+      "category": "开源趋势",
+      "got": 21,
+      "error": null
+    },
+    {
+      "source": "arxiv",
+      "category": "论文速递",
+      "got": 20,
+      "error": null
+    },
+    {
+      "source": "hf-blog",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "simonwillison",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "qbitai",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    },
+    {
+      "source": "v2ex",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-08T14:25:02+00:00",
+      "points": 821,
+      "score": 4.3387,
+      "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It feels that I can't keep up. There is too much to do, too much changing, too many ideas that I want to explore and work out.",
+      "authors": [],
+      "analysis": {
+        "what": "一位开发者在 HN 发帖称，自己虽然对 AI、agentic coding 和 frontier models 带来的可能性同样兴奋，但职业倦怠达到职业生涯前所未有的程度，感到跟不上，想做的事和想探索的想法太多。",
+        "why": "帖子获得 821 分，说明“兴奋与倦怠并存”不是个例，团队在排期和预期管理上需要正视这一点。",
+        "tag": "社区热议"
+      }
+    },
+    {
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-08T17:00:16+00:00",
+      "points": 426,
+      "score": 3.6222,
+      "summary": "What 3.1 quadrillion tokens say about how the world used AI this year.",
+      "authors": [],
+      "analysis": {
+        "what": "一份题为 State of AI, 2026 的报告，以 3.1 quadrillion tokens 的调用数据为样本，分析这一年世界实际是怎样使用 AI 的。",
+        "why": "从 token 层面观察真实使用分布，比 demo 和榜单更接近生产环境的实际情况，值得对照自身用量。",
+        "tag": "行业报告"
+      }
+    },
+    {
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-08T20:39:37+00:00",
+      "points": 157,
+      "score": 3.5449,
+      "summary": "Cloudflare CLI (cf) 1.0 is generally available and is now the recommended default CLI for all new and existing Cloudflare projects.",
+      "authors": [],
+      "analysis": {
+        "what": "Cloudflare CLI（cf）1.0 正式 GA，并成为所有新建和现有 Cloudflare 项目的推荐默认 CLI。",
+        "why": "官方推荐默认项切换意味着现有脚本、CI 流程和文档需要评估是否迁移到 cf。",
+        "tag": "工具"
+      }
+    },
+    {
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-09T03:30:24+00:00",
+      "points": 221,
+      "score": 3.5326,
+      "summary": "Formal verification for Rust programs in Lean 4. Contribute to google/anneal development by creating an account on GitHub.",
+      "authors": [],
+      "analysis": {
+        "what": "Google 在 GitHub 上开源 anneal，用 Lean 4 对 Rust 程序做形式化验证，项目以 google/anneal 仓库发布并接受贡献。",
+        "why": "把 Rust 与 Lean 4 结合，为系统级代码提供机器可检验的正确性证明，值得关注其可用边界。",
+        "tag": "形式化验证"
+      }
+    },
+    {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-08T14:48:53+00:00",
+      "points": 827,
+      "score": 3.3865,
+      "summary": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…",
+      "authors": [],
+      "analysis": {
+        "what": "一篇评论文章讨论 Donald Knuth 的年度圣诞讲座，讲座标题为“Claude and The Art of Computer Programming”，摘要只给出这些信息。",
+        "why": "827 分的热度说明社区高度关注经典计算机科学与 LLM 的交汇，但具体论点需读原文再判断。",
+        "tag": "社区热议"
+      }
+    },
+    {
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-08T11:43:29+00:00",
+      "points": 337,
+      "score": 3.1611,
+      "summary": "Benchmarking and reasoning about the release of Qwen4 and running local AI instead of frontier.",
+      "authors": [],
+      "analysis": {
+        "what": "一篇帖子围绕 Qwen4 的发布做 benchmark 与推理，讨论在本地运行 AI 模型、而不是依赖 frontier 模型的可行性。",
+        "why": "如果本地模型在实测中够用，成本与数据可控性会改变开发者的默认选型。",
+        "tag": "模型/本地部署"
+      }
+    },
+    {
+      "title": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 3.3929,
+      "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated\nAn agent meta-harness for Claude Code and Codex.\nruOS Desktop\nGet ruOS free → · Connect it to ChatGPT or Claude via MCP: http…",
+      "authors": [],
+      "analysis": {
+        "what": "ruvnet/ruflo 自称“original agent harness”，用于部署多智能体 swarm、编排自主 workflow 和构建对话系统，带 adaptive memory、self-learning、federation、vector RAG，并集成 Claude Code、Codex 等。",
+        "why": "agent 框架正在向“元 harness”形态收敛，它同时对接多家模型与编码工具，可减少切换成本。",
+        "tag": "开源/Agent"
+      }
+    },
+    {
+      "title": "grafana/loki",
+      "url": "https://github.com/grafana/loki",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 2.0757,
+      "summary": "Like Prometheus, but for logs.\nLoki: like Prometheus, but for logs.\nLoki is a horizontally-scalable, highly-available, multi-tenant log aggregation system inspired by Prometheus . It is designed to be very cost effective and easy to operate.",
+      "authors": [],
+      "analysis": {
+        "what": "grafana/loki 是受 Prometheus 启发的日志聚合系统，定位为“像 Prometheus，但面向日志”，强调水平可扩展、高可用、多租户、成本低且易运维。",
+        "why": "日志与指标共用同一套标签模型，可以降低可观测性技术栈的运维复杂度。",
+        "tag": "开源/可观测性"
+      }
+    },
+    {
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 2.0062,
+      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.\nUnsloth is the first desktop app to run and train models.\nFeatures • Quickstart • Notebooks • Documentation\n⚡ Get started\nDownload the native Unsloth Desktop app for your operating system\nPlatform\nLink\nWindows (x64 and ARM64)\nDownload\nmacOS\nDownload\nLinux / Ubuntu (deb)\nDownload\nLinux / U…",
+      "authors": [],
+      "analysis": {
+        "what": "Unsloth 发布桌面应用，本地即可运行和训练 LLM 与扩散模型，支持 GGUF、MLX 及 Qwen4、DeepSeek-V4.1、FLUX 等，提供 Windows、macOS、Linux 原生安装包。",
+        "why": "把训练与推理从云端挪到本机，降低试验门槛，但显存与算力仍是个人开发者的硬约束。",
+        "tag": "开源工具"
+      }
+    },
+    {
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.803,
+      "summary": "Autonomous Hacking Agent for Red Team\nDecepticon — Autonomous Red Team Agent\nProject status: Decepticon is being fully ported to Rust. A desktop app for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI remains available for local use with Docker Compose.\n\"Another AI hacker?",
+      "authors": [],
+      "analysis": {
+        "what": "Decepticon 是面向红队的自主 hacking agent，官方称正全面移植到 Rust，并在准备 Windows、Linux、macOS 桌面应用；现有开源 CLI/TUI 可通过 Docker Compose 本地运行。",
+        "why": "红队自动化从脚本走向 agent，Rust 重写加桌面化意在覆盖非命令行用户；Docker 部署便于隔离试用。",
+        "tag": "安全/开源"
+      }
+    },
+    {
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.7776,
+      "summary": "Chrome DevTools for coding agents\nChrome DevTools for agents\nChrome DevTools for agents ( chrome-devtools-mcp ) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a CLI .",
+      "authors": [],
+      "analysis": {
+        "what": "Chrome DevTools 团队推出 chrome-devtools-mcp，以 MCP server 和 CLI 两种形式，让 Antigravity、Claude、Cursor、Copilot 等 coding agent 控制并检查运行中的 Chrome 浏览器。",
+        "why": "浏览器是 agent 验证前端改动的主要反馈通道，官方 MCP 接入比自行封装更稳定。",
+        "tag": "工具/Agent"
+      }
+    },
+    {
+      "title": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.7776,
+      "summary": "Learn AI Engineering! Learn it. Build it. Ship it for others.\nImplement model internals, retrieval pipelines, and agent runtimes. Test them, inspect failures, and keep the code and evaluation results.\nStart learning · Choose a path · Try a lab · Build a project · Browse the curriculum\nFree, open source, MIT. Learn on the website, with a coding agent, or by running local code.\n542 lessons. 20 phases.",
+      "authors": [],
+      "analysis": {
+        "what": "开源课程 ai-engineering-from-scratch，MIT 许可，共 542 节课、20 个阶段，覆盖模型内部实现、检索管线与 agent runtime，并要求测试、检查失败并保留代码与评测结果。",
+        "why": "强调保留失败案例与评测结果，比只看教程更接近工程实践，可作团队训练材料。",
+        "tag": "开源/学习"
+      }
+    },
+    {
+      "title": "Safe Deployment-Time Learning from Untrusted Users",
+      "url": "https://arxiv.org/abs/2612.13633v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-08T18:23:03+00:00",
+      "points": 0,
+      "score": 2.3729,
+      "summary": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one. These checks open two attack channels.",
+      "authors": [
+        "Derda Kaymak",
+        "Bing Liu"
+      ],
+      "analysis": {
+        "what": "论文提出 DTL 流程：agent 部署后从用户获取新类别标签，用 VLM 与自身分类器校验，再用 LLM 判断新词是否为已知词近义词；作者指出这些校验打开两个攻击通道。",
+        "why": "任何“用户标注+模型校验”的在线学习管线都要重估威胁模型，校验器本身可被攻击。",
+        "tag": "论文/安全"
+      }
+    },
+    {
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "url": "https://arxiv.org/abs/2612.13684v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-08T18:56:50+00:00",
+      "points": 0,
+      "score": 2.245,
+      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks.",
+      "authors": [
+        "Jiaqi Li",
+        "Yutong Bian",
+        "Yanglin Zhang",
+        "Zihao Wang"
+      ],
+      "analysis": {
+        "what": "AmphionLive 是开源全双工语音交互 agent，同时释放数据、模型与 live agent harness；常驻低延迟语音前端搭配异步后端 LLM agent，支持对话与工具调用，用户可听进度、打断或改变任务方向。",
+        "why": "可打断的全双工是语音 agent 的体验分水岭，数据与 harness 一并开源，便于复现而非只对比 demo。",
+        "tag": "论文/开源"
+      }
+    },
+    {
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "url": "https://arxiv.org/abs/2612.13645v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-08T18:28:55+00:00",
+      "points": 0,
+      "score": 2.1063,
+      "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering.",
+      "authors": [
+        "Sweta Jena",
+        "Shruthi Muthukumar",
+        "Adithya Casichetty Addepalli",
+        "Likhit Bhogadi"
+      ],
+      "analysis": {
+        "what": "论文针对 Vision Language Action 模型可解释性研究不足、机器人数据稀缺的问题，提出在推理阶段用基于权重的 SAE steering 来控制机器人行为。",
+        "why": "不改权重、不补训练数据即可在部署时干预 VLA 行为，为机器人安全兜底提供可试路径。",
+        "tag": "论文/机器人"
+      }
+    },
+    {
+      "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+      "url": "https://arxiv.org/abs/2612.13614v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-08T18:04:59+00:00",
+      "points": 0,
+      "score": 1.9718,
+      "summary": "We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible, against 12.9% for GLiNER2 and 16.0% for OpenAI privacy-filter, and it is the lowest of all six models we tested in every one…",
+      "authors": [
+        "Umair Mehmood Imam"
+      ],
+      "analysis": {
+        "what": "Bineric Heimdal 是在文本进入 LLM 前掩码 PII、回答后再还原真实值的模型，覆盖 25 种欧洲语言；在第三方 REDACT 基准的 13 种语言上，残留个人数据字符为 7.9%，GLiNER2 为 12.9%，OpenAI privacy-filter 为 16.0%。",
+        "why": "合规场景可直接替换云端脱敏环节；但成绩只覆盖 13 种语言，其余语种效果未披露。",
+        "tag": "论文/隐私"
+      }
+    },
+    {
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "url": "https://arxiv.org/abs/2612.13675v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-08T18:54:25+00:00",
+      "points": 0,
+      "score": 1.8796,
+      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task…",
+      "authors": [
+        "Yaoyin Zhang",
+        "Chongjun Tu",
+        "Zhibo Wang",
+        "Wei Cheng"
+      ],
+      "analysis": {
+        "what": "论文提出 OSCP 方法，用有序状态变化预测作为强化学习的辅助任务。作者指出常见的辅助环境预测方法让 Agent 重建下一段文本观测，目标含冗余反馈，且只覆盖长程任务中的一次状态转移。",
+        "why": "若做 Agent RL，可关注如何设计辅助监督信号，从单步重建转向覆盖长程任务的多步状态变化。",
+        "tag": "论文"
+      }
+    },
+    {
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "url": "https://arxiv.org/abs/2612.13673v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-08T18:53:15+00:00",
+      "points": 0,
+      "score": 1.879,
+      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them.",
+      "authors": [
+        "Laurentiu-Georgian Vasilescu",
+        "Ritvik Gupta",
+        "Pavlos Andreadis"
+      ],
+      "analysis": {
+        "what": "论文关注 AI 系统在人的决策中充当说服者、谈判者和代理执行者，提出以结果为依据、面向流程的评估方法，衡量战略对话如何影响决策，并把它作为研究 AI 是支持还是利用人的自主性的前提。",
+        "why": "衡量 AI 说服与谈判能力需要有据可依的评测框架，这对做对话类 Agent 评估的开发者有参考价值。",
+        "tag": "论文"
+      }
+    },
+    {
+      "title": "datasette 1.0a48",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-09T05:52:48+00:00",
+      "points": 0,
+      "score": 1.7105,
+      "summary": "Release: datasette 1.0a48\nAnother substantial feature release for the Datasette alpha series\nA new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR .\nA much improved UI for creating restricted API tokens.",
+      "authors": [],
+      "analysis": {
+        "what": "Datasette 发布 1.0a48 alpha 版本，新增表格筛选表单，支持对外键和常见值的自动补全搜索，并大幅改进受限 API token 的创建界面，附有视频演示。",
+        "why": "面向数据发布与查询的开发者可试用新筛选交互和更细粒度的 token 权限管理。",
+        "tag": "工具"
+      }
+    },
+    {
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-09T04:01:29+00:00",
+      "points": 0,
+      "score": 1.4077,
+      "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats.",
+      "authors": [],
+      "analysis": {
+        "what": "Alex Garcia 推出 dbshare.town，基于 Bluesky 的 AT Protocol 分布式社交网络分享 SQLite 数据库。该协议主要用于社交帖子、图片和视频，但其 PDS（Personal Data Server）机制也能托管其他类型文件。",
+        "why": "把 SQLite 数据库当作可分发内容发布，为数据共享提供了不依赖中心平台的新路径。",
+        "tag": "工具"
+      }
+    },
+    {
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-08T23:58:28+00:00",
+      "points": 0,
+      "score": 1.201,
+      "summary": "The Datasette JSON API (Datasette Advent Day 8)\nA video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions.\nTags: json , youtube , datasette",
+      "authors": [],
+      "analysis": {
+        "what": "Datasette Advent 第 8 天发布视频，介绍 Datasette 1.0 alpha 的 JSON API，涵盖数据读取与修改；修改数据需要 API key，视频演示了可代用户行使全部或部分账户权限的新建 key 界面。",
+        "why": "想用 JSON API 读写 Datasette 数据的人，可借此了解鉴权与写操作的正确用法。",
+        "tag": "工具"
+      }
+    },
+    {
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-08T22:38:00+00:00",
+      "points": 0,
+      "score": 1.1749,
+      "summary": "Earshot: speech to text that stays on your device\nI wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser...\n... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to ~290 MB.",
+      "authors": [],
+      "analysis": {
+        "what": "Earshot 主打留在设备上的语音转文字。作者称 Cohere Transcript 2 Nano 模型达 933MB，难以在浏览器 WebAssembly 中运行，Robert Wittams 借助 Opus 5.5 将模型移植到 ONNX 并量化到 4 bit，体积降至约 290MB。",
+        "why": "模型量化与 ONNX 移植是把语音模型搬进浏览器的关键一步，值得关注端侧部署路径。",
+        "tag": "工具"
+      }
+    },
+    {
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "url": "https://www.qbitai.com/2026/12/516032.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-08T15:31:18+00:00",
+      "points": 0,
+      "score": 1.2128,
+      "summary": "站到人与AI第一次交换意图的入口",
+      "authors": [],
+      "analysis": {
+        "what": "文章介绍网易旗下一款 AI 输入工具，称可将打字工作外包，约 15 秒直接输出排版好的内容，并把产品定位为人和 AI 第一次交换意图的入口。",
+        "why": "属于中文圈产品推广向内容，缺少可验证的实测细节，建议谨慎看待其效率结论。",
+        "tag": "产品"
+      }
+    },
+    {
+      "title": "等 Agent 的最佳伴侣：终端里的复古游戏机",
+      "url": "https://www.v2ex.com/t/1263355#reply1",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-09T06:38:29+00:00",
+      "points": 0,
+      "score": 1.2375,
+      "summary": "基于 Vercel TUI 写了个终端里的 TIC-80 复古游戏机，原生像素 + 自带声音 + 1500+ 免费小游戏，还能套个掌机壳。\n一行命令开玩：npx tic80-tui 项目地址：GitHub - await-ovo/tic80-tui",
+      "authors": [
+        "awaitoo762"
+      ],
+      "analysis": {
+        "what": "作者基于 Vercel TUI 做出终端版 TIC-80 复古游戏机，具备原生像素画面与声音，内置 1500 多款免费小游戏，还可套上掌机外壳，通过 npx tic80-tui 一行命令启动。",
+        "why": "展示 TUI 框架在终端里做交互式应用的可能性，等待 Agent 时可顺手一试。",
+        "tag": "开源"
+      }
+    }
+  ]
+}

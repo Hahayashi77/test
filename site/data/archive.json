@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "date": "2026-12-09",
+      "lede": "今天的条目集中在 AI 工具链的快速铺开：Cloudflare 统一 CLI、本地模型实测、agent harness 与 token 级使用报告同日出现；与此同时，Knuth 谈 Claude、一位开发者的倦怠自述也拿到高分。",
+      "takeaway": "最该注意的不是新工具，而是 821 分级别的倦怠讨论：工具采用速度已超出部分开发者的承受节奏。",
+      "count": 24
+    },
+    {
       "date": "2026-12-08",
       "lede": "今日热榜两条安全披露（TeamViewer 漏洞链、Linux TCP 端口劫持）与三场“AI 是否取代个人技能”的争论并列；开源侧是 Apple Silicon 本地推理与桌面训练工具。",
       "takeaway": "先查 Linux 内核与 TeamViewer 版本：两条漏洞披露都缺细节，但影响面广。",

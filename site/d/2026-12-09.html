@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>每日技术简报 · 2026-12-09</title>
+<meta property="og:title" content="每日技术简报 · 2026-12-09">
+<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-12-09.html">
+<style>
+:root{
+  --ink:#14181f; --ink-2:#3d4653; --ink-3:#6b7686;
+  --bg:#fbfaf7; --card:#ffffff; --line:#e6e2da;
+  --accent:#0f62fe; --accent-soft:#e8f0ff;
+  --whale:#2b6cb0; --warm:#b45309;
+  --serif:"Iowan Old Style","Charter","Songti SC","Noto Serif CJK SC",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",
+         "Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:"SF Mono","JetBrains Mono",Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ink:#e9eaee; --ink-2:#b6bcc9; --ink-3:#8b94a5;
+    --bg:#0f1216; --card:#161a20; --line:#262b33;
+    --accent:#6ea8ff; --accent-soft:#1b2637; --whale:#7aa7d9; --warm:#e0a458; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px 72px}
+
+/* ── 报头 ── */
+header.top{padding:34px 0 22px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.masthead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.masthead h1{font-family:var(--serif);font-size:30px;margin:0;letter-spacing:-.4px}
+.masthead .date{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums}
+.masthead nav{margin-left:auto;font-size:13px;display:flex;gap:16px}
+.tagline{color:var(--ink-2);font-size:14px;margin-top:6px}
+
+/* ── 导语 ── */
+.lede{font-family:var(--serif);font-size:18.5px;line-height:1.72;color:var(--ink);
+  margin:0 0 26px;padding-left:16px;border-left:3px solid var(--accent)}
+.lede .lbl{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+
+/* ── 板块 ── */
+.section{margin:38px 0 0}
+.section h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600;margin:0 0 14px;padding-bottom:8px;
+  border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+.section h2 .count{font-variant-numeric:tabular-nums;color:var(--accent);
+  background:var(--accent-soft);border-radius:20px;padding:1px 8px;
+  font-size:11px;letter-spacing:0}
+
+/* ── 条目 ── */
+.item{padding:16px 0 18px;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:0}
+.item-head{display:flex;gap:10px;align-items:baseline}
+.rank{font-family:var(--mono);font-size:12px;color:var(--ink-3);
+  min-width:22px;padding-top:3px;font-variant-numeric:tabular-nums}
+.title{font-size:17px;font-weight:600;line-height:1.45;letter-spacing:-.1px;margin:0}
+.title a{color:var(--ink)}
+.title a:hover{color:var(--accent);text-decoration:none}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--ink-3);
+  margin:6px 0 0 32px;font-variant-numeric:tabular-nums}
+.meta .tag{color:var(--whale);background:var(--accent-soft);border-radius:4px;
+  padding:1px 7px;font-size:11px;font-weight:600;letter-spacing:.02em}
+.body{margin:8px 0 0 32px}
+.what{color:var(--ink-2);font-size:14.5px;margin:0}
+.why{color:var(--ink-2);font-size:13.5px;margin:7px 0 0;padding-left:11px;
+  border-left:2px solid var(--line)}
+.why b{color:var(--warm);font-weight:600;font-size:12px;letter-spacing:.06em}
+.raw{color:var(--ink-3);font-size:13.5px;margin:0}
+.authors{color:var(--ink-3);font-size:12.5px;margin-top:5px}
+
+/* ── 今日判断 / 页脚 ── */
+.takeaway{margin:44px 0 0;padding:20px 22px;background:var(--card);
+  border:1px solid var(--line);border-radius:10px}
+.takeaway .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--warm);font-weight:700}
+.takeaway p{margin:8px 0 0;font-size:15.5px;line-height:1.65}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--ink-3);display:flex;gap:16px;flex-wrap:wrap;
+  font-variant-numeric:tabular-nums}
+footer a{color:var(--ink-3);text-decoration:underline}
+.degraded{background:#fff8e6;border:1px solid #f0d9a8;color:#7a5a12;
+  padding:10px 14px;border-radius:8px;font-size:13px;margin-bottom:24px}
+@media (prefers-color-scheme: dark){.degraded{background:#2a2415;border-color:#4a3d1d;color:#e0bf7a}}
+
+/* ── 归档 ── */
+.arc-list{list-style:none;padding:0;margin:0}
+.arc-list li{display:flex;gap:14px;align-items:baseline;padding:11px 0;
+  border-bottom:1px solid var(--line);font-size:15px}
+.arc-list .d{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);min-width:88px}
+.arc-list .t{color:var(--ink-2);font-size:13.5px;margin-left:auto;text-align:right;
+  max-width:52%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:640px){
+  .masthead h1{font-size:24px}
+  .masthead nav{width:100%;margin-left:0}
+  .body,.meta{margin-left:0}
+  .rank{display:none}
+  .arc-list .t{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="masthead">
+    <h1>每日技术简报</h1>
+    <span class="date">2026 年 12 月 9 日 · 星期三</span>
+    <nav><a href="archive.html">归档</a><a href="feed.xml">RSS</a></nav>
+  </div>
+  <div class="tagline">AI · 开源 · 工程 —— 每天 5 分钟读完</div>
+</header><div class="lede"><span class="lbl">今日概述</span>今天的条目集中在 AI 工具链的快速铺开：Cloudflare 统一 CLI、本地模型实测、agent harness 与 token 级使用报告同日出现；与此同时，Knuth 谈 Claude、一位开发者的倦怠自述也拿到高分。</div>
+<section class="section"><h2>社区热议<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">01</span>
+    <h3 class="title"><a href="https://news.ycombinator.com/item?id=50808749" target="_blank" rel="noopener">Ask HN: I&#x27;m burned out</a></h3>
+  </div>
+  <div class="meta"><span class="tag">社区热议</span><span>社区热议</span><span>HN 821 分</span></div>
+  <div class="body"><p class="what">一位开发者在 HN 发帖称，自己虽然对 AI、agentic coding 和 frontier models 带来的可能性同样兴奋，但职业倦怠达到职业生涯前所未有的程度，感到跟不上，想做的事和想探索的想法太多。</p><p class="why"><b>为什么值得看</b> 帖子获得 821 分，说明“兴奋与倦怠并存”不是个例，团队在排期和预期管理上需要正视这一点。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">02</span>
+    <h3 class="title"><a href="https://openrouter.ai/state-of-ai/2026" target="_blank" rel="noopener">State of AI, 2026</a></h3>
+  </div>
+  <div class="meta"><span class="tag">行业报告</span><span>社区热议</span><span>HN 426 分</span></div>
+  <div class="body"><p class="what">一份题为 State of AI, 2026 的报告，以 3.1 quadrillion tokens 的调用数据为样本，分析这一年世界实际是怎样使用 AI 的。</p><p class="why"><b>为什么值得看</b> 从 token 层面观察真实使用分布，比 demo 和榜单更接近生产环境的实际情况，值得对照自身用量。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">03</span>
+    <h3 class="title"><a href="https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/" target="_blank" rel="noopener">Cloudflare CLI (cf) 1.0 is now generally available</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具</span><span>社区热议</span><span>HN 157 分</span></div>
+  <div class="body"><p class="what">Cloudflare CLI（cf）1.0 正式 GA，并成为所有新建和现有 Cloudflare 项目的推荐默认 CLI。</p><p class="why"><b>为什么值得看</b> 官方推荐默认项切换意味着现有脚本、CI 流程和文档需要评估是否迁移到 cf。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">04</span>
+    <h3 class="title"><a href="https://github.com/google/anneal" target="_blank" rel="noopener">Anneal – Formal verification for Rust programs in Lean 4</a></h3>
+  </div>
+  <div class="meta"><span class="tag">形式化验证</span><span>社区热议</span><span>HN 221 分</span></div>
+  <div class="body"><p class="what">Google 在 GitHub 上开源 anneal，用 Lean 4 对 Rust 程序做形式化验证，项目以 google/anneal 仓库发布并接受贡献。</p><p class="why"><b>为什么值得看</b> 把 Rust 与 Lean 4 结合，为系统级代码提供机器可检验的正确性证明，值得关注其可用边界。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">05</span>
+    <h3 class="title"><a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end" target="_blank" rel="noopener">On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</a></h3>
+  </div>
+  <div class="meta"><span class="tag">社区热议</span><span>社区热议</span><span>HN 827 分</span></div>
+  <div class="body"><p class="what">一篇评论文章讨论 Donald Knuth 的年度圣诞讲座，讲座标题为“Claude and The Art of Computer Programming”，摘要只给出这些信息。</p><p class="why"><b>为什么值得看</b> 827 分的热度说明社区高度关注经典计算机科学与 LLM 的交汇，但具体论点需读原文再判断。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">06</span>
+    <h3 class="title"><a href="https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/" target="_blank" rel="noopener">Local LLM development is here?</a></h3>
+  </div>
+  <div class="meta"><span class="tag">模型/本地部署</span><span>社区热议</span><span>HN 337 分</span></div>
+  <div class="body"><p class="what">一篇帖子围绕 Qwen4 的发布做 benchmark 与推理，讨论在本地运行 AI 模型、而不是依赖 frontier 模型的可行性。</p><p class="why"><b>为什么值得看</b> 如果本地模型在实测中够用，成本与数据可控性会改变开发者的默认选型。</p></div>
+</article></section>
+<section class="section"><h2>开源趋势<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">07</span>
+    <h3 class="title"><a href="https://github.com/ruvnet/ruflo" target="_blank" rel="noopener">ruvnet/ruflo</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/Agent</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">ruvnet/ruflo 自称“original agent harness”，用于部署多智能体 swarm、编排自主 workflow 和构建对话系统，带 adaptive memory、self-learning、federation、vector RAG，并集成 Claude Code、Codex 等。</p><p class="why"><b>为什么值得看</b> agent 框架正在向“元 harness”形态收敛，它同时对接多家模型与编码工具，可减少切换成本。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">08</span>
+    <h3 class="title"><a href="https://github.com/grafana/loki" target="_blank" rel="noopener">grafana/loki</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/可观测性</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">grafana/loki 是受 Prometheus 启发的日志聚合系统，定位为“像 Prometheus，但面向日志”，强调水平可扩展、高可用、多租户、成本低且易运维。</p><p class="why"><b>为什么值得看</b> 日志与指标共用同一套标签模型，可以降低可观测性技术栈的运维复杂度。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">09</span>
+    <h3 class="title"><a href="https://github.com/unslothai/unsloth" target="_blank" rel="noopener">unslothai/unsloth</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源工具</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Unsloth 发布桌面应用，本地即可运行和训练 LLM 与扩散模型，支持 GGUF、MLX 及 Qwen4、DeepSeek-V4.1、FLUX 等，提供 Windows、macOS、Linux 原生安装包。</p><p class="why"><b>为什么值得看</b> 把训练与推理从云端挪到本机，降低试验门槛，但显存与算力仍是个人开发者的硬约束。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">10</span>
+    <h3 class="title"><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">BitterSecurity/Decepticon</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/开源</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Decepticon 是面向红队的自主 hacking agent，官方称正全面移植到 Rust，并在准备 Windows、Linux、macOS 桌面应用；现有开源 CLI/TUI 可通过 Docker Compose 本地运行。</p><p class="why"><b>为什么值得看</b> 红队自动化从脚本走向 agent，Rust 重写加桌面化意在覆盖非命令行用户；Docker 部署便于隔离试用。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">11</span>
+    <h3 class="title"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener">ChromeDevTools/chrome-devtools-mcp</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/Agent</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Chrome DevTools 团队推出 chrome-devtools-mcp，以 MCP server 和 CLI 两种形式，让 Antigravity、Claude、Cursor、Copilot 等 coding agent 控制并检查运行中的 Chrome 浏览器。</p><p class="why"><b>为什么值得看</b> 浏览器是 agent 验证前端改动的主要反馈通道，官方 MCP 接入比自行封装更稳定。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">12</span>
+    <h3 class="title"><a href="https://github.com/rohitg00/ai-engineering-from-scratch" target="_blank" rel="noopener">rohitg00/ai-engineering-from-scratch</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/学习</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">开源课程 ai-engineering-from-scratch，MIT 许可，共 542 节课、20 个阶段，覆盖模型内部实现、检索管线与 agent runtime，并要求测试、检查失败并保留代码与评测结果。</p><p class="why"><b>为什么值得看</b> 强调保留失败案例与评测结果，比只看教程更接近工程实践，可作团队训练材料。</p></div>
+</article></section>
+<section class="section"><h2>论文速递<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">13</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.13633v1" target="_blank" rel="noopener">Safe Deployment-Time Learning from Untrusted Users</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/安全</span><span>论文速递</span><span>cs.LG</span></div>
+  <div class="body"><p class="what">论文提出 DTL 流程：agent 部署后从用户获取新类别标签，用 VLM 与自身分类器校验，再用 LLM 判断新词是否为已知词近义词；作者指出这些校验打开两个攻击通道。</p><p class="why"><b>为什么值得看</b> 任何“用户标注+模型校验”的在线学习管线都要重估威胁模型，校验器本身可被攻击。</p><div class="authors">Derda Kaymak、Bing Liu</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">14</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.13684v1" target="_blank" rel="noopener">AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/开源</span><span>论文速递</span><span>cs.CL</span></div>
+  <div class="body"><p class="what">AmphionLive 是开源全双工语音交互 agent，同时释放数据、模型与 live agent harness；常驻低延迟语音前端搭配异步后端 LLM agent，支持对话与工具调用，用户可听进度、打断或改变任务方向。</p><p class="why"><b>为什么值得看</b> 可打断的全双工是语音 agent 的体验分水岭，数据与 harness 一并开源，便于复现而非只对比 demo。</p><div class="authors">Jiaqi Li、Yutong Bian、Yanglin Zhang、Zihao Wang</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">15</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.13645v1" target="_blank" rel="noopener">Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/机器人</span><span>论文速递</span><span>cs.AI</span></div>
+  <div class="body"><p class="what">论文针对 Vision Language Action 模型可解释性研究不足、机器人数据稀缺的问题，提出在推理阶段用基于权重的 SAE steering 来控制机器人行为。</p><p class="why"><b>为什么值得看</b> 不改权重、不补训练数据即可在部署时干预 VLA 行为，为机器人安全兜底提供可试路径。</p><div class="authors">Sweta Jena、Shruthi Muthukumar、Adithya Casichetty Addepalli、Likhit Bhogadi</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">16</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.13614v1" target="_blank" rel="noopener">Heimdal: A PII Masking Model That Outperforms OpenAI&#x27;s Privacy Filter and GLiNER2</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/隐私</span><span>论文速递</span><span>cs.CL</span></div>
+  <div class="body"><p class="what">Bineric Heimdal 是在文本进入 LLM 前掩码 PII、回答后再还原真实值的模型，覆盖 25 种欧洲语言；在第三方 REDACT 基准的 13 种语言上，残留个人数据字符为 7.9%，GLiNER2 为 12.9%，OpenAI privacy-filter 为 16.0%。</p><p class="why"><b>为什么值得看</b> 合规场景可直接替换云端脱敏环节；但成绩只覆盖 13 种语言，其余语种效果未披露。</p><div class="authors">Umair Mehmood Imam</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">17</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.13675v1" target="_blank" rel="noopener">OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文</span><span>论文速递</span><span>cs.AI</span></div>
+  <div class="body"><p class="what">论文提出 OSCP 方法，用有序状态变化预测作为强化学习的辅助任务。作者指出常见的辅助环境预测方法让 Agent 重建下一段文本观测，目标含冗余反馈，且只覆盖长程任务中的一次状态转移。</p><p class="why"><b>为什么值得看</b> 若做 Agent RL，可关注如何设计辅助监督信号，从单步重建转向覆盖长程任务的多步状态变化。</p><div class="authors">Yaoyin Zhang、Chongjun Tu、Zhibo Wang、Wei Cheng</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">18</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.13673v1" target="_blank" rel="noopener">Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文</span><span>论文速递</span><span>cs.LG</span></div>
+  <div class="body"><p class="what">论文关注 AI 系统在人的决策中充当说服者、谈判者和代理执行者，提出以结果为依据、面向流程的评估方法，衡量战略对话如何影响决策，并把它作为研究 AI 是支持还是利用人的自主性的前提。</p><p class="why"><b>为什么值得看</b> 衡量 AI 说服与谈判能力需要有据可依的评测框架，这对做对话类 Agent 评估的开发者有参考价值。</p><div class="authors">Laurentiu-Georgian Vasilescu、Ritvik Gupta、Pavlos Andreadis</div></div>
+</article></section>
+<section class="section"><h2>行业动态<span class="count">4</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">19</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/9/datasette/" target="_blank" rel="noopener">datasette 1.0a48</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Datasette 发布 1.0a48 alpha 版本，新增表格筛选表单，支持对外键和常见值的自动补全搜索，并大幅改进受限 API token 的创建界面，附有视频演示。</p><p class="why"><b>为什么值得看</b> 面向数据发布与查询的开发者可试用新筛选交互和更细粒度的 token 权限管理。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">20</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/9/dbshare-town/" target="_blank" rel="noopener">dbshare.town publishes SQLite databases via AT Protocol and Bluesky</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Alex Garcia 推出 dbshare.town，基于 Bluesky 的 AT Protocol 分布式社交网络分享 SQLite 数据库。该协议主要用于社交帖子、图片和视频，但其 PDS（Personal Data Server）机制也能托管其他类型文件。</p><p class="why"><b>为什么值得看</b> 把 SQLite 数据库当作可分发内容发布，为数据共享提供了不依赖中心平台的新路径。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">21</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/8/the-datasette-json-api/" target="_blank" rel="noopener">The Datasette JSON API (Datasette Advent Day 8)</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Datasette Advent 第 8 天发布视频，介绍 Datasette 1.0 alpha 的 JSON API，涵盖数据读取与修改；修改数据需要 API key，视频演示了可代用户行使全部或部分账户权限的新建 key 界面。</p><p class="why"><b>为什么值得看</b> 想用 JSON API 读写 Datasette 数据的人，可借此了解鉴权与写操作的正确用法。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">22</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/8/earshot/" target="_blank" rel="noopener">Earshot: speech to text that stays on your device</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Earshot 主打留在设备上的语音转文字。作者称 Cohere Transcript 2 Nano 模型达 933MB，难以在浏览器 WebAssembly 中运行，Robert Wittams 借助 Opus 5.5 将模型移植到 ONNX 并量化到 4 bit，体积降至约 290MB。</p><p class="why"><b>为什么值得看</b> 模型量化与 ONNX 移植是把语音模型搬进浏览器的关键一步，值得关注端侧部署路径。</p></div>
+</article></section>
+<section class="section"><h2>中文圈<span class="count">2</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">23</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/516032.html" target="_blank" rel="noopener">打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版</a></h3>
+  </div>
+  <div class="meta"><span class="tag">产品</span><span>中文圈</span></div>
+  <div class="body"><p class="what">文章介绍网易旗下一款 AI 输入工具，称可将打字工作外包，约 15 秒直接输出排版好的内容，并把产品定位为人和 AI 第一次交换意图的入口。</p><p class="why"><b>为什么值得看</b> 属于中文圈产品推广向内容，缺少可验证的实测细节，建议谨慎看待其效率结论。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">24</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1263355#reply1" target="_blank" rel="noopener">等 Agent 的最佳伴侣：终端里的复古游戏机</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者基于 Vercel TUI 做出终端版 TIC-80 复古游戏机，具备原生像素画面与声音，内置 1500 多款免费小游戏，还可套上掌机外壳，通过 npx tic80-tui 一行命令启动。</p><p class="why"><b>为什么值得看</b> 展示 TUI 框架在终端里做交互式应用的可能性，等待 Agent 时可顺手一试。</p><div class="authors">awaitoo762</div></div>
+</article></section>
+<div class="takeaway"><div class="lbl">今日判断</div><p>最该注意的不是新工具，而是 821 分级别的倦怠讨论：工具采用速度已超出部分开发者的承受节奏。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>4 次模型调用</span><span>$0.0043</span><span>生成于 2026-12-09 15:39</span><span><a href="index.html">最新一期</a></span></footer>
+</div>
+</body>
+</html>

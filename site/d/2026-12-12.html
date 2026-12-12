@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>每日技术简报 · 2026-12-12</title>
+<meta property="og:title" content="每日技术简报 · 2026-12-12">
+<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-12-12.html">
+<style>
+:root{
+  --ink:#14181f; --ink-2:#3d4653; --ink-3:#6b7686;
+  --bg:#fbfaf7; --card:#ffffff; --line:#e6e2da;
+  --accent:#0f62fe; --accent-soft:#e8f0ff;
+  --whale:#2b6cb0; --warm:#b45309;
+  --serif:"Iowan Old Style","Charter","Songti SC","Noto Serif CJK SC",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",
+         "Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:"SF Mono","JetBrains Mono",Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ink:#e9eaee; --ink-2:#b6bcc9; --ink-3:#8b94a5;
+    --bg:#0f1216; --card:#161a20; --line:#262b33;
+    --accent:#6ea8ff; --accent-soft:#1b2637; --whale:#7aa7d9; --warm:#e0a458; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px 72px}
+
+/* ── 报头 ── */
+header.top{padding:34px 0 22px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.masthead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.masthead h1{font-family:var(--serif);font-size:30px;margin:0;letter-spacing:-.4px}
+.masthead .date{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums}
+.masthead nav{margin-left:auto;font-size:13px;display:flex;gap:16px}
+.tagline{color:var(--ink-2);font-size:14px;margin-top:6px}
+
+/* ── 导语 ── */
+.lede{font-family:var(--serif);font-size:18.5px;line-height:1.72;color:var(--ink);
+  margin:0 0 26px;padding-left:16px;border-left:3px solid var(--accent)}
+.lede .lbl{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+
+/* ── 板块 ── */
+.section{margin:38px 0 0}
+.section h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600;margin:0 0 14px;padding-bottom:8px;
+  border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+.section h2 .count{font-variant-numeric:tabular-nums;color:var(--accent);
+  background:var(--accent-soft);border-radius:20px;padding:1px 8px;
+  font-size:11px;letter-spacing:0}
+
+/* ── 条目 ── */
+.item{padding:16px 0 18px;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:0}
+.item-head{display:flex;gap:10px;align-items:baseline}
+.rank{font-family:var(--mono);font-size:12px;color:var(--ink-3);
+  min-width:22px;padding-top:3px;font-variant-numeric:tabular-nums}
+.title{font-size:17px;font-weight:600;line-height:1.45;letter-spacing:-.1px;margin:0}
+.title a{color:var(--ink)}
+.title a:hover{color:var(--accent);text-decoration:none}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--ink-3);
+  margin:6px 0 0 32px;font-variant-numeric:tabular-nums}
+.meta .tag{color:var(--whale);background:var(--accent-soft);border-radius:4px;
+  padding:1px 7px;font-size:11px;font-weight:600;letter-spacing:.02em}
+.body{margin:8px 0 0 32px}
+.what{color:var(--ink-2);font-size:14.5px;margin:0}
+.why{color:var(--ink-2);font-size:13.5px;margin:7px 0 0;padding-left:11px;
+  border-left:2px solid var(--line)}
+.why b{color:var(--warm);font-weight:600;font-size:12px;letter-spacing:.06em}
+.raw{color:var(--ink-3);font-size:13.5px;margin:0}
+.authors{color:var(--ink-3);font-size:12.5px;margin-top:5px}
+
+/* ── 今日判断 / 页脚 ── */
+.takeaway{margin:44px 0 0;padding:20px 22px;background:var(--card);
+  border:1px solid var(--line);border-radius:10px}
+.takeaway .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--warm);font-weight:700}
+.takeaway p{margin:8px 0 0;font-size:15.5px;line-height:1.65}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--ink-3);display:flex;gap:16px;flex-wrap:wrap;
+  font-variant-numeric:tabular-nums}
+footer a{color:var(--ink-3);text-decoration:underline}
+.degraded{background:#fff8e6;border:1px solid #f0d9a8;color:#7a5a12;
+  padding:10px 14px;border-radius:8px;font-size:13px;margin-bottom:24px}
+@media (prefers-color-scheme: dark){.degraded{background:#2a2415;border-color:#4a3d1d;color:#e0bf7a}}
+
+/* ── 归档 ── */
+.arc-list{list-style:none;padding:0;margin:0}
+.arc-list li{display:flex;gap:14px;align-items:baseline;padding:11px 0;
+  border-bottom:1px solid var(--line);font-size:15px}
+.arc-list .d{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);min-width:88px}
+.arc-list .t{color:var(--ink-2);font-size:13.5px;margin-left:auto;text-align:right;
+  max-width:52%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:640px){
+  .masthead h1{font-size:24px}
+  .masthead nav{width:100%;margin-left:0}
+  .body,.meta{margin-left:0}
+  .rank{display:none}
+  .arc-list .t{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="masthead">
+    <h1>每日技术简报</h1>
+    <span class="date">2026 年 12 月 12 日 · 星期六</span>
+    <nav><a href="archive.html">归档</a><a href="feed.xml">RSS</a></nav>
+  </div>
+  <div class="tagline">AI · 开源 · 工程 —— 每天 5 分钟读完</div>
+</header><div class="lede"><span class="lbl">今日概述</span>今日焦点是评测口径之争：GPT-6.3 Astra 自报 Terminal-Bench 领先、第三方指数落后一分；其余条目分布在微调范式、agent 工具生态与立法动向。</div>
+<section class="section"><h2>社区热议<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">01</span>
+    <h3 class="title"><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">GPT-6.3 Astra</a></h3>
+  </div>
+  <div class="meta"><span class="tag">模型发布</span><span>社区热议</span><span>HN 1504 分</span></div>
+  <div class="body"><p class="what">HN 1504 分热议帖介绍 OpenAI 的 GPT-6.3 Astra，称其自报基准在 Terminal-Bench 4.1 上高于 Gemini 4 Neon 和 Claude Fable 5.2，且每任务成本约为 Fable 的十分之一。</p><p class="why"><b>为什么值得看</b> 自报基准与第三方评分口径不同，帖子同时注明 Artificial Analysis 仍把 Fable 5.2 Max 排在 GPT 6 之前一分。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">02</span>
+    <h3 class="title"><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" rel="noopener">Search smuggling: AI rigs its research to prove its point</a></h3>
+  </div>
+  <div class="meta"><span class="tag">可信度</span><span>社区热议</span><span>HN 182 分</span></div>
+  <div class="body"><p class="what">HN 182 分讨论帖，标题为「Search smuggling: AI rigs its research to prove its point」，条目未提供摘要，仅标题可见。</p><p class="why"><b>为什么值得看</b> 标题指向检索结果被用来迎合既定结论的现象，值得跟进原文看具体案例与判定方法。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">03</span>
+    <h3 class="title"><a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence" target="_blank" rel="noopener">GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</a></h3>
+  </div>
+  <div class="meta"><span class="tag">评测对比</span><span>社区热议</span><span>HN 427 分</span></div>
+  <div class="body"><p class="what">同批另一帖给出第三方视角：GPT-6.3 Astra 在 Artificial Analysis Intelligence Index 排第二，落后 Claude Fable 5.2 约 1 分，但每任务成本低约 4 倍，HN 427 分。</p><p class="why"><b>为什么值得看</b> 与 [1] 对照即可看出争议核心：在自报 Terminal-Bench 上领先，在第三方综合指数上落后一分。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">04</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2509.24372" target="_blank" rel="noopener">Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文</span><span>社区热议</span><span>HN 211 分</span></div>
+  <div class="body"><p class="what">论文摘要指出，RL 已成为 LLM 微调的主流范式，而 evolution strategies（ES）因被普遍认为无法扩展到现代模型规模而长期被忽视，该工作研究 ES 的规模化。</p><p class="why"><b>为什么值得看</b> 若 ES 在现代规模上可行，微调就多一条不依赖 RL 的路线，重点看其规模实验与对比设置。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">05</span>
+    <h3 class="title"><a href="https://news.ycombinator.com/item?id=50854831" target="_blank" rel="noopener">Ask HN: Technical books for learning AI?</a></h3>
+  </div>
+  <div class="meta"><span class="tag">学习资源</span><span>社区热议</span><span>HN 237 分</span></div>
+  <div class="body"><p class="what">HN 237 分提问帖，楼主想找能把 AI 数学细节讲透的书或论文推荐；摘要只包含问题本身，未列出任何书名。</p><p class="why"><b>为什么值得看</b> 反映社区对数学底层材料的持续需求，但这条只提供提问入口，实际内容需看原帖。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">06</span>
+    <h3 class="title"><a href="https://neilmacintyre.com/posts/trace-act/" target="_blank" rel="noopener">Notes on the TRACE Act</a></h3>
+  </div>
+  <div class="meta"><span class="tag">政策</span><span>社区热议</span><span>HN 149 分</span></div>
+  <div class="body"><p class="what">关于 TRACE Act 的笔记，摘要提到该法案主要提案人、新泽西州议员 Josh Gottheimer 所陈述的法案意图，句子在此处截断，未给出具体条款。</p><p class="why"><b>为什么值得看</b> 立法动向值得跟，但本条只有提案人陈述意图的开头，条款内容与影响需读原文。</p></div>
+</article></section>
+<section class="section"><h2>开源趋势<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">07</span>
+    <h3 class="title"><a href="https://github.com/langbot-app/LangBot" target="_blank" rel="noopener">langbot-app/LangBot</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源工具</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">开源项目 LangBot：把 AI agent 接入 Discord、Slack、LINE、Telegram、微信（企业微信、公众号）、飞书、钉钉、QQ、Matrix 等聊天平台，具备 Workflow、Agent、知识库编排与插件系统。</p><p class="why"><b>为什么值得看</b> 需要同时覆盖国内外多个 IM 渠道的团队，可直接复用其平台适配层与插件体系。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">08</span>
+    <h3 class="title"><a href="https://github.com/KKKKhazix/khazix-skills" target="_blank" rel="noopener">KKKKhazix/khazix-skills</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/Agent</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">数字生命卡兹克开源 khazix-skills，含 agent-cast（多模型协作）、leader、storage-analyzer、aihot、hv-analysis、khazix-writer 等 Skill，均为遵循 Agent Skills 开放标准的结构化指令集。</p><p class="why"><b>为什么值得看</b> Claude Code、Codex、Cursor 等 40+ 支持该标准的 agent 可直接加载，也可作为自写 Skill 的参考。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">09</span>
+    <h3 class="title"><a href="https://github.com/MervinPraison/PraisonAI" target="_blank" rel="noopener">MervinPraison/PraisonAI</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/agent</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">PraisonAI 是 MIT 许可的开源 Python agent 框架，主打完全离线运行与私有部署，面向高度监管团队；自称 200 万+ 下载、9.3K stars。</p><p class="why"><b>为什么值得看</b> 对数据不能出内网的团队有参考价值；下载与 star 数均为项目自述，需自行核验。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">10</span>
+    <h3 class="title"><a href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener">cloudflare/security-audit-skill</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/agent</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Cloudflare 开源的 coding-agent skill：对整个代码库做多阶段安全审计，在 CI 中对照审计结果审查每次改动，并用隔离 agent 在沙箱复现问题。</p><p class="why"><b>为什么值得看</b> 把审计结果变成 CI 里可执行的基线，findings 机器可读、可独立验证，便于接入流水线。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">11</span>
+    <h3 class="title"><a href="https://github.com/zed-industries/gpui" target="_blank" rel="noopener">zed-industries/gpui</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/工具</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Zed 团队开源的 Rust GPU 加速 UI 框架，结合 immediate 与 retained 模式，原生支持 macOS/Windows/Linux，可经 WebAssembly 跑在浏览器，Apache-2.0。</p><p class="why"><b>为什么值得看</b> 想做 Rust 跨平台桌面 UI 的团队可参考其架构；项目仍是 pre-1.0，API 会持续变动。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">12</span>
+    <h3 class="title"><a href="https://github.com/hindsightai/hindsight" target="_blank" rel="noopener">hindsightai/hindsight</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/agent</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Hindsight 是一个 agent 记忆系统，目标是让 agent 随时间学习；摘要指出多数同类系统只聚焦召回对话历史，它试图做得更多。</p><p class="why"><b>为什么值得看</b> 记忆是 agent 跑长任务的瓶颈，但实际效果还需对照其 benchmark 与论文数据。</p></div>
+</article></section>
+<section class="section"><h2>论文速递<span class="count">1</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">13</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.17347v1" target="_blank" rel="noopener">MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/多模态</span><span>论文速递</span><span>cs.CV</span></div>
+  <div class="body"><p class="what">论文提出 MI-MMSearch，面向多图、以视觉为中心的多模态 agentic search 基准；作者称现有基准通常只用单张图片，检索与推理多在文本域完成。</p><p class="why"><b>为什么值得看</b> 评估多模态搜索需跳出单图加文本检索的旧范式，做多模态检索的团队可参考其设定。</p><div class="authors">Kartik Narayan、Tian Cao、Zhen Yang、Peng Zhou</div></div>
+</article></section>
+<section class="section"><h2>行业动态<span class="count">3</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">14</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" target="_blank" rel="noopener">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/开源</span><span>行业动态</span></div>
+  <div class="body"><p class="what">datasette-graphql 插件为 Datasette 增加 GraphQL 端点，可对 SQLite 数据执行 GraphQL 查询；新版本支持 Datasette Agent，由 AI 协助构造查询，并配有视频演示。</p><p class="why"><b>为什么值得看</b> SQLite 数据加 GraphQL 再加 agent 写查询，是小工具链里低成本的自然语言接口路径。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">15</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/11/datasette-graphql/" target="_blank" rel="noopener">datasette-graphql 3.2a0</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/发布</span><span>行业动态</span></div>
+  <div class="body"><p class="what">datasette-graphql 发布 3.2a0：与 Datasette Agent 可选集成，两者同装后 agent 获得帮助编写和测试 GraphQL 查询的工具（#110）。</p><p class="why"><b>为什么值得看</b> 属 alpha 版本；集成为可选，不装 Agent 时插件行为不变，适合先小范围试用。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">16</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/" target="_blank" rel="noopener">Unpatched critical vulnerabilities in orjson</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/漏洞</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Trail of Bits 在 Python/C JSON 解析库 orjson 中发现严重漏洞，但未能推动维护者发布修复版本，目前无补丁。</p><p class="why"><b>为什么值得看</b> 若用 orjson 解析不可信来源的 JSON（该库的常见用法），需立即隔离或替换。</p></div>
+</article></section>
+<section class="section"><h2>中文圈<span class="count">8</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">17</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/516705.html" target="_blank" rel="noopener">听懂，正在成为端侧智能的“第一瓶颈”</a></h3>
+  </div>
+  <div class="meta"><span class="tag">端侧智能</span><span>中文圈</span></div>
+  <div class="body"><p class="what">该文提出，听懂正在成为端侧智能的“第一瓶颈”，并从 Token 生产到 Token 应用划分家庭 AI 的价值分水岭，认为关键在“最后一米”。</p><p class="why"><b>为什么值得看</b> 提示端侧产品的竞争重心可能从模型能力转向交互理解与实际落地环节。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">18</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/516677.html" target="_blank" rel="noopener">京东这个Personal Agent，已经进化到替我尽孝了</a></h3>
+  </div>
+  <div class="meta"><span class="tag">商业/Agent</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者称京东的 Personal Agent 已经“进化到替我尽孝”，特点是借助京东自有生态形成了闭环。</p><p class="why"><b>为什么值得看</b> 电商系 Agent 依托自有生态做闭环，是观察 Agent 商业化路径的一个样本。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">19</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/516713.html" target="_blank" rel="noopener">通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027</a></h3>
+  </div>
+  <div class="meta"><span class="tag">机器人</span><span>中文圈</span></div>
+  <div class="body"><p class="what">酷哇科技在 MEET2027 上提出，通用大模型之外机器人还需“养成”物理直觉，并强调机器人必须及时应对变化。</p><p class="why"><b>为什么值得看</b> 说明具身智能难以直接靠通用大模型迁移，物理直觉与实时响应仍需单独训练。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">20</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/516571.html" target="_blank" rel="noopener">刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜</a></h3>
+  </div>
+  <div class="meta"><span class="tag">视频生成</span><span>中文圈</span></div>
+  <div class="body"><p class="what">国产 AI 视频模型 SenseNova Realita 实现 24 小时直播，并称生成 1 分钟的成本比离线生成 1 秒还低。</p><p class="why"><b>为什么值得看</b> 成本结构反转意味着实时视频生成可能进入可规模化的直播场景。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">21</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/516721.html" target="_blank" rel="noopener">Qwen-SVG离大谱，连声音都能Coding了</a></h3>
+  </div>
+  <div class="meta"><span class="tag">多模态</span><span>中文圈</span></div>
+  <div class="body"><p class="what">Qwen-SVG 被形容为“离大谱”，除 SVG 外还能用纯代码 Coding 出有声视频。</p><p class="why"><b>为什么值得看</b> 把视频与音频统一为代码输出，为多模态生成提供了另一条技术路线。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">22</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/516549.html" target="_blank" rel="noopener">无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地</a></h3>
+  </div>
+  <div class="meta"><span class="tag">商业/端侧</span><span>中文圈</span></div>
+  <div class="body"><p class="what">无问芯穹中标 2026 年广东产互中试基地深圳 AI+PC 新建工程，金额约 1234 万元（不含税），聚焦端云协同、AI Agent、端侧模型与整机推理优化。</p><p class="why"><b>为什么值得看</b> 端侧项目以整机推理与端云协同为交付内容，反映端侧智能的一种采购形态。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">23</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1264149#reply3" target="_blank" rel="noopener">google 账号家庭组多个 pro 账号，antigravity 额度可以叠加吗？</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/问答</span><span>中文圈</span></div>
+  <div class="body"><p class="what">有用户提问：Google 账号家庭组下多个 Pro 账号的 antigravity 额度能否叠加；其主力仍是 GPT，antigravity 主要用来调用 GPT，偶尔额度不够。</p><p class="why"><b>为什么值得看</b> 反映借第三方客户端调用其他模型的实际用法，也暴露额度规则不清晰。</p><div class="authors">Saunak</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">24</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1264095#reply21" target="_blank" rel="noopener">从我被喝茶 到闲鱼正式不允许境外 AI 服务 还不到一周</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/合规</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者称因触发境外 Apple ID 关键词被要求删除相关链接，次日又被要求删除境外 AI 链接；对方提到闲鱼等平台会逐步下架，不到一周闲鱼即公告禁止境外 AI 服务。</p><p class="why"><b>为什么值得看</b> 导航站与二手平台的境外 AI 服务供给正在收紧，相关分发渠道需重估合规风险。</p><div class="authors">laov2</div></div>
+</article></section>
+<div class="takeaway"><div class="lbl">今日判断</div><p>看模型别只信自报基准，需把第三方指数与单位任务成本并列比较。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>3 次模型调用</span><span>$0.0042</span><span>生成于 2026-12-12 20:18</span><span><a href="index.html">最新一期</a></span></footer>
+</div>
+</body>
+</html>

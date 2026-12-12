@@ -1,0 +1,455 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12 20:18",
+  "lede": "今日焦点是评测口径之争：GPT-6.3 Astra 自报 Terminal-Bench 领先、第三方指数落后一分；其余条目分布在微调范式、agent 工具生态与立法动向。",
+  "takeaway": "看模型别只信自报基准，需把第三方指数与单位任务成本并列比较。",
+  "degraded": false,
+  "usage": {
+    "requests": 3,
+    "failures": 0,
+    "prompt_tokens": 3331,
+    "completion_tokens": 6150,
+    "cache_hit_tokens": 0,
+    "cost_usd": 0.00419,
+    "peak": false
+  },
+  "sources": [
+    {
+      "source": "hn",
+      "category": "社区热议",
+      "got": 20,
+      "error": null
+    },
+    {
+      "source": "github-trending",
+      "category": "开源趋势",
+      "got": 15,
+      "error": null
+    },
+    {
+      "source": "arxiv",
+      "category": "论文速递",
+      "got": 20,
+      "error": null
+    },
+    {
+      "source": "hf-blog",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "simonwillison",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "qbitai",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    },
+    {
+      "source": "v2ex",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-11T18:57:48+00:00",
+      "points": 1504,
+      "score": 5.0696,
+      "summary": "GPT-6.3 Astra\nPresumably OpenAI's last flagship model of 2026? It looks like it's a really good one.\nOpenAI's self-reported benchmarks are strong\nOn Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.\nArtificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6.",
+      "authors": [],
+      "analysis": {
+        "what": "HN 1504 分热议帖介绍 OpenAI 的 GPT-6.3 Astra，称其自报基准在 Terminal-Bench 4.1 上高于 Gemini 4 Neon 和 Claude Fable 5.2，且每任务成本约为 Fable 的十分之一。",
+        "why": "自报基准与第三方评分口径不同，帖子同时注明 Artificial Analysis 仍把 Fable 5.2 Max 排在 GPT 6 之前一分。",
+        "tag": "模型发布"
+      }
+    },
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-12T06:09:21+00:00",
+      "points": 182,
+      "score": 3.8893,
+      "summary": "",
+      "authors": [],
+      "analysis": {
+        "what": "HN 182 分讨论帖，标题为「Search smuggling: AI rigs its research to prove its point」，条目未提供摘要，仅标题可见。",
+        "why": "标题指向检索结果被用来迎合既定结论的现象，值得跟进原文看具体案例与判定方法。",
+        "tag": "可信度"
+      }
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-11T21:12:51+00:00",
+      "points": 427,
+      "score": 3.8696,
+      "summary": "OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index",
+      "authors": [],
+      "analysis": {
+        "what": "同批另一帖给出第三方视角：GPT-6.3 Astra 在 Artificial Analysis Intelligence Index 排第二，落后 Claude Fable 5.2 约 1 分，但每任务成本低约 4 倍，HN 427 分。",
+        "why": "与 [1] 对照即可看出争议核心：在自报 Terminal-Bench 上领先，在第三方综合指数上落后一分。",
+        "tag": "评测对比"
+      }
+    },
+    {
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-11T17:12:56+00:00",
+      "points": 211,
+      "score": 3.1072,
+      "summary": "Fine-tuning large language models (LLMs) for downstream tasks is an essential stage of modern AI deployment. Reinforcement learning (RL) has emerged as the dominant fine-tuning paradigm, underpinning many state-of-the-art LLMs. In contrast, evolution strategies (ES) has largely been overlooked due to the widespread belief that it does not scale to modern model sizes.",
+      "authors": [],
+      "analysis": {
+        "what": "论文摘要指出，RL 已成为 LLM 微调的主流范式，而 evolution strategies（ES）因被普遍认为无法扩展到现代模型规模而长期被忽视，该工作研究 ES 的规模化。",
+        "why": "若 ES 在现代规模上可行，微调就多一条不依赖 RL 的路线，重点看其规模实验与对比设置。",
+        "tag": "论文"
+      }
+    },
+    {
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-11T15:57:15+00:00",
+      "points": 237,
+      "score": 3.0308,
+      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
+      "authors": [],
+      "analysis": {
+        "what": "HN 237 分提问帖，楼主想找能把 AI 数学细节讲透的书或论文推荐；摘要只包含问题本身，未列出任何书名。",
+        "why": "反映社区对数学底层材料的持续需求，但这条只提供提问入口，实际内容需看原帖。",
+        "tag": "学习资源"
+      }
+    },
+    {
+      "title": "Notes on the TRACE Act",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-12T05:16:54+00:00",
+      "points": 149,
+      "score": 2.898,
+      "summary": "The stated intent, according to the bill’s main sponsor, NJ Congressman Josh Gottheimer, is that",
+      "authors": [],
+      "analysis": {
+        "what": "关于 TRACE Act 的笔记，摘要提到该法案主要提案人、新泽西州议员 Josh Gottheimer 所陈述的法案意图，句子在此处截断，未给出具体条款。",
+        "why": "立法动向值得跟，但本条只有提案人陈述意图的开头，条款内容与影响需读原文。",
+        "tag": "政策"
+      }
+    },
+    {
+      "title": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 2.3617,
+      "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica\nAI agents that work in your chats.\nBring AI assistants into Slack, Discord, Telegram, WeChat,…",
+      "authors": [],
+      "analysis": {
+        "what": "开源项目 LangBot：把 AI agent 接入 Discord、Slack、LINE、Telegram、微信（企业微信、公众号）、飞书、钉钉、QQ、Matrix 等聊天平台，具备 Workflow、Agent、知识库编排与插件系统。",
+        "why": "需要同时覆盖国内外多个 IM 渠道的团队，可直接复用其平台适配层与插件体系。",
+        "tag": "开源工具"
+      }
+    },
+    {
+      "title": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 2.3109,
+      "summary": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents\n中文 · English\n🧰 Khazix Skills\n我自己每天在用的一些 AI Skill，都开源在这里\n都是在自己项目里跑通了一段时间，确实省事，才搬出来开源的。没什么花活，就是几个挺实用的东西。\n这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 Agent Skills 开放标准。Claude Code、Codex、Qoder、Kimi Code、iFlow、CodeBuddy、Cursor 等 40+ 支持该标准的 Agent 都能装。",
+      "authors": [],
+      "analysis": {
+        "what": "数字生命卡兹克开源 khazix-skills，含 agent-cast（多模型协作）、leader、storage-analyzer、aihot、hv-analysis、khazix-writer 等 Skill，均为遵循 Agent Skills 开放标准的结构化指令集。",
+        "why": "Claude Code、Codex、Cursor 等 40+ 支持该标准的 agent 可直接加载，也可作为自写 Skill 的参考。",
+        "tag": "开源/Agent"
+      }
+    },
+    {
+      "title": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.7014,
+      "summary": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.\nPraisonAI\nAI agents that run on your own computers, even fully offline.\n2M+ downloads · 9.3K stars · 600+ releases in the last year · 80+ contributors · MIT\nPrivate AI (early access)\nPrivate AI that earns trust one task at a time.",
+      "authors": [],
+      "analysis": {
+        "what": "PraisonAI 是 MIT 许可的开源 Python agent 框架，主打完全离线运行与私有部署，面向高度监管团队；自称 200 万+ 下载、9.3K stars。",
+        "why": "对数据不能出内网的团队有参考价值；下载与 star 数均为项目自述，需自行核验。",
+        "tag": "开源/agent"
+      }
+    },
+    {
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.676,
+      "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings\nsecurity-audit\nA coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox.\nThis is the skill that seeded Cloudflar…",
+      "authors": [],
+      "analysis": {
+        "what": "Cloudflare 开源的 coding-agent skill：对整个代码库做多阶段安全审计，在 CI 中对照审计结果审查每次改动，并用隔离 agent 在沙箱复现问题。",
+        "why": "把审计结果变成 CI 里可执行的基线，findings 机器可读、可独立验证，便于接入流水线。",
+        "tag": "安全/agent"
+      }
+    },
+    {
+      "title": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.6506,
+      "summary": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀\nGPUI\nWhat is GPUI?\nGPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta . It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and open source under Apache-2.0.\nPre-1.0 Status\nGPUI is pre-1.0 and evolves actively alongsid…",
+      "authors": [],
+      "analysis": {
+        "what": "Zed 团队开源的 Rust GPU 加速 UI 框架，结合 immediate 与 retained 模式，原生支持 macOS/Windows/Linux，可经 WebAssembly 跑在浏览器，Apache-2.0。",
+        "why": "想做 Rust 跨平台桌面 UI 的团队可参考其架构；项目仍是 pre-1.0，API 会持续变动。",
+        "tag": "开源/工具"
+      }
+    },
+    {
+      "title": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.6252,
+      "summary": "Hindsight: Agent Memory That Learns\nDocumentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud\nWhat is Hindsight?\nHindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history.",
+      "authors": [],
+      "analysis": {
+        "what": "Hindsight 是一个 agent 记忆系统，目标是让 agent 随时间学习；摘要指出多数同类系统只聚焦召回对话历史，它试图做得更多。",
+        "why": "记忆是 agent 跑长任务的瓶颈，但实际效果还需对照其 benchmark 与论文数据。",
+        "tag": "开源/agent"
+      }
+    },
+    {
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "url": "https://arxiv.org/abs/2612.17347v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-10T18:59:59+00:00",
+      "points": 0,
+      "score": 1.1949,
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain.",
+      "authors": [
+        "Kartik Narayan",
+        "Tian Cao",
+        "Zhen Yang",
+        "Peng Zhou"
+      ],
+      "analysis": {
+        "what": "论文提出 MI-MMSearch，面向多图、以视觉为中心的多模态 agentic search 基准；作者称现有基准通常只用单张图片，检索与推理多在文本域完成。",
+        "why": "评估多模态搜索需跳出单图加文本检索的旧范式，做多模态检索的团队可参考其设定。",
+        "tag": "论文/多模态"
+      }
+    },
+    {
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-11T23:52:35+00:00",
+      "points": 0,
+      "score": 1.7181,
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)\nThe datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.\nThe latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries.\nThis video demonstrates datasette-graphql and Datasette Agent i…",
+      "authors": [],
+      "analysis": {
+        "what": "datasette-graphql 插件为 Datasette 增加 GraphQL 端点，可对 SQLite 数据执行 GraphQL 查询；新版本支持 Datasette Agent，由 AI 协助构造查询，并配有视频演示。",
+        "why": "SQLite 数据加 GraphQL 再加 agent 写查询，是小工具链里低成本的自然语言接口路径。",
+        "tag": "工具/开源"
+      }
+    },
+    {
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-11T21:16:05+00:00",
+      "points": 0,
+      "score": 1.6395,
+      "summary": "Release: datasette-graphql 3.2a0\nOptional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110\nDemonstrated in my latest advent video .\nTags: datasette , graphql",
+      "authors": [],
+      "analysis": {
+        "what": "datasette-graphql 发布 3.2a0：与 Datasette Agent 可选集成，两者同装后 agent 获得帮助编写和测试 GraphQL 查询的工具（#110）。",
+        "why": "属 alpha 版本；集成为可选，不装 Agent 时插件行为不变，适合先小范围试用。",
+        "tag": "工具/发布"
+      }
+    },
+    {
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-11T08:30:19+00:00",
+      "points": 0,
+      "score": 1.0856,
+      "summary": "Unpatched critical vulnerabilities in orjson\nTrail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version.\nIf you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now.",
+      "authors": [],
+      "analysis": {
+        "what": "Trail of Bits 在 Python/C JSON 解析库 orjson 中发现严重漏洞，但未能推动维护者发布修复版本，目前无补丁。",
+        "why": "若用 orjson 解析不可信来源的 JSON（该库的常见用法），需立即隔离或替换。",
+        "tag": "安全/漏洞"
+      }
+    },
+    {
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-12T02:52:20+00:00",
+      "points": 0,
+      "score": 1.365,
+      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "authors": [],
+      "analysis": {
+        "what": "该文提出，听懂正在成为端侧智能的“第一瓶颈”，并从 Token 生产到 Token 应用划分家庭 AI 的价值分水岭，认为关键在“最后一米”。",
+        "why": "提示端侧产品的竞争重心可能从模型能力转向交互理解与实际落地环节。",
+        "tag": "端侧智能"
+      }
+    },
+    {
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-12T02:40:24+00:00",
+      "points": 0,
+      "score": 1.3082,
+      "summary": "把自家生态整闭环了…",
+      "authors": [],
+      "analysis": {
+        "what": "作者称京东的 Personal Agent 已经“进化到替我尽孝”，特点是借助京东自有生态形成了闭环。",
+        "why": "电商系 Agent 依托自有生态做闭环，是观察 Agent 商业化路径的一个样本。",
+        "tag": "商业/Agent"
+      }
+    },
+    {
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-12T04:21:43+00:00",
+      "points": 0,
+      "score": 1.2375,
+      "summary": "机器人必须及时应对变化\n编辑部 整理自MEET2027",
+      "authors": [],
+      "analysis": {
+        "what": "酷哇科技在 MEET2027 上提出，通用大模型之外机器人还需“养成”物理直觉，并强调机器人必须及时应对变化。",
+        "why": "说明具身智能难以直接靠通用大模型迁移，物理直觉与实时响应仍需单独训练。",
+        "tag": "机器人"
+      }
+    },
+    {
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-11T13:53:48+00:00",
+      "points": 0,
+      "score": 1.1548,
+      "summary": "SenseNova Realita",
+      "authors": [],
+      "analysis": {
+        "what": "国产 AI 视频模型 SenseNova Realita 实现 24 小时直播，并称生成 1 分钟的成本比离线生成 1 秒还低。",
+        "why": "成本结构反转意味着实时视频生成可能进入可规模化的直播场景。",
+        "tag": "视频生成"
+      }
+    },
+    {
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-12T06:51:10+00:00",
+      "points": 0,
+      "score": 1.1197,
+      "summary": "纯代码Coding出有声视频",
+      "authors": [],
+      "analysis": {
+        "what": "Qwen-SVG 被形容为“离大谱”，除 SVG 外还能用纯代码 Coding 出有声视频。",
+        "why": "把视频与音频统一为代码输出，为多模态生成提供了另一条技术路线。",
+        "tag": "多模态"
+      }
+    },
+    {
+      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+      "url": "https://www.qbitai.com/2026/12/516549.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-11T08:31:46+00:00",
+      "points": 0,
+      "score": 0.9948,
+      "summary": "攻坚整机推理、端云协同与内生安全三道关\n近日， 无问芯穹成功中标2026年广东产互中试基地深圳AI+PC新建工程，中标金额约1234万元（不含税）。 该项目由联通（广东）产业互联网有限公司招标，聚焦AI PC个人智能助手建设，围绕「端云协同×AI Agent×端侧模型×场景智能」，开展端侧操作系统与端云协同架构、场景专用模型、智能应用、整机推理优化及原型机集成验证等建设，打造面向办公场景的全栈AI PC解决方案。 此次中标，进一步拓展了无问芯穹AI原生基础设施技术在智能终端领域的应用，也体现了无问芯穹在端侧智能领域的技术积累与产业生态协同能力。",
+      "authors": [],
+      "analysis": {
+        "what": "无问芯穹中标 2026 年广东产互中试基地深圳 AI+PC 新建工程，金额约 1234 万元（不含税），聚焦端云协同、AI Agent、端侧模型与整机推理优化。",
+        "why": "端侧项目以整机推理与端云协同为交付内容，反映端侧智能的一种采购形态。",
+        "tag": "商业/端侧"
+      }
+    },
+    {
+      "title": "google 账号家庭组多个 pro 账号，antigravity 额度可以叠加吗？",
+      "url": "https://www.v2ex.com/t/1264149#reply3",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-12T10:56:33+00:00",
+      "points": 0,
+      "score": 0.953,
+      "summary": "主力还是 gpt。antigravity 主要是用来骑 gpt，但偶尔额度会不太够。不知道能不能额度叠加",
+      "authors": [
+        "Saunak"
+      ],
+      "analysis": {
+        "what": "有用户提问：Google 账号家庭组下多个 Pro 账号的 antigravity 额度能否叠加；其主力仍是 GPT，antigravity 主要用来调用 GPT，偶尔额度不够。",
+        "why": "反映借第三方客户端调用其他模型的实际用法，也暴露额度规则不清晰。",
+        "tag": "工具/问答"
+      }
+    },
+    {
+      "title": "从我被喝茶 到闲鱼正式不允许境外 AI 服务 还不到一周",
+      "url": "https://www.v2ex.com/t/1264095#reply21",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-12T04:52:36+00:00",
+      "points": 0,
+      "score": 0.9404,
+      "summary": "前几天我被查水表的时候，是因为触发了苹果境外 id 的关键词，让我把苹果 id 相关的链接都删了。\n第二天再次联系我，让我把境外 AI 相关的链接也删了，因为我只是一个导航，所以只是我删了不要收录了就行。\n然后对方说淘宝闲鱼也有从事这个服务的，但这些平台也会慢慢让下架的。\n这还不到一周时间，果然闲鱼就先发公告了，不让做了。",
+      "authors": [
+        "laov2"
+      ],
+      "analysis": {
+        "what": "作者称因触发境外 Apple ID 关键词被要求删除相关链接，次日又被要求删除境外 AI 链接；对方提到闲鱼等平台会逐步下架，不到一周闲鱼即公告禁止境外 AI 服务。",
+        "why": "导航站与二手平台的境外 AI 服务供给正在收紧，相关分发渠道需重估合规风险。",
+        "tag": "安全/合规"
+      }
+    }
+  ]
+}

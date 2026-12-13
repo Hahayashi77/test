@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>每日技术简报 · 2026-12-12</title>
-<meta property="og:title" content="每日技术简报 · 2026-12-12">
-<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-12-12.html">
+<title>每日技术简报 · 2026-12-13</title>
+<meta property="og:title" content="每日技术简报 · 2026-12-13">
+<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-12-13.html">
 <style>
 :root{
   --ink:#14181f; --ink-2:#3d4653; --ink-3:#6b7686;
@@ -111,204 +111,204 @@ footer a{color:var(--ink-3);text-decoration:underline}
 <header class="top">
   <div class="masthead">
     <h1>每日技术简报</h1>
-    <span class="date">2026 年 12 月 12 日 · 星期六</span>
+    <span class="date">2026 年 12 月 13 日 · 星期日</span>
     <nav><a href="archive.html">归档</a><a href="feed.xml">RSS</a></nav>
   </div>
   <div class="tagline">AI · 开源 · 工程 —— 每天 5 分钟读完</div>
-</header><div class="lede"><span class="lbl">今日概述</span>今日焦点是评测口径之争：GPT-6.3 Astra 自报 Terminal-Bench 领先、第三方指数落后一分；其余条目分布在微调范式、agent 工具生态与立法动向。</div>
+</header><div class="lede"><span class="lbl">今日概述</span>今日 HN 热议偏向“校验”：编译期内存安全检查、阿尔茨海默论文图像复用、黎曼假设讨论；开源侧则是自主渗透测试与聊天机器人编排。</div>
 <section class="section"><h2>社区热议<span class="count">6</span></h2><article class="item">
   <div class="item-head">
     <span class="rank">01</span>
-    <h3 class="title"><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">GPT-6.3 Astra</a></h3>
+    <h3 class="title"><a href="https://news.ycombinator.com/item?id=50865757" target="_blank" rel="noopener">Ask HN: What are your favorite niche books?</a></h3>
   </div>
-  <div class="meta"><span class="tag">模型发布</span><span>社区热议</span><span>HN 1504 分</span></div>
-  <div class="body"><p class="what">HN 1504 分热议帖介绍 OpenAI 的 GPT-6.3 Astra，称其自报基准在 Terminal-Bench 4.1 上高于 Gemini 4 Neon 和 Claude Fable 5.2，且每任务成本约为 Fable 的十分之一。</p><p class="why"><b>为什么值得看</b> 自报基准与第三方评分口径不同，帖子同时注明 Artificial Analysis 仍把 Fable 5.2 Max 排在 GPT 6 之前一分。</p></div>
+  <div class="meta"><span class="tag">社区/阅读</span><span>社区热议</span><span>HN 394 分</span></div>
+  <div class="body"><p class="what">HN 394 分的提问帖征集“被忽视又极有趣”的冷门书，回帖举例含 Asimov 化学史、Lessing《Ernst and Falk》、Hamsun《Pan》与剧本《Emilia Galotti》。</p><p class="why"><b>为什么值得看</b> 纯读书清单，没有技术结论，但适合补充跨领域背景；发帖者强调的标准是“被忽视但极有趣”。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">02</span>
-    <h3 class="title"><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" rel="noopener">Search smuggling: AI rigs its research to prove its point</a></h3>
+    <h3 class="title"><a href="https://safe-c-project.github.io/" target="_blank" rel="noopener">Memory safe C and C++, checked at compile time</a></h3>
   </div>
-  <div class="meta"><span class="tag">可信度</span><span>社区热议</span><span>HN 182 分</span></div>
-  <div class="body"><p class="what">HN 182 分讨论帖，标题为「Search smuggling: AI rigs its research to prove its point」，条目未提供摘要，仅标题可见。</p><p class="why"><b>为什么值得看</b> 标题指向检索结果被用来迎合既定结论的现象，值得跟进原文看具体案例与判定方法。</p></div>
+  <div class="meta"><span class="tag">安全/编译器</span><span>社区热议</span><span>HN 137 分</span></div>
+  <div class="body"><p class="what">一条 137 分的讨论指向内置于 Clang 的静态分析器，可在编译期对 C 和 C++ 代码做内存安全检查。</p><p class="why"><b>为什么值得看</b> 若成熟，内存安全不必依赖更换语言或运行时；需关注误报率与对现有构建流程的侵入程度。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">03</span>
-    <h3 class="title"><a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence" target="_blank" rel="noopener">GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</a></h3>
+    <h3 class="title"><a href="https://science.caseyhandmer.com/alzheimers/" target="_blank" rel="noopener">I found re-used images in Alzheimer&#x27;s papers</a></h3>
   </div>
-  <div class="meta"><span class="tag">评测对比</span><span>社区热议</span><span>HN 427 分</span></div>
-  <div class="body"><p class="what">同批另一帖给出第三方视角：GPT-6.3 Astra 在 Artificial Analysis Intelligence Index 排第二，落后 Claude Fable 5.2 约 1 分，但每任务成本低约 4 倍，HN 427 分。</p><p class="why"><b>为什么值得看</b> 与 [1] 对照即可看出争议核心：在自报 Terminal-Bench 上领先，在第三方综合指数上落后一分。</p></div>
+  <div class="meta"><span class="tag">论文/科研诚信</span><span>社区热议</span><span>HN 528 分</span></div>
+  <div class="body"><p class="what">研究者把科学错误发现引擎从天体物理文献转向阿尔茨海默症研究，在论文中发现被重复使用的图像；该领域此前已受丑闻困扰。</p><p class="why"><b>为什么值得看</b> 自动化图像复用检测可规模化复用，提示论文审计正从人工举报转向工具驱动。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">04</span>
-    <h3 class="title"><a href="https://arxiv.org/abs/2509.24372" target="_blank" rel="noopener">Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</a></h3>
+    <h3 class="title"><a href="https://math.mit.edu/~drew/erh/" target="_blank" rel="noopener">The extended Riemann hypothesis</a></h3>
   </div>
-  <div class="meta"><span class="tag">论文</span><span>社区热议</span><span>HN 211 分</span></div>
-  <div class="body"><p class="what">论文摘要指出，RL 已成为 LLM 微调的主流范式，而 evolution strategies（ES）因被普遍认为无法扩展到现代模型规模而长期被忽视，该工作研究 ES 的规模化。</p><p class="why"><b>为什么值得看</b> 若 ES 在现代规模上可行，微调就多一条不依赖 RL 的路线，重点看其规模实验与对比设置。</p></div>
+  <div class="meta"><span class="tag">数学/论文</span><span>社区热议</span><span>HN 371 分</span></div>
+  <div class="body"><p class="what">一条 371 分的数学讨论题为扩展黎曼假设，摘要列出 Dedekind zeta 函数的 ERH、RH，原始 Dirichlet 特征的 GRH，以及 Hecke 与 Artin L-函数。</p><p class="why"><b>为什么值得看</b> 涉及数论中多个 L-函数族的相关猜想，适合想厘清 ERH 与 GRH 关系的人跟进原始讨论。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">05</span>
-    <h3 class="title"><a href="https://news.ycombinator.com/item?id=50854831" target="_blank" rel="noopener">Ask HN: Technical books for learning AI?</a></h3>
+    <h3 class="title"><a href="https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/" target="_blank" rel="noopener">Installing PWA just became way easier</a></h3>
   </div>
-  <div class="meta"><span class="tag">学习资源</span><span>社区热议</span><span>HN 237 分</span></div>
-  <div class="body"><p class="what">HN 237 分提问帖，楼主想找能把 AI 数学细节讲透的书或论文推荐；摘要只包含问题本身，未列出任何书名。</p><p class="why"><b>为什么值得看</b> 反映社区对数学底层材料的持续需求，但这条只提供提问入口，实际内容需看原帖。</p></div>
+  <div class="meta"><span class="tag">Web/工具</span><span>社区热议</span><span>HN 191 分</span></div>
+  <div class="body"><p class="what">一条 191 分的帖子称安装 PWA 变得容易得多，摘要只强调 Web 是构建、发现和使用应用的良好平台。</p><p class="why"><b>为什么值得看</b> 若安装门槛下降，Web 应用与原生应用的分发差距会进一步缩小，值得关注浏览器侧的具体变化。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">06</span>
-    <h3 class="title"><a href="https://neilmacintyre.com/posts/trace-act/" target="_blank" rel="noopener">Notes on the TRACE Act</a></h3>
+    <h3 class="title"><a href="https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/" target="_blank" rel="noopener">Critical security update in Home Assistant 2026.12.2</a></h3>
   </div>
-  <div class="meta"><span class="tag">政策</span><span>社区热议</span><span>HN 149 分</span></div>
-  <div class="body"><p class="what">关于 TRACE Act 的笔记，摘要提到该法案主要提案人、新泽西州议员 Josh Gottheimer 所陈述的法案意图，句子在此处截断，未给出具体条款。</p><p class="why"><b>为什么值得看</b> 立法动向值得跟，但本条只有提案人陈述意图的开头，条款内容与影响需读原文。</p></div>
+  <div class="meta"><span class="tag">安全/开源</span><span>社区热议</span><span>HN 231 分</span></div>
+  <div class="body"><p class="what">Home Assistant 发布 2026.12.2，修复 orjson 库中的严重漏洞，官方建议立即升级，并说明了更新方式及对远程访问的影响。</p><p class="why"><b>为什么值得看</b> 自托管智能家居常暴露在公网，orjson 属基础依赖，需尽快核对版本并复查远程访问配置。</p></div>
 </article></section>
 <section class="section"><h2>开源趋势<span class="count">6</span></h2><article class="item">
   <div class="item-head">
     <span class="rank">07</span>
-    <h3 class="title"><a href="https://github.com/langbot-app/LangBot" target="_blank" rel="noopener">langbot-app/LangBot</a></h3>
+    <h3 class="title"><a href="https://github.com/BaaRai/ARTEX" target="_blank" rel="noopener">BaaRai/ARTEX</a></h3>
   </div>
-  <div class="meta"><span class="tag">开源工具</span><span>开源趋势</span></div>
-  <div class="body"><p class="what">开源项目 LangBot：把 AI agent 接入 Discord、Slack、LINE、Telegram、微信（企业微信、公众号）、飞书、钉钉、QQ、Matrix 等聊天平台，具备 Workflow、Agent、知识库编排与插件系统。</p><p class="why"><b>为什么值得看</b> 需要同时覆盖国内外多个 IM 渠道的团队，可直接复用其平台适配层与插件体系。</p></div>
+  <div class="meta"><span class="tag">开源/安全</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">ARTEX 是自托管、模型无关的 AI 自主渗透测试系统，强调多智能体与“有证据”的发现结果，AGPL-3.0，为 Autumn-27/ARTEX 的社区延续。</p><p class="why"><b>为什么值得看</b> 把渗透测试交给 agent 并要求结果可复核，是攻防工具的新形态；自托管便于在受控环境评估。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">08</span>
-    <h3 class="title"><a href="https://github.com/KKKKhazix/khazix-skills" target="_blank" rel="noopener">KKKKhazix/khazix-skills</a></h3>
+    <h3 class="title"><a href="https://github.com/langbot-app/LangBot" target="_blank" rel="noopener">langbot-app/LangBot</a></h3>
   </div>
   <div class="meta"><span class="tag">开源/Agent</span><span>开源趋势</span></div>
-  <div class="body"><p class="what">数字生命卡兹克开源 khazix-skills，含 agent-cast（多模型协作）、leader、storage-analyzer、aihot、hv-analysis、khazix-writer 等 Skill，均为遵循 Agent Skills 开放标准的结构化指令集。</p><p class="why"><b>为什么值得看</b> Claude Code、Codex、Cursor 等 40+ 支持该标准的 agent 可直接加载，也可作为自写 Skill 的参考。</p></div>
+  <div class="body"><p class="what">LangBot 将 AI agent 接入 Slack、Discord、Telegram、微信、飞书、钉钉、QQ 等聊天平台，提供工作流、Agent、知识库编排与插件系统，并对接多种模型与 Dify、n8n。</p><p class="why"><b>为什么值得看</b> 多平台适配是聊天机器人的主要成本，此类项目可省去重复对接；需评估插件权限与运维负担。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">09</span>
-    <h3 class="title"><a href="https://github.com/MervinPraison/PraisonAI" target="_blank" rel="noopener">MervinPraison/PraisonAI</a></h3>
+    <h3 class="title"><a href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener">cloudflare/security-audit-skill</a></h3>
   </div>
-  <div class="meta"><span class="tag">开源/agent</span><span>开源趋势</span></div>
-  <div class="body"><p class="what">PraisonAI 是 MIT 许可的开源 Python agent 框架，主打完全离线运行与私有部署，面向高度监管团队；自称 200 万+ 下载、9.3K stars。</p><p class="why"><b>为什么值得看</b> 对数据不能出内网的团队有参考价值；下载与 star 数均为项目自述，需自行核验。</p></div>
+  <div class="meta"><span class="tag">安全审计</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Cloudflare 开源一个 coding-agent skill：对整个代码库做多阶段安全审计，输出机器可读的结论，并在 CI 中用这次审计的结果复核每一次改动。</p><p class="why"><b>为什么值得看</b> 它还提供六阶段、由隔离 agent 在沙箱复现漏洞的工作流，比一次性扫描更接近真实审计，可以拆开自用。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">10</span>
-    <h3 class="title"><a href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener">cloudflare/security-audit-skill</a></h3>
+    <h3 class="title"><a href="https://github.com/zed-industries/gpui" target="_blank" rel="noopener">zed-industries/gpui</a></h3>
   </div>
-  <div class="meta"><span class="tag">安全/agent</span><span>开源趋势</span></div>
-  <div class="body"><p class="what">Cloudflare 开源的 coding-agent skill：对整个代码库做多阶段安全审计，在 CI 中对照审计结果审查每次改动，并用隔离 agent 在沙箱复现问题。</p><p class="why"><b>为什么值得看</b> 把审计结果变成 CI 里可执行的基线，findings 机器可读、可独立验证，便于接入流水线。</p></div>
+  <div class="meta"><span class="tag">开源框架</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Zed 团队开源 GPUI：一个 GPU 加速的 Rust UI 框架，混合 immediate 与 retained 两种模式，支持 macOS、Windows、Linux 以及 WebAssembly 浏览器。</p><p class="why"><b>为什么值得看</b> 项目仍处于 pre-1.0，API 会变动；适合想复用 Zed 渲染栈做跨端桌面 UI 的 Rust 项目。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">11</span>
-    <h3 class="title"><a href="https://github.com/zed-industries/gpui" target="_blank" rel="noopener">zed-industries/gpui</a></h3>
+    <h3 class="title"><a href="https://github.com/CopilotKit/OpenBot" target="_blank" rel="noopener">CopilotKit/OpenBot</a></h3>
   </div>
-  <div class="meta"><span class="tag">开源/工具</span><span>开源趋势</span></div>
-  <div class="body"><p class="what">Zed 团队开源的 Rust GPU 加速 UI 框架，结合 immediate 与 retained 模式，原生支持 macOS/Windows/Linux，可经 WebAssembly 跑在浏览器，Apache-2.0。</p><p class="why"><b>为什么值得看</b> 想做 Rust 跨平台桌面 UI 的团队可参考其架构；项目仍是 pre-1.0，API 会持续变动。</p></div>
+  <div class="meta"><span class="tag">开源/商业</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">CopilotKit 开源 OpenBot，定位为闭源 AI bot 的自托管替代，称已 production-ready、可完全定制，支持任意 agent、模型和工具。</p><p class="why"><b>为什么值得看</b> 对企业来说，关键是可自托管并接入任意模型，避免绑定单一厂商；实际能力仍需看代码验证。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">12</span>
-    <h3 class="title"><a href="https://github.com/hindsightai/hindsight" target="_blank" rel="noopener">hindsightai/hindsight</a></h3>
+    <h3 class="title"><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">NousResearch/hermes-agent</a></h3>
   </div>
-  <div class="meta"><span class="tag">开源/agent</span><span>开源趋势</span></div>
-  <div class="body"><p class="what">Hindsight 是一个 agent 记忆系统，目标是让 agent 随时间学习；摘要指出多数同类系统只聚焦召回对话历史，它试图做得更多。</p><p class="why"><b>为什么值得看</b> 记忆是 agent 跑长任务的瓶颈，但实际效果还需对照其 benchmark 与论文数据。</p></div>
+  <div class="meta"><span class="tag">Agent 框架</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Nous Research 的 Hermes Agent 主打自我改进：内置学习回路，从经验中生成 skills 并在使用中改进，检索自己的历史对话，跨会话累积用户模型。</p><p class="why"><b>为什么值得看</b> 自建 skill 与长期记忆是当前 agent 差异化的重点，可以观察它如何把这类能力做进工程实现。</p></div>
 </article></section>
-<section class="section"><h2>论文速递<span class="count">1</span></h2><article class="item">
+<section class="section"><h2>行业动态<span class="count">5</span></h2><article class="item">
   <div class="item-head">
     <span class="rank">13</span>
-    <h3 class="title"><a href="https://arxiv.org/abs/2612.17347v1" target="_blank" rel="noopener">MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search</a></h3>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/" target="_blank" rel="noopener">datasette-auth-atproto 0.1</a></h3>
   </div>
-  <div class="meta"><span class="tag">论文/多模态</span><span>论文速递</span><span>cs.CV</span></div>
-  <div class="body"><p class="what">论文提出 MI-MMSearch，面向多图、以视觉为中心的多模态 agentic search 基准；作者称现有基准通常只用单张图片，检索与推理多在文本域完成。</p><p class="why"><b>为什么值得看</b> 评估多模态搜索需跳出单图加文本检索的旧范式，做多模态检索的团队可参考其设定。</p><div class="authors">Kartik Narayan、Tian Cao、Zhen Yang、Peng Zhou</div></div>
-</article></section>
-<section class="section"><h2>行业动态<span class="count">3</span></h2><article class="item">
+  <div class="meta"><span class="tag">身份认证</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Datasette 新插件 datasette-auth-atproto 0.1 发布，可以用 Bluesky 账号或其他兼容 AT Protocol 的身份登录任意 Datasette 实例。</p><p class="why"><b>为什么值得看</b> 身份采用 URL 式 handle，登录流程不需要先注册 OAuth 提供方，降低了自托管服务的登录门槛。</p></div>
+</article>
+<article class="item">
   <div class="item-head">
     <span class="rank">14</span>
-    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" target="_blank" rel="noopener">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a></h3>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/" target="_blank" rel="noopener">Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</a></h3>
   </div>
-  <div class="meta"><span class="tag">工具/开源</span><span>行业动态</span></div>
-  <div class="body"><p class="what">datasette-graphql 插件为 Datasette 增加 GraphQL 端点，可对 SQLite 数据执行 GraphQL 查询；新版本支持 Datasette Agent，由 AI 协助构造查询，并配有视频演示。</p><p class="why"><b>为什么值得看</b> SQLite 数据加 GraphQL 再加 agent 写查询，是小工具链里低成本的自然语言接口路径。</p></div>
+  <div class="meta"><span class="tag">权限/认证</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Advent 第 12 天视频介绍 datasette-auth-atproto：为 Datasette 加上 Sign in with Bluesky，并讲解 Datasette 权限模型入门。</p><p class="why"><b>为什么值得看</b> 与 datasette-auth-github 不同，它不需要先在第三方服务配置 OAuth provider，部署更省事。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">15</span>
-    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/11/datasette-graphql/" target="_blank" rel="noopener">datasette-graphql 3.2a0</a></h3>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/" target="_blank" rel="noopener">GPT-6.3 Astra</a></h3>
   </div>
-  <div class="meta"><span class="tag">工具/发布</span><span>行业动态</span></div>
-  <div class="body"><p class="what">datasette-graphql 发布 3.2a0：与 Datasette Agent 可选集成，两者同装后 agent 获得帮助编写和测试 GraphQL 查询的工具（#110）。</p><p class="why"><b>为什么值得看</b> 属 alpha 版本；集成为可选，不装 Agent 时插件行为不变，适合先小范围试用。</p></div>
+  <div class="meta"><span class="tag">模型发布</span><span>行业动态</span></div>
+  <div class="body"><p class="what">行业动态介绍 GPT-6.3 Astra，称其为 OpenAI 2026 年最后一款旗舰；自报 Terminal-Bench 4.1 得分高于 Gemini 4 Neon 和 Claude Fable 5.2。</p><p class="why"><b>为什么值得看</b> 自报分数需谨慎，但单任务成本仅为 Fable 的十分之一；Artificial Analysis 仍将 Fable 5.2 Max 排在前一分。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">16</span>
-    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/" target="_blank" rel="noopener">Unpatched critical vulnerabilities in orjson</a></h3>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" target="_blank" rel="noopener">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a></h3>
   </div>
-  <div class="meta"><span class="tag">安全/漏洞</span><span>行业动态</span></div>
-  <div class="body"><p class="what">Trail of Bits 在 Python/C JSON 解析库 orjson 中发现严重漏洞，但未能推动维护者发布修复版本，目前无补丁。</p><p class="why"><b>为什么值得看</b> 若用 orjson 解析不可信来源的 JSON（该库的常见用法），需立即隔离或替换。</p></div>
-</article></section>
-<section class="section"><h2>中文圈<span class="count">8</span></h2><article class="item">
-  <div class="item-head">
-    <span class="rank">17</span>
-    <h3 class="title"><a href="https://www.qbitai.com/2026/12/516705.html" target="_blank" rel="noopener">听懂，正在成为端侧智能的“第一瓶颈”</a></h3>
-  </div>
-  <div class="meta"><span class="tag">端侧智能</span><span>中文圈</span></div>
-  <div class="body"><p class="what">该文提出，听懂正在成为端侧智能的“第一瓶颈”，并从 Token 生产到 Token 应用划分家庭 AI 的价值分水岭，认为关键在“最后一米”。</p><p class="why"><b>为什么值得看</b> 提示端侧产品的竞争重心可能从模型能力转向交互理解与实际落地环节。</p></div>
+  <div class="meta"><span class="tag">工具/插件</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Advent 第 11 天：datasette-graphql 插件为 Datasette 增加 GraphQL 端点，可对 SQLite 数据执行 GraphQL 查询；新版支持 Datasette Agent 辅助构造查询。</p><p class="why"><b>为什么值得看</b> 把 AI 辅助限制在查询构造环节，是 agent 嵌入现有工具链的低风险做法，值得参考。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
-    <span class="rank">18</span>
-    <h3 class="title"><a href="https://www.qbitai.com/2026/12/516677.html" target="_blank" rel="noopener">京东这个Personal Agent，已经进化到替我尽孝了</a></h3>
+    <span class="rank">17</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/11/datasette-graphql/" target="_blank" rel="noopener">datasette-graphql 3.2a0</a></h3>
   </div>
-  <div class="meta"><span class="tag">商业/Agent</span><span>中文圈</span></div>
-  <div class="body"><p class="what">作者称京东的 Personal Agent 已经“进化到替我尽孝”，特点是借助京东自有生态形成了闭环。</p><p class="why"><b>为什么值得看</b> 电商系 Agent 依托自有生态做闭环，是观察 Agent 商业化路径的一个样本。</p></div>
+  <div class="meta"><span class="tag">工具集成</span><span>行业动态</span></div>
+  <div class="body"><p class="what">datasette-graphql 3.2a0 发布，可选集成 Datasette Agent：两者同时安装后，agent 获得撰写与测试 GraphQL 查询的工具（#110），作者在 advent 视频中做了演示。</p><p class="why"><b>为什么值得看</b> 把 GraphQL 查询的编写与验证交给 agent 自测，可减少手工调试成本，Datasette 用户值得关注。</p></div>
+</article></section>
+<section class="section"><h2>中文圈<span class="count">7</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">18</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/516705.html" target="_blank" rel="noopener">听懂，正在成为端侧智能的“第一瓶颈”</a></h3>
+  </div>
+  <div class="meta"><span class="tag">端侧AI</span><span>中文圈</span></div>
+  <div class="body"><p class="what">文章讨论家庭 AI 从 Token 生产到 Token 应用的价值分水岭在“最后一米”，认为“听懂”正在成为端侧智能的第一瓶颈。</p><p class="why"><b>为什么值得看</b> 端侧落地的关键瓶颈从算力转向交互理解，做语音与家庭场景的开发者需留意这一判断。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">19</span>
-    <h3 class="title"><a href="https://www.qbitai.com/2026/12/516713.html" target="_blank" rel="noopener">通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027</a></h3>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1264279#reply9" target="_blank" rel="noopener">还有必要用高级模型设计，用低级模型实现吗？</a></h3>
   </div>
-  <div class="meta"><span class="tag">机器人</span><span>中文圈</span></div>
-  <div class="body"><p class="what">酷哇科技在 MEET2027 上提出，通用大模型之外机器人还需“养成”物理直觉，并强调机器人必须及时应对变化。</p><p class="why"><b>为什么值得看</b> 说明具身智能难以直接靠通用大模型迁移，物理直觉与实时响应仍需单独训练。</p></div>
+  <div class="meta"><span class="tag">模型选型</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者用 GPT 设计、Grok/DeepSeek 实现代码、GPT 验收，因头部模型差距拉大，担心低级模型的实现能力成为最终效果的瓶颈，考虑直接买更大套餐一把梭。</p><p class="why"><b>为什么值得看</b> 多模型分工的收益边界取决于弱模型的实现能力，需评估它是否反而拖慢整体产出。</p><div class="authors">biuuuuu</div></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">20</span>
-    <h3 class="title"><a href="https://www.qbitai.com/2026/12/516571.html" target="_blank" rel="noopener">刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜</a></h3>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1264288#reply2" target="_blank" rel="noopener">累了，每天被各种 AI 资讯推着走</a></h3>
   </div>
-  <div class="meta"><span class="tag">视频生成</span><span>中文圈</span></div>
-  <div class="body"><p class="what">国产 AI 视频模型 SenseNova Realita 实现 24 小时直播，并称生成 1 分钟的成本比离线生成 1 秒还低。</p><p class="why"><b>为什么值得看</b> 成本结构反转意味着实时视频生成可能进入可规模化的直播场景。</p></div>
+  <div class="meta"><span class="tag">社区讨论</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者感叹每天被 AI 资讯推着走：忙着试新模型效果、赶在额度重置前把额度用完，回头看生活变化有限，精力却实实在在在被消耗。</p><p class="why"><b>为什么值得看</b> 提醒开发者把注意力当作资源管理，别让模型发布节奏替自己决定每天做什么。</p><div class="authors">dygod018</div></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">21</span>
-    <h3 class="title"><a href="https://www.qbitai.com/2026/12/516721.html" target="_blank" rel="noopener">Qwen-SVG离大谱，连声音都能Coding了</a></h3>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1264283#reply15" target="_blank" rel="noopener">为什么全是讨论 gpt 没有 Claude</a></h3>
   </div>
-  <div class="meta"><span class="tag">多模态</span><span>中文圈</span></div>
-  <div class="body"><p class="what">Qwen-SVG 被形容为“离大谱”，除 SVG 外还能用纯代码 Coding 出有声视频。</p><p class="why"><b>为什么值得看</b> 把视频与音频统一为代码输出，为多模态生成提供了另一条技术路线。</p></div>
+  <div class="meta"><span class="tag">模型选型</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者发帖问为什么讨论几乎都集中在 GPT、很少提 Claude，并指出不少场景其实可以稳定用 Claude，有些环境已经运行很长时间。</p><p class="why"><b>为什么值得看</b> 讨论热度不等于可用性，选型应按自己环境实测，而不是跟风社区话题。</p><div class="authors">cl1126365</div></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">22</span>
-    <h3 class="title"><a href="https://www.qbitai.com/2026/12/516549.html" target="_blank" rel="noopener">无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地</a></h3>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1264289#reply10" target="_blank" rel="noopener">年初我还在嘲笑用 ai 剪辑视频的人</a></h3>
   </div>
-  <div class="meta"><span class="tag">商业/端侧</span><span>中文圈</span></div>
-  <div class="body"><p class="what">无问芯穹中标 2026 年广东产互中试基地深圳 AI+PC 新建工程，金额约 1234 万元（不含税），聚焦端云协同、AI Agent、端侧模型与整机推理优化。</p><p class="why"><b>为什么值得看</b> 端侧项目以整机推理与端云协同为交付内容，反映端侧智能的一种采购形态。</p></div>
+  <div class="meta"><span class="tag">视频剪辑</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者年初认为用 AI 剪辑视频太浪费 token、得不偿失，如今用 6.3Astra 剪辑流畅、效果好，甚至不用剪辑软件就能完成。</p><p class="why"><b>为什么值得看</b> 视频剪辑这类重交互任务的效果提升，会改变创作者对 token 成本的权衡。</p><div class="authors">jko123</div></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">23</span>
-    <h3 class="title"><a href="https://www.v2ex.com/t/1264149#reply3" target="_blank" rel="noopener">google 账号家庭组多个 pro 账号，antigravity 额度可以叠加吗？</a></h3>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1264249#reply14" target="_blank" rel="noopener">deepseek 被盗刷了！</a></h3>
   </div>
-  <div class="meta"><span class="tag">工具/问答</span><span>中文圈</span></div>
-  <div class="body"><p class="what">有用户提问：Google 账号家庭组下多个 Pro 账号的 antigravity 额度能否叠加；其主力仍是 GPT，antigravity 主要用来调用 GPT，偶尔额度不够。</p><p class="why"><b>为什么值得看</b> 反映借第三方客户端调用其他模型的实际用法，也暴露额度规则不清晰。</p><div class="authors">Saunak</div></div>
+  <div class="meta"><span class="tag">安全</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者一个早期测试 key 没有删除，过去一个月被人狂刷，有几天一天掉几十，泄漏途径不明，提醒大家常看 key 的使用量。</p><p class="why"><b>为什么值得看</b> 闲置的测试 key 是常见盗刷入口，应定期清理、监控用量并设置额度告警。</p><div class="authors">cirenbucunzai</div></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">24</span>
-    <h3 class="title"><a href="https://www.v2ex.com/t/1264095#reply21" target="_blank" rel="noopener">从我被喝茶 到闲鱼正式不允许境外 AI 服务 还不到一周</a></h3>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1264269#reply1" target="_blank" rel="noopener">把我的美卡账户链接到了 Claude</a></h3>
   </div>
-  <div class="meta"><span class="tag">安全/合规</span><span>中文圈</span></div>
-  <div class="body"><p class="what">作者称因触发境外 Apple ID 关键词被要求删除相关链接，次日又被要求删除境外 AI 链接；对方提到闲鱼等平台会逐步下架，不到一周闲鱼即公告禁止境外 AI 服务。</p><p class="why"><b>为什么值得看</b> 导航站与二手平台的境外 AI 服务供给正在收紧，相关分发渠道需重估合规风险。</p><div class="authors">laov2</div></div>
+  <div class="meta"><span class="tag">账户安全</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者称已把美卡账户链接到 Claude，让它帮忙打理账户，并自嘲“不怕死的来了”，帖中附有截图链接。</p><p class="why"><b>为什么值得看</b> 把金融账户交给模型操作风险极高，涉及凭据泄露与不可逆交易，宜谨慎看待。</p><div class="authors">Orz888</div></div>
 </article></section>
-<div class="takeaway"><div class="lbl">今日判断</div><p>看模型别只信自报基准，需把第三方指数与单位任务成本并列比较。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>3 次模型调用</span><span>$0.0042</span><span>生成于 2026-12-12 20:18</span><span><a href="index.html">最新一期</a></span></footer>
+<div class="takeaway"><div class="lbl">今日判断</div><p>Home Assistant 的 orjson 漏洞应立即升级；编译期内存安全与自主渗透测试两条线值得跟进。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>3 次模型调用</span><span>$0.0046</span><span>生成于 2026-12-13 17:58</span><span><a href="index.html">最新一期</a></span></footer>
 </div>
 </body>
 </html>

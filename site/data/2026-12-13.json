@@ -1,0 +1,458 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13 17:58",
+  "lede": "今日 HN 热议偏向“校验”：编译期内存安全检查、阿尔茨海默论文图像复用、黎曼假设讨论；开源侧则是自主渗透测试与聊天机器人编排。",
+  "takeaway": "Home Assistant 的 orjson 漏洞应立即升级；编译期内存安全与自主渗透测试两条线值得跟进。",
+  "degraded": false,
+  "usage": {
+    "requests": 3,
+    "failures": 0,
+    "prompt_tokens": 3294,
+    "completion_tokens": 6914,
+    "cache_hit_tokens": 0,
+    "cost_usd": 0.004642,
+    "peak": false
+  },
+  "sources": [
+    {
+      "source": "hn",
+      "category": "社区热议",
+      "got": 13,
+      "error": null
+    },
+    {
+      "source": "github-trending",
+      "category": "开源趋势",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "arxiv",
+      "category": "论文速递",
+      "got": 20,
+      "error": null
+    },
+    {
+      "source": "hf-blog",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "simonwillison",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "qbitai",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    },
+    {
+      "source": "v2ex",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "title": "Ask HN: What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-12T14:19:14+00:00",
+      "points": 394,
+      "score": 3.2264,
+      "summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing) A few that I like other than the ones above are Pan by Knut Hamsun - fiction/philosohy\nEmilia Galotti - Play/fiction Main criteria is overlooked and extremely interesting.",
+      "authors": [],
+      "analysis": {
+        "what": "HN 394 分的提问帖征集“被忽视又极有趣”的冷门书，回帖举例含 Asimov 化学史、Lessing《Ernst and Falk》、Hamsun《Pan》与剧本《Emilia Galotti》。",
+        "why": "纯读书清单，没有技术结论，但适合补充跨领域背景；发帖者强调的标准是“被忽视但极有趣”。",
+        "tag": "社区/阅读"
+      }
+    },
+    {
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-13T05:21:47+00:00",
+      "points": 137,
+      "score": 2.9871,
+      "summary": "A static analyzer built into Clang that checks C and C++ for memory safety at compile time.",
+      "authors": [],
+      "analysis": {
+        "what": "一条 137 分的讨论指向内置于 Clang 的静态分析器，可在编译期对 C 和 C++ 代码做内存安全检查。",
+        "why": "若成熟，内存安全不必依赖更换语言或运行时；需关注误报率与对现有构建流程的侵入程度。",
+        "tag": "安全/编译器"
+      }
+    },
+    {
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-12T21:44:48+00:00",
+      "points": 528,
+      "score": 2.9606,
+      "summary": "While I'm working mostly on a thorough audit of the astrophysics literature, I decided to point my science error discovery engine at another field, and picked Alzheimer's research. Already wracked by scandal, I thought the odds of additional sloppiness and/or fraud would be quite",
+      "authors": [],
+      "analysis": {
+        "what": "研究者把科学错误发现引擎从天体物理文献转向阿尔茨海默症研究，在论文中发现被重复使用的图像；该领域此前已受丑闻困扰。",
+        "why": "自动化图像复用检测可规模化复用，提示论文审计正从人工举报转向工具驱动。",
+        "tag": "论文/科研诚信"
+      }
+    },
+    {
+      "title": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-12T22:48:46+00:00",
+      "points": 371,
+      "score": 2.9292,
+      "summary": "openai/math family 384: ERH for Dedekind zeta functions, RH, GRH for primitive Dirichlet characters, Hecke and Artin L-functions",
+      "authors": [],
+      "analysis": {
+        "what": "一条 371 分的数学讨论题为扩展黎曼假设，摘要列出 Dedekind zeta 函数的 ERH、RH，原始 Dirichlet 特征的 GRH，以及 Hecke 与 Artin L-函数。",
+        "why": "涉及数论中多个 L-函数族的相关猜想，适合想厘清 ERH 与 GRH 关系的人跟进原始讨论。",
+        "tag": "数学/论文"
+      }
+    },
+    {
+      "title": "Installing PWA just became way easier",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-13T00:21:40+00:00",
+      "points": 191,
+      "score": 2.84,
+      "summary": "The web is a great platform for building, discovering, and using applications. That",
+      "authors": [],
+      "analysis": {
+        "what": "一条 191 分的帖子称安装 PWA 变得容易得多，摘要只强调 Web 是构建、发现和使用应用的良好平台。",
+        "why": "若安装门槛下降，Web 应用与原生应用的分发差距会进一步缩小，值得关注浏览器侧的具体变化。",
+        "tag": "Web/工具"
+      }
+    },
+    {
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-12T17:04:55+00:00",
+      "points": 231,
+      "score": 2.79,
+      "summary": "Update to Home Assistant 2026.12.2 now to fix critical vulnerabilities in the orjson library. Learn how to update and what it means for remote access.",
+      "authors": [],
+      "analysis": {
+        "what": "Home Assistant 发布 2026.12.2，修复 orjson 库中的严重漏洞，官方建议立即升级，并说明了更新方式及对远程访问的影响。",
+        "why": "自托管智能家居常暴露在公网，orjson 属基础依赖，需尽快核对版本并复查远程访问配置。",
+        "tag": "安全/开源"
+      }
+    },
+    {
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 2.6345,
+      "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.\nARTEX\nAutonomous penetration testing that keeps its receipts.\nSelf-hosted multi-agent offensive security.",
+      "authors": [],
+      "analysis": {
+        "what": "ARTEX 是自托管、模型无关的 AI 自主渗透测试系统，强调多智能体与“有证据”的发现结果，AGPL-3.0，为 Autumn-27/ARTEX 的社区延续。",
+        "why": "把渗透测试交给 agent 并要求结果可复核，是攻防工具的新形态；自托管便于在受控环境评估。",
+        "tag": "开源/安全"
+      }
+    },
+    {
+      "title": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 2.3617,
+      "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica\nAI agents that work in your chats.\nBring AI assistants into Slack, Discord, Telegr…",
+      "authors": [],
+      "analysis": {
+        "what": "LangBot 将 AI agent 接入 Slack、Discord、Telegram、微信、飞书、钉钉、QQ 等聊天平台，提供工作流、Agent、知识库编排与插件系统，并对接多种模型与 Dify、n8n。",
+        "why": "多平台适配是聊天机器人的主要成本，此类项目可省去重复对接；需评估插件权限与运维负担。",
+        "tag": "开源/Agent"
+      }
+    },
+    {
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.676,
+      "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings\nsecurity-audit\nA coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox.\nThis is the skill that seeded Cloudflar…",
+      "authors": [],
+      "analysis": {
+        "what": "Cloudflare 开源一个 coding-agent skill：对整个代码库做多阶段安全审计，输出机器可读的结论，并在 CI 中用这次审计的结果复核每一次改动。",
+        "why": "它还提供六阶段、由隔离 agent 在沙箱复现漏洞的工作流，比一次性扫描更接近真实审计，可以拆开自用。",
+        "tag": "安全审计"
+      }
+    },
+    {
+      "title": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.6506,
+      "summary": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀\nGPUI\nWhat is GPUI?\nGPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta . It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and open source under Apache-2.0.\nPre-1.0 Status\nGPUI is pre-1.0 and evolves actively alongsid…",
+      "authors": [],
+      "analysis": {
+        "what": "Zed 团队开源 GPUI：一个 GPU 加速的 Rust UI 框架，混合 immediate 与 retained 两种模式，支持 macOS、Windows、Linux 以及 WebAssembly 浏览器。",
+        "why": "项目仍处于 pre-1.0，API 会变动；适合想复用 Zed 渲染栈做跨端桌面 UI 的 Rust 项目。",
+        "tag": "开源框架"
+      }
+    },
+    {
+      "title": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.5745,
+      "summary": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.\nOpenBot\nAI coworkers. Ready for the enterprise.\nA modular, self-hostable workspace for AI coworkers.\nChoose your models. Bring your agents.",
+      "authors": [],
+      "analysis": {
+        "what": "CopilotKit 开源 OpenBot，定位为闭源 AI bot 的自托管替代，称已 production-ready、可完全定制，支持任意 agent、模型和工具。",
+        "why": "对企业来说，关键是可自托管并接入任意模型，避免绑定单一厂商；实际能力仍需看代码验证。",
+        "tag": "开源/商业"
+      }
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.5745,
+      "summary": "The agent that grows with you\nHermes Agent ☤\nHermes Agent | Hermes Desktop\nThe self-improving AI agent built by Nous Research . It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions.",
+      "authors": [],
+      "analysis": {
+        "what": "Nous Research 的 Hermes Agent 主打自我改进：内置学习回路，从经验中生成 skills 并在使用中改进，检索自己的历史对话，跨会话累积用户模型。",
+        "why": "自建 skill 与长期记忆是当前 agent 差异化的重点，可以观察它如何把这类能力做进工程实现。",
+        "tag": "Agent 框架"
+      }
+    },
+    {
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-12T23:35:39+00:00",
+      "points": 0,
+      "score": 1.4927,
+      "summary": "Release: datasette-auth-atproto 0.1\nA new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.\nThe experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in pr…",
+      "authors": [],
+      "analysis": {
+        "what": "Datasette 新插件 datasette-auth-atproto 0.1 发布，可以用 Bluesky 账号或其他兼容 AT Protocol 的身份登录任意 Datasette 实例。",
+        "why": "身份采用 URL 式 handle，登录流程不需要先注册 OAuth 提供方，降低了自托管服务的登录门槛。",
+        "tag": "身份认证"
+      }
+    },
+    {
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-12T23:54:53+00:00",
+      "points": 0,
+      "score": 1.1545,
+      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)\nThis video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.\nUnlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service.…",
+      "authors": [],
+      "analysis": {
+        "what": "Advent 第 12 天视频介绍 datasette-auth-atproto：为 Datasette 加上 Sign in with Bluesky，并讲解 Datasette 权限模型入门。",
+        "why": "与 datasette-auth-github 不同，它不需要先在第三方服务配置 OAuth provider，部署更省事。",
+        "tag": "权限/认证"
+      }
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-11T22:30:41+00:00",
+      "points": 0,
+      "score": 1.0775,
+      "summary": "GPT-6.3 Astra\nPresumably OpenAI's last flagship model of 2026? It looks like it's a really good one.\nOpenAI's self-reported benchmarks are strong\nOn Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.\nArtificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6.",
+      "authors": [],
+      "analysis": {
+        "what": "行业动态介绍 GPT-6.3 Astra，称其为 OpenAI 2026 年最后一款旗舰；自报 Terminal-Bench 4.1 得分高于 Gemini 4 Neon 和 Claude Fable 5.2。",
+        "why": "自报分数需谨慎，但单任务成本仅为 Fable 的十分之一；Artificial Analysis 仍将 Fable 5.2 Max 排在前一分。",
+        "tag": "模型发布"
+      }
+    },
+    {
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-11T23:52:35+00:00",
+      "points": 0,
+      "score": 0.9912,
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)\nThe datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.\nThe latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries.\nThis video demonstrates datasette-graphql and Datasette Agent i…",
+      "authors": [],
+      "analysis": {
+        "what": "Advent 第 11 天：datasette-graphql 插件为 Datasette 增加 GraphQL 端点，可对 SQLite 数据执行 GraphQL 查询；新版支持 Datasette Agent 辅助构造查询。",
+        "why": "把 AI 辅助限制在查询构造环节，是 agent 嵌入现有工具链的低风险做法，值得参考。",
+        "tag": "工具/插件"
+      }
+    },
+    {
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-11T21:16:05+00:00",
+      "points": 0,
+      "score": 0.9219,
+      "summary": "Release: datasette-graphql 3.2a0\nOptional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110\nDemonstrated in my latest advent video .\nTags: datasette , graphql",
+      "authors": [],
+      "analysis": {
+        "what": "datasette-graphql 3.2a0 发布，可选集成 Datasette Agent：两者同时安装后，agent 获得撰写与测试 GraphQL 查询的工具（#110），作者在 advent 视频中做了演示。",
+        "why": "把 GraphQL 查询的编写与验证交给 agent 自测，可减少手工调试成本，Datasette 用户值得关注。",
+        "tag": "工具集成"
+      }
+    },
+    {
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-12T02:52:20+00:00",
+      "points": 0,
+      "score": 0.8131,
+      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "authors": [],
+      "analysis": {
+        "what": "文章讨论家庭 AI 从 Token 生产到 Token 应用的价值分水岭在“最后一米”，认为“听懂”正在成为端侧智能的第一瓶颈。",
+        "why": "端侧落地的关键瓶颈从算力转向交互理解，做语音与家庭场景的开发者需留意这一判断。",
+        "tag": "端侧AI"
+      }
+    },
+    {
+      "title": "还有必要用高级模型设计，用低级模型实现吗？",
+      "url": "https://www.v2ex.com/t/1264279#reply9",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-13T06:21:25+00:00",
+      "points": 0,
+      "score": 1.4781,
+      "summary": "看过有人分享过用 Claude+GPT+Gemini 合作开发的。我没有那么豪，所以我是 GPT 设计，让 Grok/Deepseek 去实现代码，最后 GPT 再来验收。\n但是现在头部三家拉开的差距越来越大，我担心现在这种方式，是否低级模型的实现能力会是最终效果的瓶颈？如果这样，那还不如狠狠心直接买更大的套餐，直接 GPT 一把梭了？",
+      "authors": [
+        "biuuuuu"
+      ],
+      "analysis": {
+        "what": "作者用 GPT 设计、Grok/DeepSeek 实现代码、GPT 验收，因头部模型差距拉大，担心低级模型的实现能力成为最终效果的瓶颈，考虑直接买更大套餐一把梭。",
+        "why": "多模型分工的收益边界取决于弱模型的实现能力，需评估它是否反而拖慢整体产出。",
+        "tag": "模型选型"
+      }
+    },
+    {
+      "title": "累了，每天被各种 AI 资讯推着走",
+      "url": "https://www.v2ex.com/t/1264288#reply2",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-13T07:29:06+00:00",
+      "points": 0,
+      "score": 1.1324,
+      "summary": "忙着试新模型效果，忙着赶在重置前蹬完额度。\n可回头看，生活又带来了什么变化呢，精力确实实在在被消耗了。\nAI 时代，注意力才是最宝贵的资源。",
+      "authors": [
+        "dygod018"
+      ],
+      "analysis": {
+        "what": "作者感叹每天被 AI 资讯推着走：忙着试新模型效果、赶在额度重置前把额度用完，回头看生活变化有限，精力却实实在在在被消耗。",
+        "why": "提醒开发者把注意力当作资源管理，别让模型发布节奏替自己决定每天做什么。",
+        "tag": "社区讨论"
+      }
+    },
+    {
+      "title": "为什么全是讨论 gpt 没有 Claude",
+      "url": "https://www.v2ex.com/t/1264283#reply15",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-13T06:44:28+00:00",
+      "points": 0,
+      "score": 1.0812,
+      "summary": "程序员 - @cl1126365 - 很多其实是可以稳定用 Claude 的啊，有些环境做好都运行漫长时间了",
+      "authors": [
+        "cl1126365"
+      ],
+      "analysis": {
+        "what": "作者发帖问为什么讨论几乎都集中在 GPT、很少提 Claude，并指出不少场景其实可以稳定用 Claude，有些环境已经运行很长时间。",
+        "why": "讨论热度不等于可用性，选型应按自己环境实测，而不是跟风社区话题。",
+        "tag": "模型选型"
+      }
+    },
+    {
+      "title": "年初我还在嘲笑用 ai 剪辑视频的人",
+      "url": "https://www.v2ex.com/t/1264289#reply10",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-13T07:40:04+00:00",
+      "points": 0,
+      "score": 1.0181,
+      "summary": "但是认为用 ai 剪辑视频太浪费 token 了，得不偿失\n但是现在用 6.3Astra 剪辑视频真的太流畅了，效果又好，甚至不需要剪辑软件直接就完成了\nAI 发展实在太快了",
+      "authors": [
+        "jko123"
+      ],
+      "analysis": {
+        "what": "作者年初认为用 AI 剪辑视频太浪费 token、得不偿失，如今用 6.3Astra 剪辑流畅、效果好，甚至不用剪辑软件就能完成。",
+        "why": "视频剪辑这类重交互任务的效果提升，会改变创作者对 token 成本的权衡。",
+        "tag": "视频剪辑"
+      }
+    },
+    {
+      "title": "deepseek 被盗刷了！",
+      "url": "https://www.v2ex.com/t/1264249#reply14",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-13T03:35:31+00:00",
+      "points": 0,
+      "score": 1.0114,
+      "summary": "较早前的一个测试 key 没有删，今天突然收到余额提醒，早上一查，过去一个月这个 key 被人狂刷，有几天一天掉几十。也不知道怎么泄漏的。\n花钱买教训了，传不了图，仅提醒一下大伙，经常还是看一下 key 的使用量。",
+      "authors": [
+        "cirenbucunzai"
+      ],
+      "analysis": {
+        "what": "作者一个早期测试 key 没有删除，过去一个月被人狂刷，有几天一天掉几十，泄漏途径不明，提醒大家常看 key 的使用量。",
+        "why": "闲置的测试 key 是常见盗刷入口，应定期清理、监控用量并设置额度告警。",
+        "tag": "安全"
+      }
+    },
+    {
+      "title": "把我的美卡账户链接到了 Claude",
+      "url": "https://www.v2ex.com/t/1264269#reply1",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-13T05:31:19+00:00",
+      "points": 0,
+      "score": 0.9097,
+      "summary": "Claude - @Orz888 - 不怕死的来了，尝试让 Claude 帮我打理账户。![Image](https://i.mji.rip/2026/12/13/d0e0ed2456dc9a0ba1b3150504d4a2c4.jp",
+      "authors": [
+        "Orz888"
+      ],
+      "analysis": {
+        "what": "作者称已把美卡账户链接到 Claude，让它帮忙打理账户，并自嘲“不怕死的来了”，帖中附有截图链接。",
+        "why": "把金融账户交给模型操作风险极高，涉及凭据泄露与不可逆交易，宜谨慎看待。",
+        "tag": "账户安全"
+      }
+    }
+  ]
+}

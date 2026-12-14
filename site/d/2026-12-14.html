@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>每日技术简报 · 2026-12-14</title>
+<meta property="og:title" content="每日技术简报 · 2026-12-14">
+<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-12-14.html">
+<style>
+:root{
+  --ink:#14181f; --ink-2:#3d4653; --ink-3:#6b7686;
+  --bg:#fbfaf7; --card:#ffffff; --line:#e6e2da;
+  --accent:#0f62fe; --accent-soft:#e8f0ff;
+  --whale:#2b6cb0; --warm:#b45309;
+  --serif:"Iowan Old Style","Charter","Songti SC","Noto Serif CJK SC",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",
+         "Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:"SF Mono","JetBrains Mono",Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ink:#e9eaee; --ink-2:#b6bcc9; --ink-3:#8b94a5;
+    --bg:#0f1216; --card:#161a20; --line:#262b33;
+    --accent:#6ea8ff; --accent-soft:#1b2637; --whale:#7aa7d9; --warm:#e0a458; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px 72px}
+
+/* ── 报头 ── */
+header.top{padding:34px 0 22px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.masthead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.masthead h1{font-family:var(--serif);font-size:30px;margin:0;letter-spacing:-.4px}
+.masthead .date{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums}
+.masthead nav{margin-left:auto;font-size:13px;display:flex;gap:16px}
+.tagline{color:var(--ink-2);font-size:14px;margin-top:6px}
+
+/* ── 导语 ── */
+.lede{font-family:var(--serif);font-size:18.5px;line-height:1.72;color:var(--ink);
+  margin:0 0 26px;padding-left:16px;border-left:3px solid var(--accent)}
+.lede .lbl{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+
+/* ── 板块 ── */
+.section{margin:38px 0 0}
+.section h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600;margin:0 0 14px;padding-bottom:8px;
+  border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+.section h2 .count{font-variant-numeric:tabular-nums;color:var(--accent);
+  background:var(--accent-soft);border-radius:20px;padding:1px 8px;
+  font-size:11px;letter-spacing:0}
+
+/* ── 条目 ── */
+.item{padding:16px 0 18px;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:0}
+.item-head{display:flex;gap:10px;align-items:baseline}
+.rank{font-family:var(--mono);font-size:12px;color:var(--ink-3);
+  min-width:22px;padding-top:3px;font-variant-numeric:tabular-nums}
+.title{font-size:17px;font-weight:600;line-height:1.45;letter-spacing:-.1px;margin:0}
+.title a{color:var(--ink)}
+.title a:hover{color:var(--accent);text-decoration:none}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--ink-3);
+  margin:6px 0 0 32px;font-variant-numeric:tabular-nums}
+.meta .tag{color:var(--whale);background:var(--accent-soft);border-radius:4px;
+  padding:1px 7px;font-size:11px;font-weight:600;letter-spacing:.02em}
+.body{margin:8px 0 0 32px}
+.what{color:var(--ink-2);font-size:14.5px;margin:0}
+.why{color:var(--ink-2);font-size:13.5px;margin:7px 0 0;padding-left:11px;
+  border-left:2px solid var(--line)}
+.why b{color:var(--warm);font-weight:600;font-size:12px;letter-spacing:.06em}
+.raw{color:var(--ink-3);font-size:13.5px;margin:0}
+.authors{color:var(--ink-3);font-size:12.5px;margin-top:5px}
+
+/* ── 今日判断 / 页脚 ── */
+.takeaway{margin:44px 0 0;padding:20px 22px;background:var(--card);
+  border:1px solid var(--line);border-radius:10px}
+.takeaway .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--warm);font-weight:700}
+.takeaway p{margin:8px 0 0;font-size:15.5px;line-height:1.65}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--ink-3);display:flex;gap:16px;flex-wrap:wrap;
+  font-variant-numeric:tabular-nums}
+footer a{color:var(--ink-3);text-decoration:underline}
+.degraded{background:#fff8e6;border:1px solid #f0d9a8;color:#7a5a12;
+  padding:10px 14px;border-radius:8px;font-size:13px;margin-bottom:24px}
+@media (prefers-color-scheme: dark){.degraded{background:#2a2415;border-color:#4a3d1d;color:#e0bf7a}}
+
+/* ── 归档 ── */
+.arc-list{list-style:none;padding:0;margin:0}
+.arc-list li{display:flex;gap:14px;align-items:baseline;padding:11px 0;
+  border-bottom:1px solid var(--line);font-size:15px}
+.arc-list .d{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);min-width:88px}
+.arc-list .t{color:var(--ink-2);font-size:13.5px;margin-left:auto;text-align:right;
+  max-width:52%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:640px){
+  .masthead h1{font-size:24px}
+  .masthead nav{width:100%;margin-left:0}
+  .body,.meta{margin-left:0}
+  .rank{display:none}
+  .arc-list .t{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="masthead">
+    <h1>每日技术简报</h1>
+    <span class="date">2026 年 12 月 14 日 · 星期一</span>
+    <nav><a href="archive.html">归档</a><a href="feed.xml">RSS</a></nav>
+  </div>
+  <div class="tagline">AI · 开源 · 工程 —— 每天 5 分钟读完</div>
+</header><div class="lede"><span class="lbl">今日概述</span>今日 HN 热议围绕 Linux 向新硬件的移植（M4、M5 Mac 与骁龙平板）和 Rust 治理去中心化；开源趋势一侧则是能否把 coding agent 用于离线、私有场景与安全审计。</div>
+<section class="section"><h2>社区热议<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">01</span>
+    <h3 class="title"><a href="https://vurt.org/articles/leaving-canonical/" target="_blank" rel="noopener">I’m leaving Canonical and planning to support open source software in Namibia</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源</span><span>社区热议</span><span>HN 429 分</span></div>
+  <div class="body"><p class="what">作者在个人博客宣布，自己在 Canonical 的最后工作日是 2026 年 12 月 31 日，离职后计划在纳米比亚从事开源软件支持工作。该帖获 HN 429 分。</p><p class="why"><b>为什么值得看</b> Canonical 员工离职转向非洲本地开源生态，是观察开源人才流向与区域社区建设的样本。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">02</span>
+    <h3 class="title"><a href="https://nvd.nist.gov/vuln/detail/cve-2026-146431" target="_blank" rel="noopener">CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全</span><span>社区热议</span><span>HN 295 分</span></div>
+  <div class="body"><p class="what">条目给出编号 CVE-2026-146431 的 Dropbear SSH 漏洞标题，指其时间侧信道可被用于提取 ECDSA 私钥；原文未提供摘要。</p><p class="why"><b>为什么值得看</b> SSH 实现的时序泄露直接影响密钥安全，管理 Dropbear 的嵌入式与运维团队应关注该编号。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">03</span>
+    <h3 class="title"><a href="https://gravitylinux.org/blog/m4-release/" target="_blank" rel="noopener">Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</a></h3>
+  </div>
+  <div class="meta"><span class="tag">系统</span><span>社区热议</span><span>HN 561 分</span></div>
+  <div class="body"><p class="what">Gravity Linux 项目进展更新称，已让 Linux 跑在 M4 Mac 上并支持 Vulkan 1.4，同时提到 M5 即将发布、Gravity Linux 将发版，作者称进展量大。</p><p class="why"><b>为什么值得看</b> Apple Silicon 上的 Linux 与 Vulkan 支持继续推进，对想在 M 系列设备上跑原生 Linux 的人有参考价值。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">04</span>
+    <h3 class="title"><a href="https://jyn.dev/rust-needs-to-decentralize/" target="_blank" rel="noopener">Rust Needs to Decentralize</a></h3>
+  </div>
+  <div class="meta"><span class="tag">社区</span><span>社区热议</span><span>HN 237 分</span></div>
+  <div class="body"><p class="what">文章主张 Rust 需要“去中心化”，讨论社区与项目治理应如何演进，作者认为无法阻止世界变化，但可以影响其变化方式。</p><p class="why"><b>为什么值得看</b> 治理结构是 Rust 近年争议焦点，此文可作为理解社区权力与决策机制讨论的入口。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">05</span>
+    <h3 class="title"><a href="https://news.ycombinator.com/item?id=50880426" target="_blank" rel="noopener">Ask HN: What are you working on? (December 2026)</a></h3>
+  </div>
+  <div class="meta"><span class="tag">社区</span><span>社区热议</span><span>HN 287 分</span></div>
+  <div class="body"><p class="what">每月一次的 Ask HN 征集帖，邀请读者分享当前在做的项目以及最近感兴趣的问题，评论者自发披露各自的业余与工作项目。</p><p class="why"><b>为什么值得看</b> 适合快速扫一眼同行在折腾什么，也是找小众工具和合作线索的低成本渠道。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">06</span>
+    <h3 class="title"><a href="https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md" target="_blank" rel="noopener">Native macOS on OnePlus Pad 2 Pro</a></h3>
+  </div>
+  <div class="meta"><span class="tag">逆向</span><span>社区热议</span><span>HN 196 分</span></div>
+  <div class="body"><p class="what">一份开源仓库记录在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS 的尝试，帖子在 HN 获得 196 分。</p><p class="why"><b>为什么值得看</b> 把 macOS 移植到非 Apple 的 ARM 硬件是硬核逆向与驱动工作，对移动设备改装爱好者有参考价值。</p></div>
+</article></section>
+<section class="section"><h2>开源趋势<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">07</span>
+    <h3 class="title"><a href="https://github.com/MervinPraison/PraisonAI" target="_blank" rel="noopener">MervinPraison/PraisonAI</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">PraisonAI 是 MIT 许可的 Python agent 框架，主打完全离线在你自己的电脑上运行 AI agent，面向强监管团队；项目称 2M+ 下载、9.3K stars、80+ 贡献者。</p><p class="why"><b>为什么值得看</b> 离线、私有部署的 agent 框架是合规场景的刚需，可对比其与主流托管方案的边界。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">08</span>
+    <h3 class="title"><a href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener">cloudflare/security-audit-skill</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Cloudflare 开源的 coding-agent skill：让 agent 审计整个代码库，产出可机器读取且经独立验证的结论，并在 CI 中按审计结果审查每次改动，还支持六阶段隔离 agent 沙箱复现流程。</p><p class="why"><b>为什么值得看</b> 把 agent 输出做成可验证、可进 CI 的审计流程，是 agent 工程化落地的一个具体范式。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">09</span>
+    <h3 class="title"><a href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener">DietrichGebert/ponytail</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/Agent</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Ponytail 让 AI agent 像“最懒的资深开发者”那样思考，第 5 版重写后自称代码量 -53%、耗时 -41%、成本 -26%、token -45%，且 98% 的风险逻辑附带测试。</p><p class="why"><b>为什么值得看</b> 用“少写代码”来约束 agent 输出，可作为极简编码 agent 的成本与质量参考指标。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">10</span>
+    <h3 class="title"><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">NousResearch/hermes-agent</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/Agent</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Nous Research 的 Hermes Agent 自称带内置学习循环：从经验生成 skill、在使用中改进、主动沉淀知识、检索自己的历史对话，并跨会话构建用户模型。</p><p class="why"><b>为什么值得看</b> 记忆与技能沉淀被做进 agent 本体，值得关注长期运行 agent 的架构选择。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">11</span>
+    <h3 class="title"><a href="https://github.com/abhinavxd/libredesk" target="_blank" rel="noopener">abhinavxd/libredesk</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/客服</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">libredesk 是开源、自托管的客服工作台，以单个二进制分发，支持 email、live chat 和 WhatsApp，定位为 Intercom、Zendesk、Chatwoot 的轻量替代。</p><p class="why"><b>为什么值得看</b> 单二进制把自托管门槛压到最低，适合想自控客服数据的中小团队评估。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">12</span>
+    <h3 class="title"><a href="https://github.com/antoniaci/blackbird" target="_blank" rel="noopener">antoniaci/blackbird</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/OSINT</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Blackbird 是 OSINT 工具，按用户名和邮箱在 600 多个平台搜索账号，并提供免费 AI 画像；它借用 WhatsMyName 等社区项目以压低误报、提高结果质量。</p><p class="why"><b>为什么值得看</b> 既是排查自身账号暴露面的工具，也提醒平台方注意账号枚举带来的风险。</p></div>
+</article></section>
+<section class="section"><h2>行业动态<span class="count">2</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">13</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/" target="_blank" rel="noopener">shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/Agent</span><span>行业动态</span></div>
+  <div class="body"><p class="what">shot-scraper 新增 video 命令（今年早些时候加入），用 YAML 描述对网页的动作序列并在执行时录成视频，目的是让 agent 为自己的工作过程生成视频。</p><p class="why"><b>为什么值得看</b> 给 agent 的操作留下可回看录像，便于验证过程、复现问题与对外演示。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">14</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" target="_blank" rel="noopener">GPT-6.3 Astra is a beast at video creation and 3D modeling</a></h3>
+  </div>
+  <div class="meta"><span class="tag">模型/多模态</span><span>行业动态</span></div>
+  <div class="body"><p class="what">该文称 OpenAI 新模型 GPT-6.3 Astra 全面可用约 48 小时，2D/3D 动画与建模能力突出，作者将分享自己的实验，并引用他人生成的“最 AI-slop 视频”案例。</p><p class="why"><b>为什么值得看</b> 属早期能力宣称，需等可复现样例与具体做法披露后再判断实际可用性。</p></div>
+</article></section>
+<section class="section"><h2>中文圈<span class="count">10</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">15</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/516918.html" target="_blank" rel="noopener">2026年度AI十大趋势发布｜量子位智库</a></h3>
+  </div>
+  <div class="meta"><span class="tag">趋势/智库</span><span>中文圈</span></div>
+  <div class="body"><p class="what">量子位智库发布 2026 年度 AI 十大趋势，摘要给出的核心命题是“如何组织智能”成为关键问题。</p><p class="why"><b>为什么值得看</b> 摘要只抛出一个判断，十项趋势的具体内容需查原文，可作后续选题线索。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">16</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/516837.html" target="_blank" rel="noopener">OpenAI证明π与e代数独立，只用21页</a></h3>
+  </div>
+  <div class="meta"><span class="tag">数学/模型</span><span>中文圈</span></div>
+  <div class="body"><p class="what">该文称 OpenAI 内部模型用 21 页证明了 π 与 e 的代数独立性，并称这是人类数学史上悬置百年的“世纪之问”。</p><p class="why"><b>为什么值得看</b> 成果被描述为内部模型产出，需等待证明文本公开与数学界审阅后再采信。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">17</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/516739.html" target="_blank" rel="noopener">GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2</a></h3>
+  </div>
+  <div class="meta"><span class="tag">模型发布</span><span>中文圈</span></div>
+  <div class="body"><p class="what">条目称 OpenAI 发布 GPT-6.3 Astra，卖点是原生音视频打通、24 小时持续思考，并宣称成本优于 Fable 5.2；奥特曼称 OpenAI 彻底回来了。</p><p class="why"><b>为什么值得看</b> 持续思考和音视频能力如果成立，会改变 agent 型长任务产品的形态；也需留意它的成本对比是否属实。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">18</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/516805.html" target="_blank" rel="noopener">经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027</a></h3>
+  </div>
+  <div class="meta"><span class="tag">算力观点</span><span>中文圈</span></div>
+  <div class="body"><p class="what">相干科技金贻荣在 MEET2027 演讲，称经典算力撞上物理墙，算力的下一场破局要回到物理底层，并提到量子计算会以双指数规律增长。</p><p class="why"><b>为什么值得看</b> 这是算力路线之争的产业观点，可作为评估量子计算时间表的参考，但具体数字未在条目中给出。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">19</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1264496#reply34" target="_blank" rel="noopener">关于冯骥称 GPT-6.3 惨绝人寰的一些看法</a></h3>
+  </div>
+  <div class="meta"><span class="tag">行业观察</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者 jimmyPeng 谈“冯骥称 GPT-6.3 惨绝人寰”一事，称看模型自己干活的过程输出是降维打击，但同时认为先进制程产能、组织惯性和物理世界摩擦让前沿 AI 覆盖率仍低。</p><p class="why"><b>为什么值得看</b> 它把情绪化评价拉回渗透率：真正的大冲击还早，这对判断行业节奏比感叹更有用。</p><div class="authors">jimmyPeng</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">20</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1264472#reply54" target="_blank" rel="noopener">今年出现了很多 IDE、编辑器类开源项目，大家体验下来哪个更适合看代码</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具推荐</span><span>中文圈</span></div>
+  <div class="body"><p class="what">用户 v2zzzzz 征集开源 IDE、编辑器体验，用于过一遍 AI 写的代码、偶尔改配置；提到 OpenIDEA、Lithe-IDEA、Winc、RSCode 等，并认为 OpenIDEA 偏重。</p><p class="why"><b>为什么值得看</b> 说明“读 AI 写的代码”已是独立需求场景，轻量、可审查的编辑器仍在空缺。</p><div class="authors">v2zzzzz</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">21</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1264491#reply8" target="_blank" rel="noopener">能远程和多 coding plan 切换的 Agent 有没有推荐呢？</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具链</span><span>中文圈</span></div>
+  <div class="body"><p class="what">用户想统一 GLM、Minimax、Cursor 等 coding plan 到一个 Agent 框架。他需要远程操作和 iOS 端，看重模型调用透明度与额度重置后自动续跑，但觉得现有选项都有小问题。</p><p class="why"><b>为什么值得看</b> 多订阅并行已成为常态，跨厂商 agent 框架、审计和额度自动化是真实但未解决的痛点。</p><div class="authors">xyzzyssd</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">22</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1264420#reply30" target="_blank" rel="noopener">claude 最近降智问题，有没有人遇到</a></h3>
+  </div>
+  <div class="meta"><span class="tag">模型质量</span><span>中文圈</span></div>
+  <div class="body"><p class="what">用户反馈 Claude 在 12 月 10 日和 14 日两次出现体验下滑：同样需求原来 30 分钟，现在要人工微调 3、4 小时，防御性思考更明显、执行更慢，还出现蓝紫配色。</p><p class="why"><b>为什么值得看</b> 模型版本波动会直接改变开发节奏，生产流程需要能快速发现并回退的能力。</p><div class="authors">DemonMUL</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">23</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1264468#reply18" target="_blank" rel="noopener">十年敲键盘，一朝学搬砖</a></h3>
+  </div>
+  <div class="meta"><span class="tag">职业焦虑</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者称把整件事用一句话交给 GPT 6.3，对方直接交付成品而非片段，于是感慨十年敲代码是否要改成搬砖，并问程序员转行做什么。</p><p class="why"><b>为什么值得看</b> 交付粒度从代码片段变成完整成品，这比“模型变强”更具体；可以据此看自身工作在产品链路中的环节。</p><div class="authors">gmsecnn</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">24</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1264444#reply45" target="_blank" rel="noopener">6.3 astra 比 gemini neon 强很多吗，是否有必要跳车</a></h3>
+  </div>
+  <div class="meta"><span class="tag">订阅选择</span><span>中文圈</span></div>
+  <div class="body"><p class="what">用户比较 6.3 Astra 与 gemini neon，两者同为 100 刀订阅，neon 即将到期且基本用不完，看中多模态；但自己上次用 6 Astra 的 100 刀额度，不重置根本不够用。</p><p class="why"><b>为什么值得看</b> 订阅决策真正要看的是额度消耗速度和是否重置，功能清单不是关键；多模态是否值切换，还需对照自己的额度。</p><div class="authors">myworld710</div></div>
+</article></section>
+<div class="takeaway"><div class="lbl">今日判断</div><p>coding agent 正被推向安全审计与离线私有部署，关键看结论能否被独立复现和验证。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>3 次模型调用</span><span>$0.0035</span><span>生成于 2026-12-14 18:40</span><span><a href="index.html">最新一期</a></span></footer>
+</div>
+</body>
+</html>

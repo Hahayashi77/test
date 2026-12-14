@@ -1,0 +1,458 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14 18:40",
+  "lede": "今日 HN 热议围绕 Linux 向新硬件的移植（M4、M5 Mac 与骁龙平板）和 Rust 治理去中心化；开源趋势一侧则是能否把 coding agent 用于离线、私有场景与安全审计。",
+  "takeaway": "coding agent 正被推向安全审计与离线私有部署，关键看结论能否被独立复现和验证。",
+  "degraded": false,
+  "usage": {
+    "requests": 3,
+    "failures": 0,
+    "prompt_tokens": 3300,
+    "completion_tokens": 4962,
+    "cache_hit_tokens": 0,
+    "cost_usd": 0.003472,
+    "peak": false
+  },
+  "sources": [
+    {
+      "source": "hn",
+      "category": "社区热议",
+      "got": 17,
+      "error": null
+    },
+    {
+      "source": "github-trending",
+      "category": "开源趋势",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "arxiv",
+      "category": "论文速递",
+      "got": 20,
+      "error": null
+    },
+    {
+      "source": "hf-blog",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "simonwillison",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "qbitai",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    },
+    {
+      "source": "v2ex",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-13T23:31:19+00:00",
+      "points": 429,
+      "score": 3.5584,
+      "summary": "13th December 2026\nMy last day at Canonical will be 31st December 2026.",
+      "authors": [],
+      "analysis": {
+        "what": "作者在个人博客宣布，自己在 Canonical 的最后工作日是 2026 年 12 月 31 日，离职后计划在纳米比亚从事开源软件支持工作。该帖获 HN 429 分。",
+        "why": "Canonical 员工离职转向非洲本地开源生态，是观察开源人才流向与区域社区建设的样本。",
+        "tag": "开源"
+      }
+    },
+    {
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-14T00:31:21+00:00",
+      "points": 295,
+      "score": 3.1419,
+      "summary": "",
+      "authors": [],
+      "analysis": {
+        "what": "条目给出编号 CVE-2026-146431 的 Dropbear SSH 漏洞标题，指其时间侧信道可被用于提取 ECDSA 私钥；原文未提供摘要。",
+        "why": "SSH 实现的时序泄露直接影响密钥安全，管理 Dropbear 的嵌入式与运维团队应关注该编号。",
+        "tag": "安全"
+      }
+    },
+    {
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-13T19:39:58+00:00",
+      "points": 561,
+      "score": 2.8306,
+      "summary": "December 13, 2026\nSince the last Gravity Linux progress update, we have made a comical amount of\nprogress",
+      "authors": [],
+      "analysis": {
+        "what": "Gravity Linux 项目进展更新称，已让 Linux 跑在 M4 Mac 上并支持 Vulkan 1.4，同时提到 M5 即将发布、Gravity Linux 将发版，作者称进展量大。",
+        "why": "Apple Silicon 上的 Linux 与 Vulkan 支持继续推进，对想在 M 系列设备上跑原生 Linux 的人有参考价值。",
+        "tag": "系统"
+      }
+    },
+    {
+      "title": "Rust Needs to Decentralize",
+      "url": "https://jyn.dev/rust-needs-to-decentralize/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-13T15:46:35+00:00",
+      "points": 237,
+      "score": 2.7306,
+      "summary": "we can't stop the world from changing, but we can influence how it changes",
+      "authors": [],
+      "analysis": {
+        "what": "文章主张 Rust 需要“去中心化”，讨论社区与项目治理应如何演进，作者认为无法阻止世界变化，但可以影响其变化方式。",
+        "why": "治理结构是 Rust 近年争议焦点，此文可作为理解社区权力与决策机制讨论的入口。",
+        "tag": "社区"
+      }
+    },
+    {
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50880426",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-13T19:58:37+00:00",
+      "points": 287,
+      "score": 2.6923,
+      "summary": "What are you working on? What have you been curious about lately?",
+      "authors": [],
+      "analysis": {
+        "what": "每月一次的 Ask HN 征集帖，邀请读者分享当前在做的项目以及最近感兴趣的问题，评论者自发披露各自的业余与工作项目。",
+        "why": "适合快速扫一眼同行在折腾什么，也是找小众工具和合作线索的低成本渠道。",
+        "tag": "社区"
+      }
+    },
+    {
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-13T21:00:41+00:00",
+      "points": 196,
+      "score": 2.6538,
+      "summary": "在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite) - yzddmr6/onepluspad-2pro-macos",
+      "authors": [],
+      "analysis": {
+        "what": "一份开源仓库记录在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS 的尝试，帖子在 HN 获得 196 分。",
+        "why": "把 macOS 移植到非 Apple 的 ARM 硬件是硬核逆向与驱动工作，对移动设备改装爱好者有参考价值。",
+        "tag": "逆向"
+      }
+    },
+    {
+      "title": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.7014,
+      "summary": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.\nPraisonAI\nAI agents that run on your own computers, even fully offline.\n2M+ downloads · 9.3K stars · 600+ releases in the last year · 80+ contributors · MIT\nPrivate AI (early access)\nPrivate AI that earns trust one task at a time.",
+      "authors": [],
+      "analysis": {
+        "what": "PraisonAI 是 MIT 许可的 Python agent 框架，主打完全离线在你自己的电脑上运行 AI agent，面向强监管团队；项目称 2M+ 下载、9.3K stars、80+ 贡献者。",
+        "why": "离线、私有部署的 agent 框架是合规场景的刚需，可对比其与主流托管方案的边界。",
+        "tag": "工具"
+      }
+    },
+    {
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.676,
+      "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings\nsecurity-audit\nA coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox.\nThis is the skill that seeded Cloudflar…",
+      "authors": [],
+      "analysis": {
+        "what": "Cloudflare 开源的 coding-agent skill：让 agent 审计整个代码库，产出可机器读取且经独立验证的结论，并在 CI 中按审计结果审查每次改动，还支持六阶段隔离 agent 沙箱复现流程。",
+        "why": "把 agent 输出做成可验证、可进 CI 的审计流程，是 agent 工程化落地的一个具体范式。",
+        "tag": "安全"
+      }
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.5745,
+      "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.\nPonytail\nHe says nothing. He writes one line. It works.\nPonytail 5: rebuilt from the ground up.\n-53% code · -41% time · -26% cost · -45% tokens\nAnd yet: 98% of risky logic ships with a test.",
+      "authors": [],
+      "analysis": {
+        "what": "Ponytail 让 AI agent 像“最懒的资深开发者”那样思考，第 5 版重写后自称代码量 -53%、耗时 -41%、成本 -26%、token -45%，且 98% 的风险逻辑附带测试。",
+        "why": "用“少写代码”来约束 agent 输出，可作为极简编码 agent 的成本与质量参考指标。",
+        "tag": "开源/Agent"
+      }
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.5745,
+      "summary": "The agent that grows with you\nHermes Agent ☤\nHermes Agent | Hermes Desktop\nThe self-improving AI agent built by Nous Research . It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions.",
+      "authors": [],
+      "analysis": {
+        "what": "Nous Research 的 Hermes Agent 自称带内置学习循环：从经验生成 skill、在使用中改进、主动沉淀知识、检索自己的历史对话，并跨会话构建用户模型。",
+        "why": "记忆与技能沉淀被做进 agent 本体，值得关注长期运行 agent 的架构选择。",
+        "tag": "开源/Agent"
+      }
+    },
+    {
+      "title": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.5237,
+      "summary": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.\nOpen source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary.\nVisit libredesk.io for more info.",
+      "authors": [],
+      "analysis": {
+        "what": "libredesk 是开源、自托管的客服工作台，以单个二进制分发，支持 email、live chat 和 WhatsApp，定位为 Intercom、Zendesk、Chatwoot 的轻量替代。",
+        "why": "单二进制把自托管门槛压到最低，适合想自控客服数据的中小团队评估。",
+        "tag": "开源/客服"
+      }
+    },
+    {
+      "title": "antoniaci/blackbird",
+      "url": "https://github.com/antoniaci/blackbird",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.4983,
+      "summary": "An OSINT tool to search for accounts by username and email in social networks.\nBlackbird\nBlackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low false positive rates and high-quality results.",
+      "authors": [],
+      "analysis": {
+        "what": "Blackbird 是 OSINT 工具，按用户名和邮箱在 600 多个平台搜索账号，并提供免费 AI 画像；它借用 WhatsMyName 等社区项目以压低误报、提高结果质量。",
+        "why": "既是排查自身账号暴露面的工具，也提醒平台方注意账号枚举带来的风险。",
+        "tag": "安全/OSINT"
+      }
+    },
+    {
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-13T23:45:15+00:00",
+      "points": 0,
+      "score": 1.7635,
+      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)\nEarlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal.\nshot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video.",
+      "authors": [],
+      "analysis": {
+        "what": "shot-scraper 新增 video 命令（今年早些时候加入），用 YAML 描述对网页的动作序列并在执行时录成视频，目的是让 agent 为自己的工作过程生成视频。",
+        "why": "给 agent 的操作留下可回看录像，便于验证过程、复现问题与对外演示。",
+        "tag": "工具/Agent"
+      }
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-13T22:16:51+00:00",
+      "points": 0,
+      "score": 1.6636,
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.\nI'll share some of my own experiments and dig into how it achieved these results.\n2D animated AI mega-slop\nMatthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\".",
+      "authors": [],
+      "analysis": {
+        "what": "该文称 OpenAI 新模型 GPT-6.3 Astra 全面可用约 48 小时，2D/3D 动画与建模能力突出，作者将分享自己的实验，并引用他人生成的“最 AI-slop 视频”案例。",
+        "why": "属早期能力宣称，需等可复现样例与具体做法披露后再判断实际可用性。",
+        "tag": "模型/多模态"
+      }
+    },
+    {
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "url": "https://www.qbitai.com/2026/12/516918.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-13T14:40:54+00:00",
+      "points": 0,
+      "score": 1.1071,
+      "summary": "如何组织智能成为关键命题",
+      "authors": [],
+      "analysis": {
+        "what": "量子位智库发布 2026 年度 AI 十大趋势，摘要给出的核心命题是“如何组织智能”成为关键问题。",
+        "why": "摘要只抛出一个判断，十项趋势的具体内容需查原文，可作后续选题线索。",
+        "tag": "趋势/智库"
+      }
+    },
+    {
+      "title": "OpenAI证明π与e代数独立，只用21页",
+      "url": "https://www.qbitai.com/2026/12/516837.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-13T06:30:06+00:00",
+      "points": 0,
+      "score": 0.9838,
+      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+      "authors": [],
+      "analysis": {
+        "what": "该文称 OpenAI 内部模型用 21 页证明了 π 与 e 的代数独立性，并称这是人类数学史上悬置百年的“世纪之问”。",
+        "why": "成果被描述为内部模型产出，需等待证明文本公开与数学界审阅后再采信。",
+        "tag": "数学/模型"
+      }
+    },
+    {
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+      "url": "https://www.qbitai.com/2026/12/516739.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-13T03:52:06+00:00",
+      "points": 0,
+      "score": 0.946,
+      "summary": "奥特曼：OpenAI彻底回来了",
+      "authors": [],
+      "analysis": {
+        "what": "条目称 OpenAI 发布 GPT-6.3 Astra，卖点是原生音视频打通、24 小时持续思考，并宣称成本优于 Fable 5.2；奥特曼称 OpenAI 彻底回来了。",
+        "why": "持续思考和音视频能力如果成立，会改变 agent 型长任务产品的形态；也需留意它的成本对比是否属实。",
+        "tag": "模型发布"
+      }
+    },
+    {
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516805.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-13T14:35:32+00:00",
+      "points": 0,
+      "score": 0.8495,
+      "summary": "量子计算将以“双指数规律”增长\n编辑部 整理自MEET2027",
+      "authors": [],
+      "analysis": {
+        "what": "相干科技金贻荣在 MEET2027 演讲，称经典算力撞上物理墙，算力的下一场破局要回到物理底层，并提到量子计算会以双指数规律增长。",
+        "why": "这是算力路线之争的产业观点，可作为评估量子计算时间表的参考，但具体数字未在条目中给出。",
+        "tag": "算力观点"
+      }
+    },
+    {
+      "title": "关于冯骥称 GPT-6.3 惨绝人寰的一些看法",
+      "url": "https://www.v2ex.com/t/1264496#reply34",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-14T04:00:51+00:00",
+      "points": 0,
+      "score": 1.0985,
+      "summary": "原文如下\n我以为我对 AI 的情绪已经相当稳定了，但今天看到 GPT-6.3 Astra 这一大波许愿实测后，还是很难完全平静。\n哪怕只是看它自己干活时的那些过程输出，也是一种降维打击。\n我大脑皮层上那点可怜的褶皱，正在被一次次强行熨平，日渐光滑 \\[doge\\]\n如果非要找一个词形容这种感受，我脑子里第一个蹦出的词是——惨绝人寰。\n惨，绝，人，寰。嗯，就是这四个字拆开后的字面意思。\n到了这个阶段，再去一次次论证 AI 如何强大，以后又将如何毁天灭地，已无太大意义。\n哪怕突然出现什么神迹，地球上的所有 AI 从此永远停止进化，也是一样。\n只是因为先进制程的产能瓶颈、组织的惯性与原子世界的摩擦力，前沿 AI 在各行各业的覆盖率还非常之低。\n真正的大冲击，还远远没有开始。\n真正的大风暴，还根本没有到岸。",
+      "authors": [
+        "jimmyPeng"
+      ],
+      "analysis": {
+        "what": "作者 jimmyPeng 谈“冯骥称 GPT-6.3 惨绝人寰”一事，称看模型自己干活的过程输出是降维打击，但同时认为先进制程产能、组织惯性和物理世界摩擦让前沿 AI 覆盖率仍低。",
+        "why": "它把情绪化评价拉回渗透率：真正的大冲击还早，这对判断行业节奏比感叹更有用。",
+        "tag": "行业观察"
+      }
+    },
+    {
+      "title": "今年出现了很多 IDE、编辑器类开源项目，大家体验下来哪个更适合看代码",
+      "url": "https://www.v2ex.com/t/1264472#reply54",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-14T03:22:36+00:00",
+      "points": 0,
+      "score": 1.0873,
+      "summary": "本人目前使用场景就是过一遍 AI 写的代码，做到流程心里有数，偶尔改改配置文件和简单代码，git 操作都少\n今年新出了 OpenIDEA、Lithe-IDEA、Winc、RSCode 等等，本人没有一一体验，用过 OpenIDEA 还是感觉太重了\n想看下大家的使用反馈",
+      "authors": [
+        "v2zzzzz"
+      ],
+      "analysis": {
+        "what": "用户 v2zzzzz 征集开源 IDE、编辑器体验，用于过一遍 AI 写的代码、偶尔改配置；提到 OpenIDEA、Lithe-IDEA、Winc、RSCode 等，并认为 OpenIDEA 偏重。",
+        "why": "说明“读 AI 写的代码”已是独立需求场景，轻量、可审查的编辑器仍在空缺。",
+        "tag": "工具推荐"
+      }
+    },
+    {
+      "title": "能远程和多 coding plan 切换的 Agent 有没有推荐呢？",
+      "url": "https://www.v2ex.com/t/1264491#reply8",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-14T03:55:23+00:00",
+      "points": 0,
+      "score": 1.0238,
+      "summary": "目前 GLM，Minimax 和 cursor 都用的自家的 coding agent，想要统一到一个 agent 框架里面。主要是希望能同时使用多家的 plan 和远程操作。但看了下来都有点小问题。\nOpencode 和 DSH 这种没有比较方便的 ios 手机端，ZCode 和 Minimax code 感觉连对手 api 会不会搞点小动作？（虽然不连也不少）而且 Minimax 目前有两套订阅。Cursor 其实挺好用但是对自定义模型支持不好。有啥推荐的方法吗？如果能再支持像 Minimax code 的额度重置后自动继续就更好了。",
+      "authors": [
+        "xyzzyssd"
+      ],
+      "analysis": {
+        "what": "用户想统一 GLM、Minimax、Cursor 等 coding plan 到一个 Agent 框架。他需要远程操作和 iOS 端，看重模型调用透明度与额度重置后自动续跑，但觉得现有选项都有小问题。",
+        "why": "多订阅并行已成为常态，跨厂商 agent 框架、审计和额度自动化是真实但未解决的痛点。",
+        "tag": "工具链"
+      }
+    },
+    {
+      "title": "claude 最近降智问题，有没有人遇到",
+      "url": "https://www.v2ex.com/t/1264420#reply30",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-14T01:57:42+00:00",
+      "points": 0,
+      "score": 0.9917,
+      "summary": "12 月 10 日发现\n同样的需求，之前一次性 30 分钟搞定，现在要人工微调，3,4 个小时都不满意\n12 月 14 日发现\n做一个需求，防御性思考更明显，执行速度更慢，关键是审美出现了蓝紫配色？？？\n这不是被 gpt 6.2 附身了吧？？！！！\n有遇到同样问题的吗",
+      "authors": [
+        "DemonMUL"
+      ],
+      "analysis": {
+        "what": "用户反馈 Claude 在 12 月 10 日和 14 日两次出现体验下滑：同样需求原来 30 分钟，现在要人工微调 3、4 小时，防御性思考更明显、执行更慢，还出现蓝紫配色。",
+        "why": "模型版本波动会直接改变开发节奏，生产流程需要能快速发现并回退的能力。",
+        "tag": "模型质量"
+      }
+    },
+    {
+      "title": "十年敲键盘，一朝学搬砖",
+      "url": "https://www.v2ex.com/t/1264468#reply18",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-14T03:15:35+00:00",
+      "points": 0,
+      "score": 0.8682,
+      "summary": "GPT 6.3 一句话交代给它，\n整件活它全包，交的是成品，不是让你自己收尾的片段。 ，\n屏幕安静得像在看我笑话。\n────────────────────\n难道 十年敲的代码 ，真要换成工地搬砖？\n────────────────────\n焦虑，请问， 程序员现 在转行做什么更好？",
+      "authors": [
+        "gmsecnn"
+      ],
+      "analysis": {
+        "what": "作者称把整件事用一句话交给 GPT 6.3，对方直接交付成品而非片段，于是感慨十年敲代码是否要改成搬砖，并问程序员转行做什么。",
+        "why": "交付粒度从代码片段变成完整成品，这比“模型变强”更具体；可以据此看自身工作在产品链路中的环节。",
+        "tag": "职业焦虑"
+      }
+    },
+    {
+      "title": "6.3 astra 比 gemini neon 强很多吗，是否有必要跳车",
+      "url": "https://www.v2ex.com/t/1264444#reply45",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-14T02:38:07+00:00",
+      "points": 0,
+      "score": 0.8595,
+      "summary": "neon 马上到期，都是 100 刀订阅参考，neon 目前还算满意，基本用不完。看中多模态，2 者现在好像各方面都很接近，是否有必要换成 gpt。之前 6 astra 时候用过 100 刀，不重置根本不够用",
+      "authors": [
+        "myworld710"
+      ],
+      "analysis": {
+        "what": "用户比较 6.3 Astra 与 gemini neon，两者同为 100 刀订阅，neon 即将到期且基本用不完，看中多模态；但自己上次用 6 Astra 的 100 刀额度，不重置根本不够用。",
+        "why": "订阅决策真正要看的是额度消耗速度和是否重置，功能清单不是关键；多模态是否值切换，还需对照自己的额度。",
+        "tag": "订阅选择"
+      }
+    }
+  ]
+}

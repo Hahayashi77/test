@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "date": "2026-12-15",
+      "lede": "今日主线是视频生成与 agent 工具链：GPT-6.3 Astra 的视频/3D 能力、DeepSeek V4.1 Flash 更新、HeyGen 开源 HTML 渲染视频编辑器；另有 iOS 零日披露与 Lean 证明核验。",
+      "takeaway": "agent 编程与视频生成正快速工具化，模型、开源编辑器与 skill 仓库同日更新。",
+      "count": 24
+    },
+    {
       "date": "2026-12-14",
       "lede": "今日 HN 热议围绕 Linux 向新硬件的移植（M4、M5 Mac 与骁龙平板）和 Rust 治理去中心化；开源趋势一侧则是能否把 coding agent 用于离线、私有场景与安全审计。",
       "takeaway": "coding agent 正被推向安全审计与离线私有部署，关键看结论能否被独立复现和验证。",

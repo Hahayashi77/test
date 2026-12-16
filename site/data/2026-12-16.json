@@ -1,0 +1,471 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16 18:11",
+  "lede": "今日主题是 AI 工具化后的反作用：攻击平台放大旧漏洞，开源与 LLM 贡献被要求立规矩，内部工具则陷入人人造却无人用的境地。",
+  "takeaway": "AI 降低了产出成本，却把维护、安全和采纳率的成本留给了使用者。",
+  "degraded": false,
+  "usage": {
+    "requests": 3,
+    "failures": 0,
+    "prompt_tokens": 3393,
+    "completion_tokens": 6074,
+    "cache_hit_tokens": 0,
+    "cost_usd": 0.004153,
+    "peak": false
+  },
+  "sources": [
+    {
+      "source": "hn",
+      "category": "社区热议",
+      "got": 17,
+      "error": null
+    },
+    {
+      "source": "github-trending",
+      "category": "开源趋势",
+      "got": 11,
+      "error": null
+    },
+    {
+      "source": "arxiv",
+      "category": "论文速递",
+      "got": 20,
+      "error": null
+    },
+    {
+      "source": "hf-blog",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "simonwillison",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "qbitai",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    },
+    {
+      "source": "v2ex",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-16T03:26:39+00:00",
+      "points": 224,
+      "score": 3.9237,
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpoint…",
+      "authors": [],
+      "analysis": {
+        "what": "有报道称，易用的 AI 攻击平台近几周在美国企业与政府机构引发大量数据泄露和宕机；专家指出，攻击者并不依赖零日漏洞，而是快速串联已知问题。",
+        "why": "攻击门槛下降，意味着补丁速度与资产清点比漏洞挖掘更能决定防守成败。",
+        "tag": "安全"
+      }
+    },
+    {
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-16T00:36:57+00:00",
+      "points": 805,
+      "score": 3.8454,
+      "summary": "Knowledge is not contraband. Code is expression. The freedom to learn, create, and innovate is fundamental to a free society.",
+      "authors": [],
+      "analysis": {
+        "what": "一封致美国国会的公开信呼吁保护开源和开放权重 AI，主张知识不是违禁品、代码即表达，学习与创新的自由是自由社会的基础。",
+        "why": "若开放权重受限，开发者获取模型与自建推理的成本和合规路径都会改变。",
+        "tag": "政策/开源"
+      }
+    },
+    {
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-16T01:42:12+00:00",
+      "points": 136,
+      "score": 3.6487,
+      "summary": "Discover ilogs, an LLM-powered lossless text compressor that delivers 26x faster compression and better results for agent logs.",
+      "authors": [],
+      "analysis": {
+        "what": "该项目介绍 ilogs。这是一个基于 LLM 的无损文本压缩器，针对 agent 日志，宣称压缩速度提升 26 倍且结果更好。",
+        "why": "agent 日志体量大、重复度高，压缩成本直接影响可观测方案的可行性。",
+        "tag": "工具"
+      }
+    },
+    {
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-15T21:57:34+00:00",
+      "points": 248,
+      "score": 3.6122,
+      "summary": "Four years ago, ChatGPT launched for free. In December 2026, OpenAI introduced an AI assistant that can cost up to $20 a minute to run at its fastest setting",
+      "authors": [],
+      "analysis": {
+        "what": "文章对比 AI 定价：四年前 ChatGPT 免费上线；文中称 OpenAI 在 2026 年 12 月推出的助手在最快档位下每分钟成本可达 20 美元。",
+        "why": "当 AI 从可选项变成工作依赖，单价上涨会直接写进团队成本结构。",
+        "tag": "商业"
+      }
+    },
+    {
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-15T18:02:09+00:00",
+      "points": 351,
+      "score": 3.4657,
+      "summary": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools Just wondering has anyone else noticed this? I'm not exactly sure why that is the case.",
+      "authors": [],
+      "analysis": {
+        "what": "HN 讨论：很多人都在做 vibecoded 内部工具，并演示说可以下载；但几乎没人用别人的工具。提问者想知道这种“人人造、无人用”是否普遍、原因何在。",
+        "why": "工具供给过剩而采用率低，说明内部工具的瓶颈在分发、信任与维护，而非生成。",
+        "tag": "社区"
+      }
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-15T14:53:47+00:00",
+      "points": 439,
+      "score": 3.2884,
+      "summary": "Expectations of and policy for LLM-generated contributions to Go.",
+      "authors": [],
+      "analysis": {
+        "what": "Go 项目就 LLM 生成的贡献给出了期望和政策说明，明确这类提交在 Go 代码库中应如何处理。",
+        "why": "大型开源项目开始正式设定 AI 贡献规则，参与者需了解其中的审查与署名要求。",
+        "tag": "开源"
+      }
+    },
+    {
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.803,
+      "summary": "Autonomous Hacking Agent for Red Team\nDecepticon — Autonomous Red Team Agent\nProject status: We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS.\n\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"\nOpen-source CLI demo\nComing soon: Self-hosted web workspace\nThe desktop app is taking longer than I thought.",
+      "authors": [],
+      "analysis": {
+        "what": "Decepticon 是面向红队的自主黑客 agent 开源项目，作者正将全部代码移植到 Rust，并开发适用于 Win/Linux/macOS 的桌面应用，自托管 web 工作区尚未上线。",
+        "why": "作者也自嘲“又一个跑 nmap 写报告的 AI 黑客”，可用于观察自主渗透工具的成熟度。",
+        "tag": "开源/安全"
+      }
+    },
+    {
+      "title": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.7776,
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.\nThe open-source AI video editor: create, edit, remake.\nWrite HTML. Render video. Built for agents.\nQuickstart · Showcase · Catalog · Docs · Discord · X · YouTube\nHyperFrames is HeyGen's AI video editor for people and agents.",
+      "authors": [],
+      "analysis": {
+        "what": "HeyGen 开源 HyperFrames：可编辑自有素材或重制视频，用 HTML 描述画面并渲染成 MP4，为人和 agent 共同使用设计。",
+        "why": "以 HTML 为编辑界面、MP4 为输出，把视频生产接入代码与 agent 流水线。",
+        "tag": "工具/开源"
+      }
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.5745,
+      "summary": "The agent that grows with you\nHermes Agent ☤\nHermes Agent | Hermes Desktop\nThe self-improving AI agent built by Nous Research . It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions.",
+      "authors": [],
+      "analysis": {
+        "what": "Nous Research 开源 Hermes Agent，主打自改进：内置学习循环，可从经验生成技能并在使用中改进，主动持久化知识、检索自身历史对话，并跨会话累积对用户的理解。",
+        "why": "自改进与跨会话记忆是 agent 产品化的核心卖点，可对照其他框架看它的学习循环如何实现。",
+        "tag": "开源/Agent"
+      }
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.5745,
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.\nSkills For Real Engineers\nMy agent skills that I use every day to do real engineering - not vibe coding.\nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process.",
+      "authors": [],
+      "analysis": {
+        "what": "mattpocock 开源其日常使用的 agent skills 目录，强调服务真实工程而非 vibe coding；摘要提到 GSD、BMAD、Spec-Kit 等思路试图通过接管流程来提供帮助。",
+        "why": "一面是一线工程师的实战 skill 集合，一面是对流程型方法论的质疑，可作 skill 写法参考。",
+        "tag": "开源/工程实践"
+      }
+    },
+    {
+      "title": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.5745,
+      "summary": "OpenAI Plugins\nPlugins\nThis repository contains a curated collection of Codex plugin examples.\nEach plugin lives under plugins/<name>/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/ , .app.json , .mcp.json , plugin-level agents/ , commands/ , hooks.json , assets/ , and other supporting files.\nThe default marketplace lives at .agents/plugins/marketplace.json and poin…",
+      "authors": [],
+      "analysis": {
+        "what": "OpenAI 发布 Codex 插件示例集：插件置于 plugins/<name>/，需 .codex-plugin/plugin.json 清单，可另配 skills/、.mcp.json、agents/、commands/、hooks.json 等；默认 marketplace 在 .agents/plugins/marketplace.json。",
+        "why": "官方给出插件与 marketplace 的目录约定，等于为 Codex 扩展生态定了 schema，可据此做兼容。",
+        "tag": "开源/生态"
+      }
+    },
+    {
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.4729,
+      "summary": "An agentic skills framework & software development methodology that works.\nSuperpowers\nSuperpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.\nTable of Contents\nHow it works\nCommercial Services\nGetting Started\nClaude Code\nAntigravity\nCodex App\nCodex CLI\nCursor\nDevin CLI\nFactory Droi…",
+      "authors": [],
+      "analysis": {
+        "what": "obra/superpowers 是一套面向编码 agent 的软件开发方法论，由一组可组合 skills 和初始指令组成，确保 agent 会调用这些 skills；已列出 Claude Code、Codex、Cursor、Devin CLI 等接入方式。",
+        "why": "多平台适配的方法论框架，可与 [2] 的轻量 skill 做法对比，判断该自建还是直接采用。",
+        "tag": "开源/方法论"
+      }
+    },
+    {
+      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+      "url": "https://arxiv.org/abs/2612.25078v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-15T18:38:29+00:00",
+      "points": 0,
+      "score": 1.8441,
+      "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment's configuration differs from the training data, and how much one measured run on the target GPU improves them.",
+      "authors": [
+        "Yasmin Moslem",
+        "John D. Kelleher"
+      ],
+      "analysis": {
+        "what": "论文研究 LLM 服务延迟估算的迁移误差：当 GPU、模型或部署配置与训练数据不同时估算误差如何变化，以及在目标 GPU 上做一次实测能改善多少。",
+        "why": "给缺少实测数据的硬件选型提供误差参考，做容量规划时值得评估一次实测的收益。",
+        "tag": "论文/推理部署"
+      }
+    },
+    {
+      "title": "From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics",
+      "url": "https://arxiv.org/abs/2612.25066v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-15T18:35:31+00:00",
+      "points": 0,
+      "score": 1.8424,
+      "summary": "Third-party AI assurance has been the subject of many recent proposals and initiatives as AI system behavior has come under increasing public and legal scrutiny. Many evaluations that are the subject of assurance rely on an LLM-as-a-judge because the volume and complexity of AI outputs make full human review infeasible.",
+      "authors": [
+        "Max Rizzuto",
+        "Dinah Rabe",
+        "Khoa Lam",
+        "Benjamin Lange"
+      ],
+      "analysis": {
+        "what": "论文聚焦第三方 AI 保障中广泛使用的 LLM-as-a-Judge：由于输出量大且复杂，全量人工复核不可行，作者讨论对 judge 分数指标的纠正与报告方式。",
+        "why": "评测分数要进入合规与审计证据链，指标口径的纠正方法对做 eval 报告的团队有参考价值。",
+        "tag": "论文/评测"
+      }
+    },
+    {
+      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "url": "https://arxiv.org/abs/2612.25148v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-15T18:59:39+00:00",
+      "points": 0,
+      "score": 1.7981,
+      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames.",
+      "authors": [
+        "Ardalan Aryashad",
+        "Parsa Razmara",
+        "Tina Khezresmaeilzadeh",
+        "Sajjad Ghiasvand"
+      ],
+      "analysis": {
+        "what": "ReSight 面向指代视频目标分割，把跟踪做成 agent 式流程；摘要指出跟踪器需在运动、目标消失、与相似物体交互时保持身份，一次误关联会持续多帧。",
+        "why": "点明长时身份保持是 R-VOS 的失效主因，做视频分割或跟踪的团队可关注其 agent 设计。",
+        "tag": "论文/视频"
+      }
+    },
+    {
+      "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+      "url": "https://arxiv.org/abs/2612.25099v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-15T18:44:49+00:00",
+      "points": 0,
+      "score": 1.79,
+      "summary": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outputs can hallucinate, obscure the link between evidence and recommendations, and make the reasoning behind generated text di…",
+      "authors": [
+        "Xuan Zhong Feng",
+        "Keying Lyu",
+        "Anas H. Alzahrani"
+      ],
+      "analysis": {
+        "what": "CPGLM 提出用 agent 工作流起草临床实践指南，覆盖反复的证据检索、筛选、评价、综合与推荐形成；指出无约束生成容易幻觉、隔断证据与推荐的对应关系。",
+        "why": "医疗文档场景下把黑箱生成拆成可追溯步骤的思路，可迁移到其他强证据要求的文书流程。",
+        "tag": "论文/医疗"
+      }
+    },
+    {
+      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+      "url": "https://arxiv.org/abs/2612.25139v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-15T18:58:23+00:00",
+      "points": 0,
+      "score": 1.6815,
+      "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT), which makes a pretrained DiT elastic while keeping its weights frozen.",
+      "authors": [
+        "Walter Simoncini",
+        "Dheeraj Varghese",
+        "Pedro M. P. Curvo",
+        "Gertjan J. Burghouts"
+      ],
+      "analysis": {
+        "what": "论文提出 BanDiT，通过冻结预训练 DiT 的权重，把它改造成能适配不同预算的弹性网络，使一次剪枝可服务多种稀疏度；现有方法需为每个稀疏度单独校正权重，或重新训练网络。",
+        "why": "扩散模型每步都跑完整网络，推理成本高；按预算切换稀疏度对部署更实用，但摘要未给出加速与质量数据。",
+        "tag": "论文/推理优化"
+      }
+    },
+    {
+      "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
+      "url": "https://arxiv.org/abs/2612.25108v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-15T18:50:03+00:00",
+      "points": 0,
+      "score": 1.5904,
+      "summary": "Continual model merging aims to merge multiple task-specific models in a streaming manner, yielding a merged model that achieves strong overall performance across all tasks. However, existing methods often suffer from the task oblivion issue, where the accuracy on early arrivals collapses as later task-specific models are merged.",
+      "authors": [
+        "Yuxin Wu",
+        "Hongteng Xu"
+      ],
+      "analysis": {
+        "what": "论文针对持续模型合并中的任务遗忘问题：流式合并多个任务模型时，早期任务的精度会随着后续模型的加入而崩塌，作者提出基于流式子空间追踪的方法。",
+        "why": "持续模型合并常用于省去重新训练；遗忘问题是其主要瓶颈，该方法主张在流式合并时保住早期任务精度。",
+        "tag": "论文/模型合并"
+      }
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "category": "行业动态",
+      "source": "hf-blog",
+      "published": "2026-12-15T18:00:53+00:00",
+      "points": 0,
+      "score": 1.3463,
+      "summary": "Highlights (TL;DR)\nNVIDIA Kumo-Labs Tabular Language Prediction (TLP) is a multimodal large language model that uses NVIDIA Kumo Tabular, a tabular foundation model (TFM) encoder to make predictions on tabular data.",
+      "authors": [],
+      "analysis": {
+        "what": "NVIDIA Kumo-Labs 发布 Tabular Language Prediction（TLP），它是一个多模态大语言模型，使用 NVIDIA Kumo Tabular 这一表格基础模型（TFM）编码器对表格数据做预测。",
+        "why": "把表格基础模型编码器接进 LLM，表格预测或可复用语言模型的上下文学习能力；摘要仅给出概念，缺少评测细节。",
+        "tag": "行业/表格模型"
+      }
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "category": "行业动态",
+      "source": "hf-blog",
+      "published": "2026-12-15T15:13:08+00:00",
+      "points": 0,
+      "score": 1.2656,
+      "summary": "A Blog post by IBM Research on Hugging Face",
+      "authors": [],
+      "analysis": {
+        "what": "IBM Research 在 Hugging Face 发布一篇博客，主题是构建更稳健、并针对特定领域做适配的表格基础模型（tabular foundation models）。",
+        "why": "它与 [3] 同属表格基础模型方向，只是厂商博客，摘要无技术细节，可与前一条对照看各家路线。",
+        "tag": "行业/博客"
+      }
+    },
+    {
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-15T22:58:14+00:00",
+      "points": 0,
+      "score": 1.7545,
+      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0\nA new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details.\nTags: datasette-agent , datasette , fly , sandboxing",
+      "authors": [],
+      "analysis": {
+        "what": "Datasette Agent 的新插件 datasette-agent-sandbox-sprites 0.1a0 发布，允许 agent 会话在由 Fly 的 Sprites 2.0 驱动的沙箱中执行代码。",
+        "why": "给数据 agent 配上沙箱执行，才能安全地导入任意数据、运行数据清洗；版本为 0.1a0 的早期 alpha，适合跟进试用。",
+        "tag": "工具/沙箱"
+      }
+    },
+    {
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-15T23:54:07+00:00",
+      "points": 0,
+      "score": 1.4376,
+      "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)\nFly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January .\nI've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations that can't be expresse…",
+      "authors": [],
+      "analysis": {
+        "what": "作者介绍如何用 Fly 当天发布的 Sprites 2.0，作为 Datasette Agent 的沙箱代码执行环境；起因是他一直想为 agent 增加安全的代码执行能力。",
+        "why": "这与 [5] 是同一件事的博客版与插件版；关注 agent 代码执行隔离方案的开发者可看其实现取舍。",
+        "tag": "工具/沙箱"
+      }
+    },
+    {
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-15T15:58:40+00:00",
+      "points": 0,
+      "score": 1.2926,
+      "summary": "My comment on Ask HN: How do I stop getting dumber — Hacker News.\nStay curious.\nOne of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more).\nIn an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off.",
+      "authors": [],
+      "analysis": {
+        "what": "在 Hacker News 的提问“How do I stop getting dumber”下的一条评论中，作者建议保持好奇，并引用 Brad Fitzpatrick 的经验：不断学习技术栈中更底层的东西会带来回报。",
+        "why": "非技术条目，但指向常见焦虑：用学习更底层的东西对抗能力退化，是资深工程师的经验之谈。",
+        "tag": "社区/观点"
+      }
+    },
+    {
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-16T05:30:37+00:00",
+      "points": 0,
+      "score": 1.2591,
+      "summary": "Release: datasette 1.0a49\nI covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key.\nThe release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks.\nDatasette tracks…",
+      "authors": [],
+      "analysis": {
+        "what": "Datasette 发布 1.0a49：新增列提取功能，可把表中一个或多个列抽取到新表，并用外键引用；另带来新的 API explorer，以及改进的权限检查追踪与调试机制。",
+        "why": "列提取是数据整理的常见操作；权限检查追踪对多用户部署时排查权限问题更有价值。",
+        "tag": "工具/发布"
+      }
+    }
+  ]
+}

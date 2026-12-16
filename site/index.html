@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>每日技术简报 · 2026-12-15</title>
-<meta property="og:title" content="每日技术简报 · 2026-12-15">
-<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-12-15.html">
+<title>每日技术简报 · 2026-12-16</title>
+<meta property="og:title" content="每日技术简报 · 2026-12-16">
+<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-12-16.html">
 <style>
 :root{
   --ink:#14181f; --ink-2:#3d4653; --ink-3:#6b7686;
@@ -111,74 +111,74 @@ footer a{color:var(--ink-3);text-decoration:underline}
 <header class="top">
   <div class="masthead">
     <h1>每日技术简报</h1>
-    <span class="date">2026 年 12 月 15 日 · 星期二</span>
+    <span class="date">2026 年 12 月 16 日 · 星期三</span>
     <nav><a href="archive.html">归档</a><a href="feed.xml">RSS</a></nav>
   </div>
   <div class="tagline">AI · 开源 · 工程 —— 每天 5 分钟读完</div>
-</header><div class="lede"><span class="lbl">今日概述</span>今日主线是视频生成与 agent 工具链：GPT-6.3 Astra 的视频/3D 能力、DeepSeek V4.1 Flash 更新、HeyGen 开源 HTML 渲染视频编辑器；另有 iOS 零日披露与 Lean 证明核验。</div>
+</header><div class="lede"><span class="lbl">今日概述</span>今日主题是 AI 工具化后的反作用：攻击平台放大旧漏洞，开源与 LLM 贡献被要求立规矩，内部工具则陷入人人造却无人用的境地。</div>
 <section class="section"><h2>社区热议<span class="count">6</span></h2><article class="item">
   <div class="item-head">
     <span class="rank">01</span>
-    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" target="_blank" rel="noopener">GPT-6.3 Astra is a beast at video creation and 3D modeling</a></h3>
+    <h3 class="title"><a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/" target="_blank" rel="noopener">AI attack tools are making margin calls on tech debt</a></h3>
   </div>
-  <div class="meta"><span class="tag">模型/视频</span><span>社区热议</span><span>HN 809 分</span></div>
-  <div class="body"><p class="what">OpenAI 新模型 GPT-6.3 Astra 开放约 48 小时，社区讨论中视频创作与 3D 建模被视为最突出的能力之一，该帖在 HN 得 809 分。</p><p class="why"><b>为什么值得看</b> 视频与 3D 生成正成为新模型的比拼点，可优先实测这两类任务。</p></div>
+  <div class="meta"><span class="tag">安全</span><span>社区热议</span><span>HN 224 分</span></div>
+  <div class="body"><p class="what">有报道称，易用的 AI 攻击平台近几周在美国企业与政府机构引发大量数据泄露和宕机；专家指出，攻击者并不依赖零日漏洞，而是快速串联已知问题。</p><p class="why"><b>为什么值得看</b> 攻击门槛下降，意味着补丁速度与资产清点比漏洞挖掘更能决定防守成败。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">02</span>
-    <h3 class="title"><a href="https://github.com/lostfnm/hotd0g" target="_blank" rel="noopener">Researcher releases iOS zero-day after no response from Apple</a></h3>
+    <h3 class="title"><a href="https://openintelligence.foundation/protect-open-models/" target="_blank" rel="noopener">We call upon Congress to protect open source and open-weight A.I.</a></h3>
   </div>
-  <div class="meta"><span class="tag">安全</span><span>社区热议</span><span>HN 167 分</span></div>
-  <div class="body"><p class="what">一名研究员在未获得 Apple 回应后公开了一个 iOS 零日漏洞，相关代码托管在 GitHub 仓库 lostfnm/hotd0g，HN 167 分。</p><p class="why"><b>为什么值得看</b> 零日公开与厂商响应流程再次成为焦点，iOS 使用者需留意后续补丁。</p></div>
+  <div class="meta"><span class="tag">政策/开源</span><span>社区热议</span><span>HN 805 分</span></div>
+  <div class="body"><p class="what">一封致美国国会的公开信呼吁保护开源和开放权重 AI，主张知识不是违禁品、代码即表达，学习与创新的自由是自由社会的基础。</p><p class="why"><b>为什么值得看</b> 若开放权重受限，开发者获取模型与自建推理的成本和合规路径都会改变。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">03</span>
-    <h3 class="title"><a href="https://jonathannen.com/principles-of-loop-engineering/" target="_blank" rel="noopener">Principles of Loop Engineering</a></h3>
+    <h3 class="title"><a href="https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/" target="_blank" rel="noopener">Way faster lossless compression with LLMs</a></h3>
   </div>
-  <div class="meta"><span class="tag">Agent/工程</span><span>社区热议</span><span>HN 335 分</span></div>
-  <div class="body"><p class="what">作者分享构建和测试 agent loop 时使用的九条原则，目标是让循环逐步朝更好方向迭代，并在跑偏时被暂停或纠正，HN 335 分。</p><p class="why"><b>为什么值得看</b> agent 循环的测试与止损机制，是从 demo 走向稳定运行的关键工程细节。</p></div>
+  <div class="meta"><span class="tag">工具</span><span>社区热议</span><span>HN 136 分</span></div>
+  <div class="body"><p class="what">该项目介绍 ilogs。这是一个基于 LLM 的无损文本压缩器，针对 agent 日志，宣称压缩速度提升 26 倍且结果更好。</p><p class="why"><b>为什么值得看</b> agent 日志体量大、重复度高，压缩成本直接影响可观测方案的可行性。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">04</span>
-    <h3 class="title"><a href="https://api-docs.deepseek.com/zh-cn/updates/" target="_blank" rel="noopener">DeepSeek-v4.1-Flash-1214</a></h3>
+    <h3 class="title"><a href="https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/" target="_blank" rel="noopener">AI was cheap until we couldn&#x27;t work without it</a></h3>
   </div>
-  <div class="meta"><span class="tag">模型</span><span>社区热议</span><span>HN 2289 分</span></div>
-  <div class="body"><p class="what">DeepSeek 发布 V4.1-Flash-1214，经 NVIDIA GPU 与昇腾 950DT 联合训练，网页端、APP、API 已同步切换；调用方式与价格不变，仍用 deepseek-flash。</p><p class="why"><b>为什么值得看</b> 版本迭代无需改调用代码，可评估新模型质量；异构硬件联合训练也值得关注。</p></div>
+  <div class="meta"><span class="tag">商业</span><span>社区热议</span><span>HN 248 分</span></div>
+  <div class="body"><p class="what">文章对比 AI 定价：四年前 ChatGPT 免费上线；文中称 OpenAI 在 2026 年 12 月推出的助手在最快档位下每分钟成本可达 20 美元。</p><p class="why"><b>为什么值得看</b> 当 AI 从可选项变成工作依赖，单价上涨会直接写进团队成本结构。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">05</span>
-    <h3 class="title"><a href="https://math.mit.edu/~drew/alpoge-anon-claude/index.html" target="_blank" rel="noopener">Verification of the Alpöge–Anonymous–Claude Lean Proofs</a></h3>
+    <h3 class="title"><a href="https://news.ycombinator.com/item?id=50908326" target="_blank" rel="noopener">Ask HN: Are you using your co-workers vibecoded tools?</a></h3>
   </div>
-  <div class="meta"><span class="tag">论文/形式化</span><span>社区热议</span><span>HN 141 分</span></div>
-  <div class="body"><p class="what">独立核验记录：对照 12 月 7 日公布的 41 条命题，检查 12 月 12 日收到的 15 个 Lean 项目，对象是 Alpöge–Anonymous–Claude 的 Lean 证明。</p><p class="why"><b>为什么值得看</b> AI 参与形式化证明后，第三方逐条复核成为必要环节，Lean 可机器检查。</p></div>
+  <div class="meta"><span class="tag">社区</span><span>社区热议</span><span>HN 351 分</span></div>
+  <div class="body"><p class="what">HN 讨论：很多人都在做 vibecoded 内部工具，并演示说可以下载；但几乎没人用别人的工具。提问者想知道这种“人人造、无人用”是否普遍、原因何在。</p><p class="why"><b>为什么值得看</b> 工具供给过剩而采用率低，说明内部工具的瓶颈在分发、信任与维护，而非生成。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">06</span>
-    <h3 class="title"><a href="https://twitter.com/paulg/status/2132515722815316160" target="_blank" rel="noopener">Wait till AI turns its attention to papers in the humanities and social sciences</a></h3>
+    <h3 class="title"><a href="https://go.dev/blog/llm-era" target="_blank" rel="noopener">Go Contributions in the LLM Era</a></h3>
   </div>
-  <div class="meta"><span class="tag">论文/观点</span><span>社区热议</span><span>HN 284 分</span></div>
-  <div class="body"><p class="what">一篇评论文章认为，用 AI 揪出造假论文只是开始，人文社会科学论文也将被同样审视；此前它们受保护的原因只是没人读。</p><p class="why"><b>为什么值得看</b> 批量文本核验的成本已大幅下降，学术质量审查范围可能扩到人文社科。</p></div>
+  <div class="meta"><span class="tag">开源</span><span>社区热议</span><span>HN 439 分</span></div>
+  <div class="body"><p class="what">Go 项目就 LLM 生成的贡献给出了期望和政策说明，明确这类提交在 Go 代码库中应如何处理。</p><p class="why"><b>为什么值得看</b> 大型开源项目开始正式设定 AI 贡献规则，参与者需了解其中的审查与署名要求。</p></div>
 </article></section>
 <section class="section"><h2>开源趋势<span class="count">6</span></h2><article class="item">
   <div class="item-head">
     <span class="rank">07</span>
-    <h3 class="title"><a href="https://github.com/openai/skills" target="_blank" rel="noopener">openai/skills</a></h3>
+    <h3 class="title"><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">BitterSecurity/Decepticon</a></h3>
   </div>
-  <div class="meta"><span class="tag">工具/开源</span><span>开源趋势</span></div>
-  <div class="body"><p class="what">openai/skills 已标记弃用，Codex 的 skill 与 plugin 示例迁至 OpenAI Plugins 仓库；Agent Skills 是供 agent 发现并使用的指令、脚本与资源文件夹。</p><p class="why"><b>为什么值得看</b> 若仍引用旧仓库需改迁移路径，skill 的封装方式直接影响 agent 能力的组织与复用。</p></div>
+  <div class="meta"><span class="tag">开源/安全</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Decepticon 是面向红队的自主黑客 agent 开源项目，作者正将全部代码移植到 Rust，并开发适用于 Win/Linux/macOS 的桌面应用，自托管 web 工作区尚未上线。</p><p class="why"><b>为什么值得看</b> 作者也自嘲“又一个跑 nmap 写报告的 AI 黑客”，可用于观察自主渗透工具的成熟度。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">08</span>
     <h3 class="title"><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener">heygen-com/hyperframes</a></h3>
   </div>
-  <div class="meta"><span class="tag">开源/视频</span><span>开源趋势</span></div>
-  <div class="body"><p class="what">HeyGen 开源 AI 视频编辑器 HyperFrames：可编辑自有素材或用 Claude Code、Codex 及免费 Studio app 生成与重制视频，写 HTML 后渲染成 MP4。</p><p class="why"><b>为什么值得看</b> 用 HTML 描述画面并渲染 MP4，为 agent 提供了可编程的视频生产方式。</p></div>
+  <div class="meta"><span class="tag">工具/开源</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">HeyGen 开源 HyperFrames：可编辑自有素材或重制视频，用 HTML 描述画面并渲染成 MP4，为人和 agent 共同使用设计。</p><p class="why"><b>为什么值得看</b> 以 HTML 为编辑界面、MP4 为输出，把视频生产接入代码与 agent 流水线。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
@@ -186,129 +186,129 @@ footer a{color:var(--ink-3);text-decoration:underline}
     <h3 class="title"><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">NousResearch/hermes-agent</a></h3>
   </div>
   <div class="meta"><span class="tag">开源/Agent</span><span>开源趋势</span></div>
-  <div class="body"><p class="what">Nous Research 开源 Hermes Agent，主打内置学习循环：从经验生成技能、在使用中自我改进、主动持久化知识、检索自身历史对话，并跨会话持续构建对用户的模型；同时提供 Hermes Desktop。</p><p class="why"><b>为什么值得看</b> 把记忆与技能沉淀做成 agent 内置机制而非外挂组件，值得关注其学习循环是否可复现、可评估。</p></div>
+  <div class="body"><p class="what">Nous Research 开源 Hermes Agent，主打自改进：内置学习循环，可从经验生成技能并在使用中改进，主动持久化知识、检索自身历史对话，并跨会话累积对用户的理解。</p><p class="why"><b>为什么值得看</b> 自改进与跨会话记忆是 agent 产品化的核心卖点，可对照其他框架看它的学习循环如何实现。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">10</span>
-    <h3 class="title"><a href="https://github.com/abhinavxd/libredesk" target="_blank" rel="noopener">abhinavxd/libredesk</a></h3>
+    <h3 class="title"><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">mattpocock/skills</a></h3>
   </div>
-  <div class="meta"><span class="tag">开源/客服</span><span>开源趋势</span></div>
-  <div class="body"><p class="what">libredesk 是开源、自托管的客服工作台，以单个二进制分发，覆盖邮件、在线聊天与 WhatsApp，定位为 Intercom、Zendesk、Chatwoot 的轻量替代。</p><p class="why"><b>为什么值得看</b> 单二进制部署降低了自建客服系统的运维门槛，适合想掌握数据又不想用 SaaS 的团队。</p></div>
+  <div class="meta"><span class="tag">开源/工程实践</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">mattpocock 开源其日常使用的 agent skills 目录，强调服务真实工程而非 vibe coding；摘要提到 GSD、BMAD、Spec-Kit 等思路试图通过接管流程来提供帮助。</p><p class="why"><b>为什么值得看</b> 一面是一线工程师的实战 skill 集合，一面是对流程型方法论的质疑，可作 skill 写法参考。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">11</span>
-    <h3 class="title"><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener">mksglu/context-mode</a></h3>
+    <h3 class="title"><a href="https://github.com/openai/plugins" target="_blank" rel="noopener">openai/plugins</a></h3>
   </div>
-  <div class="meta"><span class="tag">工具/上下文</span><span>开源趋势</span></div>
-  <div class="body"><p class="what">context-mode 是免费本地插件，支持 Claude Code、Codex、Gemini CLI、Copilot CLI 等 11 种编码 agent，把工具输出移出上下文窗口，改用沙箱加 SQLite FTS5 检索，宣称上下文字节数减少 99%，零遥测。</p><p class="why"><b>为什么值得看</b> 上下文膨胀是编码 agent 的主要成本来源，把工具输出改为按需检索是可直接验证的降本思路。</p></div>
+  <div class="meta"><span class="tag">开源/生态</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">OpenAI 发布 Codex 插件示例集：插件置于 plugins/&lt;name&gt;/，需 .codex-plugin/plugin.json 清单，可另配 skills/、.mcp.json、agents/、commands/、hooks.json 等；默认 marketplace 在 .agents/plugins/marketplace.json。</p><p class="why"><b>为什么值得看</b> 官方给出插件与 marketplace 的目录约定，等于为 Codex 扩展生态定了 schema，可据此做兼容。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">12</span>
-    <h3 class="title"><a href="https://github.com/twobirdsfly/Hentai-Park" target="_blank" rel="noopener">twobirdsfly/Hentai-Park</a></h3>
+    <h3 class="title"><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">obra/superpowers</a></h3>
   </div>
-  <div class="meta"><span class="tag">开源/客户端</span><span>开源趋势</span></div>
-  <div class="body"><p class="what">这是一个跨平台成人内容聚合客户端，整合图集、视频、音声、小说与游戏资源，提供聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护，界面支持八种语言。</p><p class="why"><b>为什么值得看</b> 功能设计是典型的内容聚合加离线加隐私保护组合，但内容合规与分发风险需自行评估。</p></div>
+  <div class="meta"><span class="tag">开源/方法论</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">obra/superpowers 是一套面向编码 agent 的软件开发方法论，由一组可组合 skills 和初始指令组成，确保 agent 会调用这些 skills；已列出 Claude Code、Codex、Cursor、Devin CLI 等接入方式。</p><p class="why"><b>为什么值得看</b> 多平台适配的方法论框架，可与 [2] 的轻量 skill 做法对比，判断该自建还是直接采用。</p></div>
 </article></section>
 <section class="section"><h2>论文速递<span class="count">6</span></h2><article class="item">
   <div class="item-head">
     <span class="rank">13</span>
-    <h3 class="title"><a href="https://arxiv.org/abs/2612.22959v1" target="_blank" rel="noopener">AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots</a></h3>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.25078v1" target="_blank" rel="noopener">Estimating LLM Serving Latency Near and Beyond the Training Data</a></h3>
   </div>
-  <div class="meta"><span class="tag">论文/机器人</span><span>论文速递</span><span>cs.RO</span></div>
-  <div class="body"><p class="what">论文提出 AtomHarness，针对用 LLM agent 通过工具感知场景、以分析原语控制机械臂、并把冻结 VLA 当作一种原语的方案：这类系统比端到端策略稳健，但每步调用 LLM 导致昂贵且慢，作者以原子级改造提效。</p><p class="why"><b>为什么值得看</b> 若能在保住稳健性的同时减少 LLM 调用次数，agentic 机器人才能从演示走向可承受的运行成本。</p><div class="authors">Wenrui Bao、Anh Dao、Chetan Choudhary、Huanrui Yang</div></div>
+  <div class="meta"><span class="tag">论文/推理部署</span><span>论文速递</span><span>cs.PF</span></div>
+  <div class="body"><p class="what">论文研究 LLM 服务延迟估算的迁移误差：当 GPU、模型或部署配置与训练数据不同时估算误差如何变化，以及在目标 GPU 上做一次实测能改善多少。</p><p class="why"><b>为什么值得看</b> 给缺少实测数据的硬件选型提供误差参考，做容量规划时值得评估一次实测的收益。</p><div class="authors">Yasmin Moslem、John D. Kelleher</div></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">14</span>
-    <h3 class="title"><a href="https://arxiv.org/abs/2612.22939v1" target="_blank" rel="noopener">The Metacognitive Anatomy of Multi-Turn Failures in LLMs</a></h3>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.25066v1" target="_blank" rel="noopener">From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics</a></h3>
   </div>
-  <div class="meta"><span class="tag">论文/评测</span><span>论文速递</span><span>cs.CL</span></div>
-  <div class="body"><p class="what">论文分析 LLM 多轮交互中的失败，如上下文丢失、自相矛盾、无法适应变化，并把这类失败归因于元认知缺陷，例如校准差、对自身推理有效性的自评有误。</p><p class="why"><b>为什么值得看</b> 多轮失败不只是上下文长度问题，若元认知指标可测，就能用于模型选型与交互设计。</p><div class="authors">Gabrielle Kaili-May Liu、Ben Bogin、Shawn Xu、Dror Marcus</div></div>
+  <div class="meta"><span class="tag">论文/评测</span><span>论文速递</span><span>cs.AI</span></div>
+  <div class="body"><p class="what">论文聚焦第三方 AI 保障中广泛使用的 LLM-as-a-Judge：由于输出量大且复杂，全量人工复核不可行，作者讨论对 judge 分数指标的纠正与报告方式。</p><p class="why"><b>为什么值得看</b> 评测分数要进入合规与审计证据链，指标口径的纠正方法对做 eval 报告的团队有参考价值。</p><div class="authors">Max Rizzuto、Dinah Rabe、Khoa Lam、Benjamin Lange</div></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">15</span>
-    <h3 class="title"><a href="https://arxiv.org/abs/2612.22953v1" target="_blank" rel="noopener">Provenance Tracing for World Models: Was This Agent Trained in My World Model?</a></h3>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.25148v1" target="_blank" rel="noopener">ReSight: Agentic Tracking for Referring Video Object Segmentation</a></h3>
   </div>
-  <div class="meta"><span class="tag">论文/安全</span><span>论文速递</span><span>cs.LG</span></div>
-  <div class="body"><p class="what">论文指出世界模型已成为 agent 训练的基础环境，但现有机制无法验证一个已部署 agent 是否源自某个特定世界模型；作者提出 DreamPrint，首个把 agent 溯源到其训练所用世界模型的方法。</p><p class="why"><b>为什么值得看</b> 在想象中训练 agent 带来归属与授权问题，溯源能力是模型与数据治理的前置条件。</p><div class="authors">Bihe Zhao、Xun Wang、Franziska Boenisch、Adam Dziedzic</div></div>
+  <div class="meta"><span class="tag">论文/视频</span><span>论文速递</span><span>cs.CV</span></div>
+  <div class="body"><p class="what">ReSight 面向指代视频目标分割，把跟踪做成 agent 式流程；摘要指出跟踪器需在运动、目标消失、与相似物体交互时保持身份，一次误关联会持续多帧。</p><p class="why"><b>为什么值得看</b> 点明长时身份保持是 R-VOS 的失效主因，做视频分割或跟踪的团队可关注其 agent 设计。</p><div class="authors">Ardalan Aryashad、Parsa Razmara、Tina Khezresmaeilzadeh、Sajjad Ghiasvand</div></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">16</span>
-    <h3 class="title"><a href="https://arxiv.org/abs/2612.22951v1" target="_blank" rel="noopener">Just-in-Time Worlds: An Agentic World Model That Grows Where You Go</a></h3>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.25099v1" target="_blank" rel="noopener">CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context</a></h3>
   </div>
-  <div class="meta"><span class="tag">论文/世界模型</span><span>论文速递</span><span>cs.CV</span></div>
-  <div class="body"><p class="what">论文提出即时世界：世界不预先搭建，而在用户走到哪里时就在哪里生长，需在用户到达前生成新区域、响应交互并让视野外持续演化；视频模型细节真实但无显式世界状态，编码 agent 能维护显式世界却难以完整建模。</p><p class="why"><b>为什么值得看</b> 显式世界状态加按需生成，是构造 agent 训练环境与交互式模拟的一条现实路线。</p><div class="authors">Canyu Zhao、Xunzhi Xiang、Zhu Yu、Wenbo Hu</div></div>
+  <div class="meta"><span class="tag">论文/医疗</span><span>论文速递</span><span>cs.AI</span></div>
+  <div class="body"><p class="what">CPGLM 提出用 agent 工作流起草临床实践指南，覆盖反复的证据检索、筛选、评价、综合与推荐形成；指出无约束生成容易幻觉、隔断证据与推荐的对应关系。</p><p class="why"><b>为什么值得看</b> 医疗文档场景下把黑箱生成拆成可追溯步骤的思路，可迁移到其他强证据要求的文书流程。</p><div class="authors">Xuan Zhong Feng、Keying Lyu、Anas H. Alzahrani</div></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">17</span>
-    <h3 class="title"><a href="https://arxiv.org/abs/2612.22933v1" target="_blank" rel="noopener">From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo</a></h3>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.25139v1" target="_blank" rel="noopener">BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget</a></h3>
   </div>
-  <div class="meta"><span class="tag">多智能体</span><span>论文速递</span><span>cs.AI</span></div>
-  <div class="body"><p class="what">论文提出 Zevo，一个自我改进的多智能体系统，把语言模型开发改造成持续的、反馈驱动的流程；作者指出目前模型改进仍主要由人类研究者推动。</p><p class="why"><b>为什么值得看</b> 若多智能体闭环能部分替代人工调优，模型迭代的成本与人力结构会变，值得跟踪其验证方式。</p><div class="authors">Haoyan Yang、Sai Akhil Kogilathota、Xiang Li、Solha Park</div></div>
+  <div class="meta"><span class="tag">论文/推理优化</span><span>论文速递</span><span>cs.CV</span></div>
+  <div class="body"><p class="what">论文提出 BanDiT，通过冻结预训练 DiT 的权重，把它改造成能适配不同预算的弹性网络，使一次剪枝可服务多种稀疏度；现有方法需为每个稀疏度单独校正权重，或重新训练网络。</p><p class="why"><b>为什么值得看</b> 扩散模型每步都跑完整网络，推理成本高；按预算切换稀疏度对部署更实用，但摘要未给出加速与质量数据。</p><div class="authors">Walter Simoncini、Dheeraj Varghese、Pedro M. P. Curvo、Gertjan J. Burghouts</div></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">18</span>
-    <h3 class="title"><a href="https://arxiv.org/abs/2612.22896v1" target="_blank" rel="noopener">Where Zero Coverage Stops Binding: Single-Shot Routing from 0.27B to 4.3B</a></h3>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.25108v1" target="_blank" rel="noopener">Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking</a></h3>
   </div>
-  <div class="meta"><span class="tag">模型路由</span><span>论文速递</span><span>cs.LG</span></div>
-  <div class="body"><p class="what">作者在 0.27B 至 4.3B 的 22 个指令微调模型、四个基准上考察单次路由，发现当池内模型都很小时，限制 oracle gap 的是&quot;零覆盖&quot;——无人答对的样本。</p><p class="why"><b>为什么值得看</b> 提示路由池的收益上限由覆盖度而非选择器决定，先补池内盲区比优化路由策略更实际。</p><div class="authors">Tarun Kumar Sharma</div></div>
+  <div class="meta"><span class="tag">论文/模型合并</span><span>论文速递</span><span>cs.AI</span></div>
+  <div class="body"><p class="what">论文针对持续模型合并中的任务遗忘问题：流式合并多个任务模型时，早期任务的精度会随着后续模型的加入而崩塌，作者提出基于流式子空间追踪的方法。</p><p class="why"><b>为什么值得看</b> 持续模型合并常用于省去重新训练；遗忘问题是其主要瓶颈，该方法主张在流式合并时保住早期任务精度。</p><div class="authors">Yuxin Wu、Hongteng Xu</div></div>
 </article></section>
-<section class="section"><h2>行业动态<span class="count">4</span></h2><article class="item">
+<section class="section"><h2>行业动态<span class="count">6</span></h2><article class="item">
   <div class="item-head">
     <span class="rank">19</span>
-    <h3 class="title"><a href="https://huggingface.co/blog/ibm-research/rad-tfm" target="_blank" rel="noopener">Building Robust and Domain-Adapted Tabular Foundation Models</a></h3>
+    <h3 class="title"><a href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model" target="_blank" rel="noopener">NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</a></h3>
   </div>
-  <div class="meta"><span class="tag">表格模型</span><span>行业动态</span></div>
-  <div class="body"><p class="what">IBM Research 在 Hugging Face 发布博客，主题是构建鲁棒且面向领域适配的表格基础模型（tabular foundation models）。</p><p class="why"><b>为什么值得看</b> 本条只有标题与来源可确认，无更多技术细节；做表格数据建模的读者可据原文核对方法。</p></div>
+  <div class="meta"><span class="tag">行业/表格模型</span><span>行业动态</span></div>
+  <div class="body"><p class="what">NVIDIA Kumo-Labs 发布 Tabular Language Prediction（TLP），它是一个多模态大语言模型，使用 NVIDIA Kumo Tabular 这一表格基础模型（TFM）编码器对表格数据做预测。</p><p class="why"><b>为什么值得看</b> 把表格基础模型编码器接进 LLM，表格预测或可复用语言模型的上下文学习能力；摘要仅给出概念，缺少评测细节。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">20</span>
-    <h3 class="title"><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm" target="_blank" rel="noopener">Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</a></h3>
+    <h3 class="title"><a href="https://huggingface.co/blog/ibm-research/rad-tfm" target="_blank" rel="noopener">Building Robust and Domain-Adapted Tabular Foundation Models</a></h3>
   </div>
-  <div class="meta"><span class="tag">具身智能</span><span>行业动态</span></div>
-  <div class="body"><p class="what">Multiverse Computing 发文介绍 Ash：在 8GB 显存的 Jetson 上驱动真实机械臂，所用技能在仿真环境中学习得到。</p><p class="why"><b>为什么值得看</b> 把仿真训练的技能落到 8GB 级边缘设备真机上，对低成本机器人部署路线有参考价值。</p></div>
+  <div class="meta"><span class="tag">行业/博客</span><span>行业动态</span></div>
+  <div class="body"><p class="what">IBM Research 在 Hugging Face 发布一篇博客，主题是构建更稳健、并针对特定领域做适配的表格基础模型（tabular foundation models）。</p><p class="why"><b>为什么值得看</b> 它与 [3] 同属表格基础模型方向，只是厂商博客，摘要无技术细节，可与前一条对照看各家路线。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">21</span>
-    <h3 class="title"><a href="https://huggingface.co/blog/phonon-small" target="_blank" rel="noopener">Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</a></h3>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/" target="_blank" rel="noopener">datasette-agent-sandbox-sprites 0.1a0</a></h3>
   </div>
-  <div class="meta"><span class="tag">语音开源</span><span>行业动态</span></div>
-  <div class="body"><p class="what">Phonon 开源三个 Text-to-Speech 模型，模型体积在 12 MB 到 22 MB 之间。</p><p class="why"><b>为什么值得看</b> 十几到二十几 MB 的 TTS 模型，给端侧与资源受限场景的语音合成提供了新的候选。</p></div>
+  <div class="meta"><span class="tag">工具/沙箱</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Datasette Agent 的新插件 datasette-agent-sandbox-sprites 0.1a0 发布，允许 agent 会话在由 Fly 的 Sprites 2.0 驱动的沙箱中执行代码。</p><p class="why"><b>为什么值得看</b> 给数据 agent 配上沙箱执行，才能安全地导入任意数据、运行数据清洗；版本为 0.1a0 的早期 alpha，适合跟进试用。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">22</span>
-    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/14/sarah-drasner/" target="_blank" rel="noopener">Quoting Sarah Drasner</a></h3>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/" target="_blank" rel="noopener">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</a></h3>
   </div>
-  <div class="meta"><span class="tag">WASM</span><span>行业动态</span></div>
-  <div class="body"><p class="what">Sarah Drasner 认为 AI 消化了大量工具链以及 FFI/绑定层面的摩擦，同时制造了快速、可移植沙箱的强需求，因此 WASM 的性价比已经变化。</p><p class="why"><b>为什么值得看</b> 若你在做插件系统、边缘计算、多端共享逻辑，或为 agent 生成代码做沙箱，成本账需要重算。</p></div>
-</article></section>
-<section class="section"><h2>中文圈<span class="count">2</span></h2><article class="item">
+  <div class="meta"><span class="tag">工具/沙箱</span><span>行业动态</span></div>
+  <div class="body"><p class="what">作者介绍如何用 Fly 当天发布的 Sprites 2.0，作为 Datasette Agent 的沙箱代码执行环境；起因是他一直想为 agent 增加安全的代码执行能力。</p><p class="why"><b>为什么值得看</b> 这与 [5] 是同一件事的博客版与插件版；关注 agent 代码执行隔离方案的开发者可看其实现取舍。</p></div>
+</article>
+<article class="item">
   <div class="item-head">
     <span class="rank">23</span>
-    <h3 class="title"><a href="https://www.v2ex.com/t/1264803#reply25" target="_blank" rel="noopener">150 万行 Rust 开源新数据库 WodenBase, 50MB, 完全兼容 MySQL, 超高性能与大量 AI 特性</a></h3>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/15/hn-50906511/" target="_blank" rel="noopener">Ask HN: How do I stop getting dumber</a></h3>
   </div>
-  <div class="meta"><span class="tag">开源数据库</span><span>中文圈</span></div>
-  <div class="body"><p class="what">作者发布 Rust 编写的开源数据库 WodenBase，兼容 MySQL 协议与常用 SQL，称代码 150 万行、安装包 50MB、TPC-H 性能为 MySQL 的 20 倍。</p><p class="why"><b>为什么值得看</b> 应用可用原 MySQL 驱动读写，事务、分析查询与 AI 检索同引擎；但性能数字均为作者自述，需自行验证。</p><div class="authors">zlw14270</div></div>
+  <div class="meta"><span class="tag">社区/观点</span><span>行业动态</span></div>
+  <div class="body"><p class="what">在 Hacker News 的提问“How do I stop getting dumber”下的一条评论中，作者建议保持好奇，并引用 Brad Fitzpatrick 的经验：不断学习技术栈中更底层的东西会带来回报。</p><p class="why"><b>为什么值得看</b> 非技术条目，但指向常见焦虑：用学习更底层的东西对抗能力退化，是资深工程师的经验之谈。</p></div>
 </article>
 <article class="item">
   <div class="item-head">
     <span class="rank">24</span>
-    <h3 class="title"><a href="https://www.v2ex.com/t/1264978#reply15" target="_blank" rel="noopener">GPT 毁掉年轻人的 8 招，我全中过</a></h3>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/16/datasette/" target="_blank" rel="noopener">datasette 1.0a49</a></h3>
   </div>
-  <div class="meta"><span class="tag">行业观察</span><span>中文圈</span></div>
-  <div class="body"><p class="what">作者转述 X 上热门实验&quot;想办法毁掉一个年轻人&quot;：模型给出的方案是让人对&quot;成为更好的自己&quot;上瘾，提前获得认知优越感，并同时持有多个正确目标。</p><p class="why"><b>为什么值得看</b> 可当作对目标过载与学习焦虑的反向提醒，但属观点转述与创作，不是研究结论。</p><div class="authors">jimmyPeng</div></div>
+  <div class="meta"><span class="tag">工具/发布</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Datasette 发布 1.0a49：新增列提取功能，可把表中一个或多个列抽取到新表，并用外键引用；另带来新的 API explorer，以及改进的权限检查追踪与调试机制。</p><p class="why"><b>为什么值得看</b> 列提取是数据整理的常见操作；权限检查追踪对多用户部署时排查权限问题更有价值。</p></div>
 </article></section>
-<div class="takeaway"><div class="lbl">今日判断</div><p>agent 编程与视频生成正快速工具化，模型、开源编辑器与 skill 仓库同日更新。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>3 次模型调用</span><span>$0.0044</span><span>生成于 2026-12-16 00:43</span><span><a href="index.html">最新一期</a></span></footer>
+<div class="takeaway"><div class="lbl">今日判断</div><p>AI 降低了产出成本，却把维护、安全和采纳率的成本留给了使用者。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>3 次模型调用</span><span>$0.0042</span><span>生成于 2026-12-16 18:11</span><span><a href="index.html">最新一期</a></span></footer>
 </div>
 </body>
 </html>

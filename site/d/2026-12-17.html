@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>每日技术简报 · 2026-12-17</title>
+<meta property="og:title" content="每日技术简报 · 2026-12-17">
+<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-12-17.html">
+<style>
+:root{
+  --ink:#14181f; --ink-2:#3d4653; --ink-3:#6b7686;
+  --bg:#fbfaf7; --card:#ffffff; --line:#e6e2da;
+  --accent:#0f62fe; --accent-soft:#e8f0ff;
+  --whale:#2b6cb0; --warm:#b45309;
+  --serif:"Iowan Old Style","Charter","Songti SC","Noto Serif CJK SC",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",
+         "Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:"SF Mono","JetBrains Mono",Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ink:#e9eaee; --ink-2:#b6bcc9; --ink-3:#8b94a5;
+    --bg:#0f1216; --card:#161a20; --line:#262b33;
+    --accent:#6ea8ff; --accent-soft:#1b2637; --whale:#7aa7d9; --warm:#e0a458; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px 72px}
+
+/* ── 报头 ── */
+header.top{padding:34px 0 22px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.masthead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.masthead h1{font-family:var(--serif);font-size:30px;margin:0;letter-spacing:-.4px}
+.masthead .date{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums}
+.masthead nav{margin-left:auto;font-size:13px;display:flex;gap:16px}
+.tagline{color:var(--ink-2);font-size:14px;margin-top:6px}
+
+/* ── 导语 ── */
+.lede{font-family:var(--serif);font-size:18.5px;line-height:1.72;color:var(--ink);
+  margin:0 0 26px;padding-left:16px;border-left:3px solid var(--accent)}
+.lede .lbl{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+
+/* ── 板块 ── */
+.section{margin:38px 0 0}
+.section h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600;margin:0 0 14px;padding-bottom:8px;
+  border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+.section h2 .count{font-variant-numeric:tabular-nums;color:var(--accent);
+  background:var(--accent-soft);border-radius:20px;padding:1px 8px;
+  font-size:11px;letter-spacing:0}
+
+/* ── 条目 ── */
+.item{padding:16px 0 18px;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:0}
+.item-head{display:flex;gap:10px;align-items:baseline}
+.rank{font-family:var(--mono);font-size:12px;color:var(--ink-3);
+  min-width:22px;padding-top:3px;font-variant-numeric:tabular-nums}
+.title{font-size:17px;font-weight:600;line-height:1.45;letter-spacing:-.1px;margin:0}
+.title a{color:var(--ink)}
+.title a:hover{color:var(--accent);text-decoration:none}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--ink-3);
+  margin:6px 0 0 32px;font-variant-numeric:tabular-nums}
+.meta .tag{color:var(--whale);background:var(--accent-soft);border-radius:4px;
+  padding:1px 7px;font-size:11px;font-weight:600;letter-spacing:.02em}
+.body{margin:8px 0 0 32px}
+.what{color:var(--ink-2);font-size:14.5px;margin:0}
+.why{color:var(--ink-2);font-size:13.5px;margin:7px 0 0;padding-left:11px;
+  border-left:2px solid var(--line)}
+.why b{color:var(--warm);font-weight:600;font-size:12px;letter-spacing:.06em}
+.raw{color:var(--ink-3);font-size:13.5px;margin:0}
+.authors{color:var(--ink-3);font-size:12.5px;margin-top:5px}
+
+/* ── 今日判断 / 页脚 ── */
+.takeaway{margin:44px 0 0;padding:20px 22px;background:var(--card);
+  border:1px solid var(--line);border-radius:10px}
+.takeaway .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--warm);font-weight:700}
+.takeaway p{margin:8px 0 0;font-size:15.5px;line-height:1.65}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--ink-3);display:flex;gap:16px;flex-wrap:wrap;
+  font-variant-numeric:tabular-nums}
+footer a{color:var(--ink-3);text-decoration:underline}
+.degraded{background:#fff8e6;border:1px solid #f0d9a8;color:#7a5a12;
+  padding:10px 14px;border-radius:8px;font-size:13px;margin-bottom:24px}
+@media (prefers-color-scheme: dark){.degraded{background:#2a2415;border-color:#4a3d1d;color:#e0bf7a}}
+
+/* ── 归档 ── */
+.arc-list{list-style:none;padding:0;margin:0}
+.arc-list li{display:flex;gap:14px;align-items:baseline;padding:11px 0;
+  border-bottom:1px solid var(--line);font-size:15px}
+.arc-list .d{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);min-width:88px}
+.arc-list .t{color:var(--ink-2);font-size:13.5px;margin-left:auto;text-align:right;
+  max-width:52%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:640px){
+  .masthead h1{font-size:24px}
+  .masthead nav{width:100%;margin-left:0}
+  .body,.meta{margin-left:0}
+  .rank{display:none}
+  .arc-list .t{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="masthead">
+    <h1>每日技术简报</h1>
+    <span class="date">2026 年 12 月 17 日 · 星期四</span>
+    <nav><a href="archive.html">归档</a><a href="feed.xml">RSS</a></nav>
+  </div>
+  <div class="tagline">AI · 开源 · 工程 —— 每天 5 分钟读完</div>
+</header><div class="lede"><span class="lbl">今日概述</span>今日热议主线是 AI 生成内容的过剩与副作用：HN 上有人痛斥收到的 Claude 输出，Allstate 被指遭 AI 工具持续攻击，另有研究与当前 AI 路线相左。开源侧有 Go 框架 Fiber 与红队 Agent Decepticon。</div>
+<section class="section"><h2>社区热议<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">01</span>
+    <h3 class="title"><a href="https://wisdomtable.ai/" target="_blank" rel="noopener">Show HN: I&#x27;m 80 and built a wisdom playground with AI</a></h3>
+  </div>
+  <div class="meta"><span class="tag">社区/人物</span><span>社区热议</span><span>HN 136 分</span></div>
+  <div class="body"><p class="what">作者自述 80 岁，做过裁缝，参与创办田纳西 The Farm 社区与 The Book Publishing Company，禅修六十年；自称不是程序员，几个月内在 iPad 上与 Claude 对话做出这个「wisdom playground」。</p><p class="why"><b>为什么值得看</b> 摘要未披露技术栈与实现方式，只说明非编程者也能靠对话式工具做出并发布作品。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">02</span>
+    <h3 class="title"><a href="https://news.ycombinator.com/item?id=50927814" target="_blank" rel="noopener">I don&#x27;t want your goddamn Claude output</a></h3>
+  </div>
+  <div class="meta"><span class="tag">社区/AI</span><span>社区热议</span><span>HN 1029 分</span></div>
+  <div class="body"><p class="what">作者在 HN 发文，说自己被大量 Claude 生成的整段文本淹没，认为会写一两句 prompt 不代表性专业能力，并拒绝为别人的 AI 输出做「这样讲得通吗」的审核。</p><p class="why"><b>为什么值得看</b> 反映 AI 生成文本带来的社交成本，开发者需考虑输出对接收方的负担。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">03</span>
+    <h3 class="title"><a href="https://www.allstate.com/serviceupdate" target="_blank" rel="noopener">Allstate has been attacked almost continuously by AI tools</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/存疑</span><span>社区热议</span><span>HN 434 分</span></div>
+  <div class="body"><p class="what">条目标题称 Allstate 几乎持续遭受 AI 工具攻击，获 HN 434 分；但摘要只给出该公司「帮助客户实现希望与梦想」的官方简介，没有攻击方式、规模或时间。</p><p class="why"><b>为什么值得看</b> 摘要与标题明显不匹配，攻击类型和影响均无法核实，只能当作待查线索。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">04</span>
+    <h3 class="title"><a href="https://www.fast.ai/posts/2026-12-09-problem-finding/" target="_blank" rel="noopener">AI undermines decades of research on effective problem solving</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/观点</span><span>社区热议</span><span>HN 387 分</span></div>
+  <div class="body"><p class="what">一篇讨论指出，来自生物学、艺术与工业设计等领域的多年问题解决研究，与当前 AI 的技术路线相矛盾，标题直指 AI 正在削弱这些研究成果。</p><p class="why"><b>为什么值得看</b> 属于对 AI 发展路线的批评视角，可对照 agent 与推理设计中的常见假设。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">05</span>
+    <h3 class="title"><a href="https://github.com/saadkamal/opensky" target="_blank" rel="noopener">Opensky – Open-source alternative to OpenAI Skydive</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/工具</span><span>社区热议</span><span>HN 444 分</span></div>
+  <div class="body"><p class="what">Opensky 定位为 OpenAI Skydive 的开源替代品，支持 macOS、Windows、Linux；可用 ChatGPT 或 Gemini Live 以语音或文本控制桌面，也可通过 Ollama 与 Whisper 离线运行。</p><p class="why"><b>为什么值得看</b> 桌面控制同时提供云端与本地离线两条路径，不绑定单一模型供应商。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">06</span>
+    <h3 class="title"><a href="https://annas-archive.gl/" target="_blank" rel="noopener">The end of Anna&#x27;s Archive</a></h3>
+  </div>
+  <div class="meta"><span class="tag">版权/合规</span><span>社区热议</span><span>HN 2472 分</span></div>
+  <div class="body"><p class="what">Anna&#x27;s Archive 公告称遭遇疑似执法行动，服务器被锁；志愿团队本身无恙，但无法访问数据也不能继续运营，因此很可能就此终结。该条目在 HN 获 2472 分。</p><p class="why"><b>为什么值得看</b> 影子图书馆被执法关停的直接信号，依赖其数据集的下载渠道可能中断。</p></div>
+</article></section>
+<section class="section"><h2>开源趋势<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">07</span>
+    <h3 class="title"><a href="https://github.com/gofiber/fiber" target="_blank" rel="noopener">gofiber/fiber</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/框架</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">gofiber/fiber 是受 Express 启发的 Go Web 框架，构建在 Fasthttp 之上，强调零内存分配与性能；文档写明需 Go 1.26 或更高版本，赞助商提供 IDE 许可与 AI 额度。</p><p class="why"><b>为什么值得看</b> 版本门槛写到 Go 1.26，做框架选型或升级时需要先确认工具链是否满足要求。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">08</span>
+    <h3 class="title"><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">BitterSecurity/Decepticon</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/开源</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Decepticon 自称面向红队的自主 hacking agent；项目正在把全部代码移植到 Rust，并开发 Windows、Linux、macOS 桌面应用，自托管 web workspace 即将推出，桌面版进度慢于预期。</p><p class="why"><b>为什么值得看</b> 红队自动化 agent 转向 Rust 与桌面端，现已放出开源 CLI demo 可先评估。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">09</span>
+    <h3 class="title"><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener">heygen-com/hyperframes</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/工具</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">HeyGen 开源的 AI 视频编辑器 HyperFrames，可编辑自有素材，也可用 Claude Code、Codex 或免费 Studio app 创建和重制视频；流程是写 HTML、渲染 MP4，明确面向人类和 agent。</p><p class="why"><b>为什么值得看</b> 把视频生产做成“写 HTML→渲染”的文本接口，方便 agent 直接调用，值得关注其与现有剪辑流水线的配合。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">10</span>
+    <h3 class="title"><a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener">shanraisshan/claude-code-best-practice</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/实践</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">shanraisshan 整理的 Claude Code 最佳实践仓库，主张从 vibe coding 转向 agentic engineering，并列出 Agents、Commands、Skills 三类配置分别放在 .claude 下的哪些位置。</p><p class="why"><b>为什么值得看</b> 把零散提示词经验沉淀成可复用的目录规范，对想把 Claude Code 接入团队流程的开发者有参考价值。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">11</span>
+    <h3 class="title"><a href="https://github.com/jamwithai/production-agentic-rag-course" target="_blank" rel="noopener">jamwithai/production-agentic-rag-course</a></h3>
+  </div>
+  <div class="meta"><span class="tag">教程/RAG</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">jamwithai 的 production-agentic-rag-course 是动手型课程，第一阶段以 arXiv 论文策展助手为例，边实现边学习构建生产级 RAG（Retrieval-Augmented Generation）研究助手系统。</p><p class="why"><b>为什么值得看</b> RAG 仍是需求最高的 AI 工程技能之一，这种以完整系统为主线的课程比单点教程更贴近落地。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">12</span>
+    <h3 class="title"><a href="https://github.com/vllm-project/vllm-ascend" target="_blank" rel="noopener">vllm-project/vllm-ascend</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/推理</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">vllm-project/vllm-ascend 是社区维护的 vLLM 华为昇腾硬件插件，仓库自述提到 2026/10 发布正式版 v0.30.0，2026/12 又发布 v0.30.0.post2，并给出支持矩阵和官方指引。</p><p class="why"><b>为什么值得看</b> vLLM 生态向昇腾扩展，做多硬件推理部署的团队可据此判断版本可用性和支持范围。</p></div>
+</article></section>
+<section class="section"><h2>论文速递<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">13</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.26319v1" target="_blank" rel="noopener">Factor Reuse Leaks: Recovering TEE-Shielded Models from Obfuscated Weights</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/安全</span><span>论文速递</span><span>cs.CR</span></div>
+  <div class="body"><p class="what">论文指出 TEE-shielded LLM partition 为省 TEE 内存会跨层复用构成掩码的因子，但这使各层混淆权重相互关联，攻击者可借此从混淆权重中恢复被保护的微调权重。</p><p class="why"><b>为什么值得看</b> 这是对 TEE 保护微调权重的直接泄漏路径，做端侧私有模型部署的团队应检查自己的掩码复用时序。</p><div class="authors">Hao Yang、Liuqiao Chen、Haifeng Qian、Junqing Gong</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">14</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.26283v1" target="_blank" rel="noopener">Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/安全</span><span>论文速递</span><span>cs.AI</span></div>
+  <div class="body"><p class="what">论文认为 agentic AI 缺少通用鲁棒性保证，安全只能针对指定能力的对手做经验性评估；评估是否可信，取决于对手能否优化攻击并适应已部署的防御，提出以 reward 为核心的方案。</p><p class="why"><b>为什么值得看</b> 把对抗评估从静态测试变成会自适应防御的攻防循环，对红队和安全基准设计有直接借鉴。</p><div class="authors">Ilias Tsingenopoulos、Shae McFadden、Abel Rodriguez Romero、Joppe Bos</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">15</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.26367v1" target="_blank" rel="noopener">Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/基准</span><span>论文速递</span><span>cs.AI</span></div>
+  <div class="body"><p class="what">论文提出无参考的机械装配基准，考察 LLM agent 能否设计真实机器，而不只是生成 3D 几何：装配必须存在可行顺序，且要在真实制造公差下运转。</p><p class="why"><b>为什么值得看</b> 把 LLM 的 3D 生成能力拉向工程约束检验，暴露“能建模”与“能造出来”的差距。</p><div class="authors">Maximilian Leutschafft、Angela Dai</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">16</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.26359v1" target="_blank" rel="noopener">Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/算法</span><span>论文速递</span><span>cs.NE</span></div>
+  <div class="body"><p class="what">论文针对遗传编程等符号回归方法中算子与策略全程不变、变异只是随机扰动重组的问题，提出用 LLM 作为语义引导，使搜索过程有信息、动态调整。</p><p class="why"><b>为什么值得看</b> 给出用 LLM 替换盲目算子的具体路径，评估符号回归类工具时可关注这类混合方案。</p><div class="authors">Jiří Kubalík、Erik Derner、Naďa Fučelová、Robert Babuška</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">17</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.26329v1" target="_blank" rel="noopener">STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文</span><span>论文速递</span><span>cs.LG</span></div>
+  <div class="body"><p class="what">GRPO 训练 coding agent 时，tool rollout 成本高，全失败组无法形成奖励对比，稀疏成功组正例少；STIR 用结构化执行证据支持教师诊断、需检查的 sandbox 重入和学生生成修正。</p><p class="why"><b>为什么值得看</b> 把失败轨迹转成可学习修正信号，是对 agentic RL 奖励稀疏问题的直接工程化尝试；值得跟踪成本收益。</p><div class="authors">Anxin Tian、Xing Li、Yiming Li、Jiannan Wu</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">18</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.26285v1" target="_blank" rel="noopener">Optimizing RAG Performance through Regime-Dependent Causal Modeling</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文</span><span>论文速递</span><span>cs.LG</span></div>
+  <div class="body"><p class="what">RAG 效果取决于 chunking 策略、embedding 模型、检索方法、reranking 与生成器选择等一组相互作用的设计项，因此配置优化成本高、难度大。</p><p class="why"><b>为什么值得看</b> 调 RAG 时应把配置看成一整套相互影响的因果问题，不能逐项孤立调参。</p><div class="authors">Wioletta Stobieniecka、Łukasz Wolański、Zmnako Awrahman、Bartosz Wieciech</div></div>
+</article></section>
+<section class="section"><h2>行业动态<span class="count">4</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">19</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/" target="_blank" rel="noopener">xkcd 3338: Internet Friends</a></h3>
+  </div>
+  <div class="meta"><span class="tag">行业文化</span><span>行业动态</span></div>
+  <div class="body"><p class="what">xkcd 第 3338 期《Internet Friends》，作者称这是很长的一篇、值得花时间细读，标签涉及互联网历史、AI、生成式 AI 与 LLM。</p><p class="why"><b>为什么值得看</b> 被 Lobste.rs 推荐的长篇漫画，主题是互联网老友与 AI，适合作为行业文化读物。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">20</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/" target="_blank" rel="noopener">Datasette Enrichments (Datasette Advent Day 16)</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Datasette Enrichments 可对表做逐行变换，如地理编码或正则提取；新版本支持 Datasette Agent，agent 能替你建议并配置 enrichment 后运行。</p><p class="why"><b>为什么值得看</b> 数据清洗从手写脚本转为 agent 配置，结合 Datasette 的分享能力，适合轻量数据处理场景。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">21</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/" target="_blank" rel="noopener">datasette-agent-sandbox-sprites 0.1a0</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具</span><span>行业动态</span></div>
+  <div class="body"><p class="what">发布 datasette-agent-sandbox-sprites 0.1a0：这是 Datasette Agent 的新插件，让 agent 会话在 Fly 的新版 Sprites 2.0 驱动下在 sandbox 中执行代码。</p><p class="why"><b>为什么值得看</b> 给 agent 代码执行加上隔离层，是 agent 工具链补齐安全边界的一步；本地数据探索时可以先试用。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">22</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/16/sighting-420517649/" target="_blank" rel="noopener">California Brown Pelican</a></h3>
+  </div>
+  <div class="meta"><span class="tag">生态</span><span>行业动态</span></div>
+  <div class="body"><p class="what">在加州 Pillar Point 港拍到加州褐鹈鹕；作者指出，此时它们仍留在本地海滩并非好事：海洋状况导致食物短缺，它们本应南迁到分布区南端繁殖。</p><p class="why"><b>为什么值得看</b> 一条生态观察：海鸟滞留反映海洋食物链异常；国际鸟盟救援组织也写到今年对海鸟格外艰难。</p></div>
+</article></section>
+<section class="section"><h2>中文圈<span class="count">2</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">23</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/517511.html" target="_blank" rel="noopener">刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发</a></h3>
+  </div>
+  <div class="meta"><span class="tag">芯片</span><span>中文圈</span></div>
+  <div class="body"><p class="what">中文媒体报道称 OpenAI 自研芯片的推理性能超过英伟达，且 GPT 参与了研发；文中引述观点是“每瓦吞吐量就是收入”。</p><p class="why"><b>为什么值得看</b> 竞争指标从峰值算力转向每瓦吞吐量，直接对应推理成本；但报道只有一句，需等一手数据核实。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">24</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/517538.html" target="_blank" rel="noopener">百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA</a></h3>
+  </div>
+  <div class="meta"><span class="tag">生物科技</span><span>中文圈</span></div>
+  <div class="body"><p class="what">百曜科技公布 AI 虚拟细胞“登月”计划，目标是做生命科学版 EDA；摘要称 AI 虚拟细胞有望成为 Bio-EDA 的核心仿真与预测引擎之一。</p><p class="why"><b>为什么值得看</b> 把 EDA 范式套到细胞建模上，若成立可改变生物学实验的试错方式，目前仍处于计划阶段。</p></div>
+</article></section>
+<div class="takeaway"><div class="lbl">今日判断</div><p>AI 生成文本的接收方成本正在成为公开议题，比工具本身更值得关注。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>3 次模型调用</span><span>$0.0036</span><span>生成于 2026-12-17 11:13</span><span><a href="index.html">最新一期</a></span></footer>
+</div>
+</body>
+</html>

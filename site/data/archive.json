@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "date": "2026-12-18",
+      "lede": "今天的条目集中在安全与合规：1Password autofill 泄露、Keycloak 认证绕过、加拿大 C-22 法案通过并引发企业迁出；AI 侧则有 Mistral 新模型和 Claude 相关的生物学科研资助计划。",
+      "takeaway": "隐私与身份基础设施是最脆弱的一环：C-22 与 Keycloak 漏洞指向同一处。",
+      "count": 24
+    },
+    {
       "date": "2026-12-17",
       "lede": "今日热议主线是 AI 生成内容的过剩与副作用：HN 上有人痛斥收到的 Claude 输出，Allstate 被指遭 AI 工具持续攻击，另有研究与当前 AI 路线相左。开源侧有 Go 框架 Fiber 与红队 Agent Decepticon。",
       "takeaway": "AI 生成文本的接收方成本正在成为公开议题，比工具本身更值得关注。",

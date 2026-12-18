@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>每日技术简报 · 2026-12-18</title>
+<meta property="og:title" content="每日技术简报 · 2026-12-18">
+<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-12-18.html">
+<style>
+:root{
+  --ink:#14181f; --ink-2:#3d4653; --ink-3:#6b7686;
+  --bg:#fbfaf7; --card:#ffffff; --line:#e6e2da;
+  --accent:#0f62fe; --accent-soft:#e8f0ff;
+  --whale:#2b6cb0; --warm:#b45309;
+  --serif:"Iowan Old Style","Charter","Songti SC","Noto Serif CJK SC",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",
+         "Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:"SF Mono","JetBrains Mono",Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ink:#e9eaee; --ink-2:#b6bcc9; --ink-3:#8b94a5;
+    --bg:#0f1216; --card:#161a20; --line:#262b33;
+    --accent:#6ea8ff; --accent-soft:#1b2637; --whale:#7aa7d9; --warm:#e0a458; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px 72px}
+
+/* ── 报头 ── */
+header.top{padding:34px 0 22px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.masthead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.masthead h1{font-family:var(--serif);font-size:30px;margin:0;letter-spacing:-.4px}
+.masthead .date{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums}
+.masthead nav{margin-left:auto;font-size:13px;display:flex;gap:16px}
+.tagline{color:var(--ink-2);font-size:14px;margin-top:6px}
+
+/* ── 导语 ── */
+.lede{font-family:var(--serif);font-size:18.5px;line-height:1.72;color:var(--ink);
+  margin:0 0 26px;padding-left:16px;border-left:3px solid var(--accent)}
+.lede .lbl{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+
+/* ── 板块 ── */
+.section{margin:38px 0 0}
+.section h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600;margin:0 0 14px;padding-bottom:8px;
+  border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+.section h2 .count{font-variant-numeric:tabular-nums;color:var(--accent);
+  background:var(--accent-soft);border-radius:20px;padding:1px 8px;
+  font-size:11px;letter-spacing:0}
+
+/* ── 条目 ── */
+.item{padding:16px 0 18px;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:0}
+.item-head{display:flex;gap:10px;align-items:baseline}
+.rank{font-family:var(--mono);font-size:12px;color:var(--ink-3);
+  min-width:22px;padding-top:3px;font-variant-numeric:tabular-nums}
+.title{font-size:17px;font-weight:600;line-height:1.45;letter-spacing:-.1px;margin:0}
+.title a{color:var(--ink)}
+.title a:hover{color:var(--accent);text-decoration:none}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--ink-3);
+  margin:6px 0 0 32px;font-variant-numeric:tabular-nums}
+.meta .tag{color:var(--whale);background:var(--accent-soft);border-radius:4px;
+  padding:1px 7px;font-size:11px;font-weight:600;letter-spacing:.02em}
+.body{margin:8px 0 0 32px}
+.what{color:var(--ink-2);font-size:14.5px;margin:0}
+.why{color:var(--ink-2);font-size:13.5px;margin:7px 0 0;padding-left:11px;
+  border-left:2px solid var(--line)}
+.why b{color:var(--warm);font-weight:600;font-size:12px;letter-spacing:.06em}
+.raw{color:var(--ink-3);font-size:13.5px;margin:0}
+.authors{color:var(--ink-3);font-size:12.5px;margin-top:5px}
+
+/* ── 今日判断 / 页脚 ── */
+.takeaway{margin:44px 0 0;padding:20px 22px;background:var(--card);
+  border:1px solid var(--line);border-radius:10px}
+.takeaway .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--warm);font-weight:700}
+.takeaway p{margin:8px 0 0;font-size:15.5px;line-height:1.65}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--ink-3);display:flex;gap:16px;flex-wrap:wrap;
+  font-variant-numeric:tabular-nums}
+footer a{color:var(--ink-3);text-decoration:underline}
+.degraded{background:#fff8e6;border:1px solid #f0d9a8;color:#7a5a12;
+  padding:10px 14px;border-radius:8px;font-size:13px;margin-bottom:24px}
+@media (prefers-color-scheme: dark){.degraded{background:#2a2415;border-color:#4a3d1d;color:#e0bf7a}}
+
+/* ── 归档 ── */
+.arc-list{list-style:none;padding:0;margin:0}
+.arc-list li{display:flex;gap:14px;align-items:baseline;padding:11px 0;
+  border-bottom:1px solid var(--line);font-size:15px}
+.arc-list .d{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);min-width:88px}
+.arc-list .t{color:var(--ink-2);font-size:13.5px;margin-left:auto;text-align:right;
+  max-width:52%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:640px){
+  .masthead h1{font-size:24px}
+  .masthead nav{width:100%;margin-left:0}
+  .body,.meta{margin-left:0}
+  .rank{display:none}
+  .arc-list .t{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="masthead">
+    <h1>每日技术简报</h1>
+    <span class="date">2026 年 12 月 18 日 · 星期五</span>
+    <nav><a href="archive.html">归档</a><a href="feed.xml">RSS</a></nav>
+  </div>
+  <div class="tagline">AI · 开源 · 工程 —— 每天 5 分钟读完</div>
+</header><div class="lede"><span class="lbl">今日概述</span>今天的条目集中在安全与合规：1Password autofill 泄露、Keycloak 认证绕过、加拿大 C-22 法案通过并引发企业迁出；AI 侧则有 Mistral 新模型和 Claude 相关的生物学科研资助计划。</div>
+<section class="section"><h2>社区热议<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">01</span>
+    <h3 class="title"><a href="https://www.terra.security/blog/1leak-1password-autofill-leak" target="_blank" rel="noopener">1Password autofill leaked name, email and partial card numbers</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全</span><span>社区热议</span><span>HN 336 分</span></div>
+  <div class="body"><p class="what">HN 336 分讨论指出，1Password 的 autofill 菜单会让网页推断出用户的姓名、邮箱和部分卡号数字；姓名与卡片相关问题已修复，邮箱仍默认泄露。</p><p class="why"><b>为什么值得看</b> 自动填充菜单的内容和呈现本身就是侧信道；浏览器扩展和密码管理器需按最小暴露原则设计。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">02</span>
+    <h3 class="title"><a href="https://news.ycombinator.com/item?id=50936177" target="_blank" rel="noopener">Ask HN: Google disabled my company&#x27;s billing mail out of the blue</a></h3>
+  </div>
+  <div class="meta"><span class="tag">商业/风险</span><span>社区热议</span><span>HN 637 分</span></div>
+  <div class="body"><p class="what">一位用户称，公司唯一接收所有订阅与账单的 Google 邮箱被无预警停用；因短信验证循环无法登录申诉，Google One 与 BBB 投诉均只得到模板回复。</p><p class="why"><b>为什么值得看</b> 关键业务邮箱单点依赖第三方，申诉通道失效时几乎无补救；这是自建域名邮箱与多通道备份的理由。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">03</span>
+    <h3 class="title"><a href="https://www.anthropic.com/conjectures" target="_blank" rel="noopener">Claude Conjectures</a></h3>
+  </div>
+  <div class="meta"><span class="tag">AI/研究</span><span>社区热议</span><span>HN 495 分</span></div>
+  <div class="body"><p class="what">一个公开目录收录了科学家借助 Claude 发现的、在生物学中有前景的方向，并提供最高 1 亿美元 grant，供科学家申请以推进这些方向。</p><p class="why"><b>为什么值得看</b> AI 正从辅助工具变成研究选题的来源，科研议程的生成方式开始变化，后续同行评议结果值得跟踪。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">04</span>
+    <h3 class="title"><a href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener">Mistral 5 Nano and Flash</a></h3>
+  </div>
+  <div class="meta"><span class="tag">AI/模型</span><span>社区热议</span><span>HN 981 分</span></div>
+  <div class="body"><p class="what">Mistral 发布 Mistral 5 Nano 与 Flash，官方页面强调企业级 AI 平台、开放模型，以及 fine-tune、助理与 agent 部署能力，该条目在 HN 获得 981 分。</p><p class="why"><b>为什么值得看</b> 小尺寸模型向低成本和端侧场景推进，企业私有化部署的可选项因此增加。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">05</span>
+    <h3 class="title"><a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake" target="_blank" rel="noopener">Bill C-22&#x27;s passage is a generational mistake</a></h3>
+  </div>
+  <div class="meta"><span class="tag">政策/隐私</span><span>社区热议</span><span>HN 1280 分</span></div>
+  <div class="body"><p class="what">加拿大 C-22 法案通过，被批评为“世代性错误”；相关讨论串提到企业正在离开加拿大，Windscribe 已宣布迁出。</p><p class="why"><b>为什么值得看</b> lawful access 与隐私的边界被重新划定；在加拿大运营或服务加拿大用户的产品需重新评估合规。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">06</span>
+    <h3 class="title"><a href="https://nvd.nist.gov/vuln/detail/cve-2026-127227" target="_blank" rel="noopener">Keycloak authentication bypass/account takeover vulnerability</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全</span><span>社区热议</span><span>HN 279 分</span></div>
+  <div class="body"><p class="what">Keycloak 被曝出认证绕过和账户接管漏洞，该条目在 HN 获得 279 分，摘要未提供更多技术细节。</p><p class="why"><b>为什么值得看</b> Keycloak 是大量企业 SSO 的核心组件，身份层漏洞相当于全站失守，应尽快核对版本并打补丁。</p></div>
+</article></section>
+<section class="section"><h2>开源趋势<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">07</span>
+    <h3 class="title"><a href="https://github.com/gofiber/fiber" target="_blank" rel="noopener">gofiber/fiber</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/工具</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">gofiber/fiber 是受 Express 启发的 Go Web 框架，构建在 Fasthttp 之上，强调零内存分配与高性能，并要求 Go 1.26 以上版本。</p><p class="why"><b>为什么值得看</b> 值得关注 Go 生态中性能取向框架的最低版本门槛，以及靠赞助维持的模式。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">08</span>
+    <h3 class="title"><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">BitterSecurity/Decepticon</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/开源</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Decepticon 是面向 Red Team 的自主 hacking agent，项目正整体移植到 Rust，并开发 Windows、Linux、macOS 桌面应用，自托管 web 工作区待发布。</p><p class="why"><b>为什么值得看</b> 红队自动化 agent 正被封装成开源 CLI，防御方需拿这类工具链来测试自身暴露面。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">09</span>
+    <h3 class="title"><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener">heygen-com/hyperframes</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源视频工具</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">HeyGen 开源 HyperFrames：一款 AI 视频编辑器，可编辑自有素材，也能用 Claude Code、Codex 或免费 Studio 应用创建与重制视频；工作流是写 HTML、渲染 MP4，并标明 built for agents。</p><p class="why"><b>为什么值得看</b> 把视频生产压成 agent 可读写的 HTML 加渲染管线，是 agent 工具链向多模态内容延伸的一个具体样本。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">10</span>
+    <h3 class="title"><a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener">shanraisshan/claude-code-best-practice</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源Agent工程</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">一个 Claude Code 最佳实践仓库，口号是从 vibe coding 走向 agentic engineering，梳理了 subagents、commands、skills 三类概念及它们在 .claude 目录下的文件位置。</p><p class="why"><b>为什么值得看</b> 把 agent 编码从随手提示变成有目录约定和结构规范的工程实践，适合想统一团队用法的开发者参考。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">11</span>
+    <h3 class="title"><a href="https://github.com/jamwithai/production-agentic-rag-course" target="_blank" rel="noopener">jamwithai/production-agentic-rag-course</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源教程</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">一门面向学习者的 agentic RAG 实战课程，第一阶段做 arXiv 论文整理助手，从零搭建完整研究助理系统，强调动手实现而非概念讲解。</p><p class="why"><b>为什么值得看</b> 把 RAG 当生产系统而非 demo 来讲，适合想把检索增强推进到可运行系统的工程师按阶段跟进。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">12</span>
+    <h3 class="title"><a href="https://github.com/vllm-project/vllm-ascend" target="_blank" rel="noopener">vllm-project/vllm-ascend</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源硬件适配</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">vLLM 面向华为昇腾的社区维护硬件插件，附文档与支持矩阵；摘要列出 2026 年 10 月发布 v0.30.0、12 月发布 v0.30.0.post2 两个版本。</p><p class="why"><b>为什么值得看</b> 昇腾上跑 vLLM 推理的入口项目，版本节奏显示其在跟进上游，但社区维护性质决定了要先查支持矩阵。</p></div>
+</article></section>
+<section class="section"><h2>论文速递<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">13</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.27806v1" target="_blank" rel="noopener">Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文可观测性</span><span>论文速递</span><span>cs.CR</span></div>
+  <div class="body"><p class="what">论文提出 Loghub-3.0，一个面向 agent 云系统、与软件工程对齐的大规模可观测性 benchmark，并指出现有评测多依赖崩溃、资源飙升等响故障。</p><p class="why"><b>为什么值得看</b> 它点出云上 agent 的故障面在“静默越权”：容器健康、资源平稳，却接受了格式合法但未授权的请求。</p><div class="authors">Shihao Weng、Jiongchi Yu、Yang Feng、Jinyang Liu</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">14</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.27750v1" target="_blank" rel="noopener">Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文机器人</span><span>论文速递</span><span>cs.RO</span></div>
+  <div class="body"><p class="what">针对核废料手套箱分拣，作者让机器人把 VLM 的每条陈述当作待核验的 claim：VLM 能凭照片认容器，却看不出重量，也看不透不透明或金属壁后的内容。</p><p class="why"><b>为什么值得看</b> 误判会把液体送进固废桶，把视觉断言先用触觉核查再执行，是具身 agent 在高风险场景的务实做法。</p><div class="authors">Prathap Selvakumar</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">15</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.27764v1" target="_blank" rel="noopener">Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文健康</span><span>论文速递</span><span>cs.AI</span></div>
+  <div class="body"><p class="what">提出 Causal Health Agent：用智能手表的长程生理与行为数据，把个体异常模式转成可解释的成因说明，并判断这些关系是否有医学证据支持。</p><p class="why"><b>为什么值得看</b> 可穿戴数据的价值在于解释“为什么异常”，证据溯源是该类健康 agent 落地的门槛，作者称此环节仍缺研究。</p><div class="authors">Farnaz Sadat Mirnezami、Heidar Davoudi、Ali Neshati</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">16</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.27759v1" target="_blank" rel="noopener">Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文评测</span><span>论文速递</span><span>cs.CV</span></div>
+  <div class="body"><p class="what">评测视频 agent 在数小时第一人称录像上的诊断性拒答：AI 眼镜持续录影，用户凭有失准确的记忆提问，问题常含错误前提、指代或时间歧义、无法核实的细节。</p><p class="why"><b>为什么值得看</b> 记忆助手类产品的核心不是答得多，而是识别不该答的问题，这套评测把拒答拆成可量化的维度。</p><div class="authors">Yuho Lee、Jisu Shin、Chanjoong Kim、Minsun Yu</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">17</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.27733v1" target="_blank" rel="noopener">Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/安全</span><span>论文速递</span><span>cs.CR</span></div>
+  <div class="body"><p class="what">论文把 agent 对 points、miles、store credit、coupons 等非现金权益的代理权，形式化为独立于现金预算与偏好的 grant，并提出 Unauthorized Entitlement Consumption（UEC），与任务效用分开评分。</p><p class="why"><b>为什么值得看</b> 做 agentic commerce 的开发者，现有现金预算和评测都约束不了权益消耗，需要单独加授权校验。</p><div class="authors">Tural Hagverdiyev</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">18</span>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.27736v1" target="_blank" rel="noopener">Inference Scaling</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/推理</span><span>论文速递</span><span>cs.AI</span></div>
+  <div class="body"><p class="what">文章指出 test-time scaling 通过分配额外算力提升复杂任务表现，但直接扩大并行采样数或拉长回复长度并不保证结果更好：反馈往往要等整段回复结束才拿到，关键决策却发生在生成早期。</p><p class="why"><b>为什么值得看</b> 如果想靠单纯增加推理算力提升 agent 质量，先分清哪些早、哪些晚，否则这些算力不会带来更好结果。</p><div class="authors">Xiangyu Chang、Min Zhao、Zichun Ye、Zili Wang</div></div>
+</article></section>
+<section class="section"><h2>行业动态<span class="count">4</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">19</span>
+    <h3 class="title"><a href="https://huggingface.co/blog/nvidia/nemotron-decide-handoff" target="_blank" rel="noopener">Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</a></h3>
+  </div>
+  <div class="meta"><span class="tag">行业/微调</span><span>行业动态</span></div>
+  <div class="body"><p class="what">行业动态条目，标题为针对 agent 中模型交接（model handoff）微调 NVIDIA Nemotron 3.5 Decision，未附摘要，具体方法与结果不可见。</p><p class="why"><b>为什么值得看</b> 模型交接是多模型 agent 的常见环节，但本条只有标题，需要回原始来源核实细节。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">20</span>
+    <h3 class="title"><a href="https://huggingface.co/blog/allenai/molmo3-vllm" target="_blank" rel="noopener">Adding segmentation and text-free pointing to vLLM for Molmo 3</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/多模态</span><span>行业动态</span></div>
+  <div class="body"><p class="what">为 Molmo 3 给 vLLM 增加 segmentation 与 text-free pointing 能力的 vLLM plugin，随附技术报告、模型与数据，以及插件代码链接。</p><p class="why"><b>为什么值得看</b> 把 segmentation 与指向能力接进 vLLM 推理栈，便于在多模态部署中直接复用。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">21</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/" target="_blank" rel="noopener">UK mountains in the Grand Canyon</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/应用</span><span>行业动态</span></div>
+  <div class="body"><p class="what">作者回想在亚利桑那大峡谷南缘时，好奇威尔士 Brecon Beacons 山脉能否塞进峡谷，并用 GPT-6.3 Astra 配合大量提示得到了结论：能塞下。</p><p class="why"><b>为什么值得看</b> 一个用长提示把地理空间直觉题跑通的实例，可看模型如何被驱动完成这类估算。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">22</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/18/gilad-edelman/" target="_blank" rel="noopener">Quoting Gilad Edelman</a></h3>
+  </div>
+  <div class="meta"><span class="tag">观点/写作</span><span>行业动态</span></div>
+  <div class="body"><p class="what">引述 Gilad Edelman 的观点：受损的是不作弊的写作者，他们按老办法逐字写下、承受情绪成本，结果机会、认可与转机被用 ChatGPT 生成漂亮空话的人拿走。</p><p class="why"><b>为什么值得看</b> 讨论 AI 写作竞争时，这段把焦点从模型能力转向守规矩写作者的处境。</p></div>
+</article></section>
+<section class="section"><h2>中文圈<span class="count">2</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">23</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/517805.html" target="_blank" rel="noopener">DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/算力</span><span>中文圈</span></div>
+  <div class="body"><p class="what">中文圈报道称，DeepSeek 开源昇腾推理代码之后，话题转向用国产大模型反过来优化国产芯片，并称国产算力生态迎来新变量；具体方案细节未给出。</p><p class="why"><b>为什么值得看</b> 推理代码开源与芯片优化形成回路，关注国产算力栈的开发者值得跟进后续细节。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">24</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/517821.html" target="_blank" rel="noopener">还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/科研</span><span>中文圈</span></div>
+  <div class="body"><p class="what">中文圈文章介绍一套 24 小时运行的 AI 自主科研系统，称完整开源，并以自主研究量子物理为例；文章未给出评测或复现细节。</p><p class="why"><b>为什么值得看</b> 自主科研系统的开源实现值得看，但目前只有宣传性描述，需要自行验证。</p></div>
+</article></section>
+<div class="takeaway"><div class="lbl">今日判断</div><p>隐私与身份基础设施是最脆弱的一环：C-22 与 Keycloak 漏洞指向同一处。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>4 次模型调用</span><span>$0.0058</span><span>生成于 2026-12-18 10:11</span><span><a href="index.html">最新一期</a></span></footer>
+</div>
+</body>
+</html>

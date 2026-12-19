@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18 10:11",
-  "lede": "今天的条目集中在安全与合规：1Password autofill 泄露、Keycloak 认证绕过、加拿大 C-22 法案通过并引发企业迁出；AI 侧则有 Mistral 新模型和 Claude 相关的生物学科研资助计划。",
-  "takeaway": "隐私与身份基础设施是最脆弱的一环：C-22 与 Keycloak 漏洞指向同一处。",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19 10:01",
+  "lede": "今天两条高分条目围绕 Anna's Archive 的离线索引与 torrent swarm 众包数据；另有文章直指 AI 基准分数不可靠，OpenAI 则补上双工视频。开源侧是 Fiber 与 Gemini skills。",
+  "takeaway": "最该注意的一条：别用别人的 benchmark 分数选模型，要用自己的评测集验证。",
   "degraded": false,
   "usage": {
     "requests": 4,
     "failures": 0,
-    "prompt_tokens": 4616,
-    "completion_tokens": 8491,
+    "prompt_tokens": 4407,
+    "completion_tokens": 10546,
     "cache_hit_tokens": 0,
-    "cost_usd": 0.005787,
+    "cost_usd": 0.006989,
     "peak": false
   },
   "sources": [
@@ -23,7 +23,7 @@
     {
       "source": "github-trending",
       "category": "开源趋势",
-      "got": 12,
+      "got": 11,
       "error": null
     },
     {
@@ -59,99 +59,99 @@
   ],
   "items": [
     {
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://github.com/emberian/swarmholler",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-17T17:43:42+00:00",
-      "points": 336,
-      "score": 3.9518,
-      "summary": "1Leak showed pages could infer name, email and card digits from 1Password's autofill menu. Names and cards fixed; emails still leak by default.",
+      "published": "2026-12-18T18:04:36+00:00",
+      "points": 204,
+      "score": 4.1114,
+      "summary": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\"",
       "authors": [],
       "analysis": {
-        "what": "HN 336 分讨论指出，1Password 的 autofill 菜单会让网页推断出用户的姓名、邮箱和部分卡号数字；姓名与卡片相关问题已修复，邮箱仍默认泄露。",
-        "why": "自动填充菜单的内容和呈现本身就是侧信道；浏览器扩展和密码管理器需按最小暴露原则设计。",
-        "tag": "安全"
+        "what": "Swarmholler 用 Anna's Archive 等目录的数据库转储构建 SQLite 索引，可在浏览器或终端离线检索；选中文件后能定位所在 torrent、按需取分片并校验哈希。",
+        "why": "给出从目录转储到按需取分片的完整离线链路，也是 [4] 那类众包数据的实际用途；数据源本身涉及版权争议。",
+        "tag": "工具/离线检索"
       }
     },
     {
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "url": "https://news.ycombinator.com/item?id=50936177",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-17T14:24:41+00:00",
-      "points": 637,
-      "score": 3.9389,
-      "summary": "Hey, Long time lurker here. I simply don't know where to ask for advice.\nMy company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool.",
+      "published": "2026-12-18T08:44:07+00:00",
+      "points": 483,
+      "score": 3.6178,
+      "summary": "Don’t use somebody else’s score to choose a model.",
       "authors": [],
       "analysis": {
-        "what": "一位用户称，公司唯一接收所有订阅与账单的 Google 邮箱被无预警停用；因短信验证循环无法登录申诉，Google One 与 BBB 投诉均只得到模板回复。",
-        "why": "关键业务邮箱单点依赖第三方，申诉通道失效时几乎无补救；这是自建域名邮箱与多通道备份的理由。",
-        "tag": "商业/风险"
+        "what": "一篇讨论 AI 基准测试的文章，在 HN 获 483 分，摘要只留下一句主张：不要用别人的分数来选模型。",
+        "why": "榜单分数与自己任务的分布未必一致，选型前应自建评测集，而不是直接采信他人给出的数字。",
+        "tag": "AI基准评测"
       }
     },
     {
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-17T17:05:34+00:00",
-      "points": 495,
-      "score": 3.728,
-      "summary": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.",
+      "published": "2026-12-18T16:04:39+00:00",
+      "points": 400,
+      "score": 3.6118,
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "authors": [],
       "analysis": {
-        "what": "一个公开目录收录了科学家借助 Claude 发现的、在生物学中有前景的方向，并提供最高 1 亿美元 grant，供科学家申请以推进这些方向。",
-        "why": "AI 正从辅助工具变成研究选题的来源，科研议程的生成方式开始变化，后续同行评议结果值得跟踪。",
-        "tag": "AI/研究"
+        "what": "GPT-Live-1.2 把 full-duplex video 带进 ChatGPT 与 OpenAI API：它在实时听你说话并回应的同时，也能看到你分享的画面。",
+        "why": "音视频输入与响应可以并行，为实时语音、视频类 agent 应用提供了新的 API 能力。",
+        "tag": "AI模型/API"
       }
     },
     {
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-17T18:33:57+00:00",
-      "points": 981,
-      "score": 3.3607,
-      "summary": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+      "published": "2026-12-18T18:06:01+00:00",
+      "points": 874,
+      "score": 3.3148,
+      "summary": "Want to refresh the data? Clone the repo , run python3 scrape_swarm.py , and submit a PR with the updated JSON.",
       "authors": [],
       "analysis": {
-        "what": "Mistral 发布 Mistral 5 Nano 与 Flash，官方页面强调企业级 AI 平台、开放模型，以及 fine-tune、助理与 agent 部署能力，该条目在 HN 获得 981 分。",
-        "why": "小尺寸模型向低成本和端侧场景推进，企业私有化部署的可选项因此增加。",
-        "tag": "AI/模型"
+        "what": "Anna's Archive torrent swarm 的数据整理仓库：想刷新数据就 clone 仓库、运行 python3 scrape_swarm.py，再提交更新后 JSON 的 PR。",
+        "why": "[1] 的离线索引依赖这类 swarm 数据；用脚本加 PR 众包更新数据，门槛很低。",
+        "tag": "开源/众包"
       }
     },
     {
-      "title": "Bill C-22's passage is a generational mistake",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-17T14:24:52+00:00",
-      "points": 1280,
-      "score": 3.1998,
-      "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931",
+      "published": "2026-12-18T23:17:24+00:00",
+      "points": 220,
+      "score": 3.2069,
+      "summary": "Rattle's parser is formally verified against its grammar. That grammar rejects three kinds of programs it was probably meant to accept.",
       "authors": [],
       "analysis": {
-        "what": "加拿大 C-22 法案通过，被批评为“世代性错误”；相关讨论串提到企业正在离开加拿大，Windscribe 已宣布迁出。",
-        "why": "lawful access 与隐私的边界被重新划定；在加拿大运营或服务加拿大用户的产品需重新评估合规。",
-        "tag": "政策/隐私"
+        "what": "Rattle 的解析器已针对其 grammar 做形式化验证，但这个 grammar 会拒绝三类大概率本应被接受的程序，作者列出了这三个 bug。",
+        "why": "形式化验证保证的只是对 grammar 的符合性；如果 grammar 本身写错，验证过的解析器照样会拒绝合法程序。",
+        "tag": "形式化验证"
       }
     },
     {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-17T20:44:55+00:00",
-      "points": 279,
-      "score": 3.1403,
-      "summary": "",
+      "published": "2026-12-18T21:24:54+00:00",
+      "points": 301,
+      "score": 3.2022,
+      "summary": "Muse Glimmer 1.5 is our strongest local open model: a 30B model with best-in-class agentic and coding performance for its size, built to run on your machine.",
       "authors": [],
       "analysis": {
-        "what": "Keycloak 被曝出认证绕过和账户接管漏洞，该条目在 HN 获得 279 分，摘要未提供更多技术细节。",
-        "why": "Keycloak 是大量企业 SSO 的核心组件，身份层漏洞相当于全站失守，应尽快核对版本并打补丁。",
-        "tag": "安全"
+        "what": "Muse Glimmer 1.5 自称最强的本地开源模型：30B 参数，同尺寸下 agentic 与 coding 表现最佳，目标是直接在你自己的机器上运行。",
+        "why": "30B 且主打 agentic 与 coding，是本地部署替代云端 API 的一个候选；不过“最强”是厂商自述。",
+        "tag": "开源模型"
       }
     },
     {
@@ -165,9 +165,25 @@
       "summary": "⚡️ Express inspired web framework written in Go\nFiber is an Express inspired web framework built on top of Fasthttp , the fastest HTTP engine for Go . Designed to ease things up for fast development with zero memory allocation and performance in mind.\nTool Sponsors - supporting Fiber with free IDE licenses and AI credits\n⚙️ Installation\nFiber requires Go version 1.26 or higher to run.",
       "authors": [],
       "analysis": {
-        "what": "gofiber/fiber 是受 Express 启发的 Go Web 框架，构建在 Fasthttp 之上，强调零内存分配与高性能，并要求 Go 1.26 以上版本。",
-        "why": "值得关注 Go 生态中性能取向框架的最低版本门槛，以及靠赞助维持的模式。",
-        "tag": "开源/工具"
+        "what": "Fiber 是 Go 写的 Express 风格 web 框架，构建在 HTTP 引擎 Fasthttp 之上，主打零内存分配与性能，运行需要 Go 1.26 或更高版本。",
+        "why": "选型时要留意 Go 1.26 的最低版本要求，CI 与本地工具链需同步升级。",
+        "tag": "开源/Go框架"
+      }
+    },
+    {
+      "title": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.8792,
+      "summary": "Skills for the Gemini API, SDK and model/agent interactions\nGemini API skills\nA library of skills for the Gemini API, SDK and model interactions.\nAbout\nLLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly.\nThis leaves a knowledge gap that language models can't solve on their own.…",
+      "authors": [],
+      "analysis": {
+        "what": "google-gemini/gemini-skills 是面向 Gemini API、SDK 与 agent 交互的 skills 库；它指出 LLM 知识固定在训练时点，而新库和最佳实践变化很快。",
+        "why": "官方用 skills 库补模型的知识时效缺口，做 Gemini agent 的团队可直接参考其组织方式。",
+        "tag": "开源/AI工具"
       }
     },
     {
@@ -178,28 +194,12 @@
       "published": null,
       "points": 0,
       "score": 1.803,
-      "summary": "Autonomous Hacking Agent for Red Team\nDecepticon — Autonomous Red Team Agent\nProject status: We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS.\n\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"\nOpen-source CLI demo\nComing soon: Self-hosted web workspace\nThe desktop app is taking longer than I thought.",
+      "summary": "Autonomous Hacking Agent for Red Team\nDecepticon — Autonomous Red Team Agent\nWhat you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. The Rust runtime is an opt-in source preview. The new native desktop app and upcoming self-hosted web workspace are not part of the current OSS installer.\n\"Another AI hacker?",
       "authors": [],
       "analysis": {
-        "what": "Decepticon 是面向 Red Team 的自主 hacking agent，项目正整体移植到 Rust，并开发 Windows、Linux、macOS 桌面应用，自托管 web 工作区待发布。",
-        "why": "红队自动化 agent 正被封装成开源 CLI，防御方需拿这类工具链来测试自身暴露面。",
-        "tag": "安全/开源"
-      }
-    },
-    {
-      "title": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "category": "开源趋势",
-      "source": "github-trending",
-      "published": null,
-      "points": 0,
-      "score": 1.7776,
-      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.\nThe open-source AI video editor: create, edit, remake.\nWrite HTML. Render video. Built for agents.\nQuickstart · Showcase · Catalog · Docs · Discord · X · YouTube\nHyperFrames is HeyGen's AI video editor for people and agents.",
-      "authors": [],
-      "analysis": {
-        "what": "HeyGen 开源 HyperFrames：一款 AI 视频编辑器，可编辑自有素材，也能用 Claude Code、Codex 或免费 Studio 应用创建与重制视频；工作流是写 HTML、渲染 MP4，并标明 built for agents。",
-        "why": "把视频生产压成 agent 可读写的 HTML 加渲染管线，是 agent 工具链向多模态内容延伸的一个具体样本。",
-        "tag": "开源视频工具"
+        "what": "Decepticon 是面向 red team 的自主 hacking agent，现有 OSS 安装包提供终端 CLI 与 Docker Compose 栈；Rust runtime 仅为可选源码预览，原生桌面 app 与自助托管 web workspace 未纳入当前安装包。",
+        "why": "想评估自主渗透 agent 的人可从 CLI 形态入手，但要留意桌面端与 web 工作区尚不在开源发布内。",
+        "tag": "安全/红队"
       }
     },
     {
@@ -213,192 +213,200 @@
       "summary": "from vibe coding to agentic engineering - practice makes claude perfect\nclaude-code-best-practice\nfrom vibe coding to agentic engineering - practice makes claude perfect\n= Agents · = Commands · = Skills\nBoris Cherny on X ( tweet 1 · tweet 2 · tweet 3 )\nTip\nVisit the How to Use section to take full advantage of this repo.\n🧠 CONCEPTS\nFeature\nLocation\nDescription\nSubagents\n.claude/agents/<name>.md\nCommands\n.claude/comma…",
       "authors": [],
       "analysis": {
-        "what": "一个 Claude Code 最佳实践仓库，口号是从 vibe coding 走向 agentic engineering，梳理了 subagents、commands、skills 三类概念及它们在 .claude 目录下的文件位置。",
-        "why": "把 agent 编码从随手提示变成有目录约定和结构规范的工程实践，适合想统一团队用法的开发者参考。",
-        "tag": "开源Agent工程"
+        "what": "shanraisshan/claude-code-best-practice 仓库把 Claude Code 的用法整理成 subagents、commands、skills 等概念及对应目录位置，主张从 vibe coding 走向 agentic engineering。",
+        "why": "需要为团队约定 .claude 目录结构与 subagent、command 配置方式的开发者可直接参照这份实践集合。",
+        "tag": "开源/工程实践"
       }
     },
     {
-      "title": "jamwithai/production-agentic-rag-course",
-      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "title": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
       "category": "开源趋势",
       "source": "github-trending",
       "published": null,
       "points": 0,
-      "score": 1.7522,
-      "summary": "The Mother of AI Project\nPhase 1 RAG Systems: arXiv Paper Curator\nA Learner-Focused Journey into Production RAG Systems\nLearn to build modern AI systems from the ground up through hands-on implementation\nMaster the most in-demand AI engineering skills: RAG (Retrieval-Augmented Generation)\n📖 About This Course\nThis is a learner-focused project where you'll build a complete research assistant system that automatically f…",
+      "score": 1.676,
+      "summary": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.\nPassenger\nDebugger, profiler and Hot Reload, built in.",
       "authors": [],
       "analysis": {
-        "what": "一门面向学习者的 agentic RAG 实战课程，第一阶段做 arXiv 论文整理助手，从零搭建完整研究助理系统，强调动手实现而非概念讲解。",
-        "why": "把 RAG 当生产系统而非 demo 来讲，适合想把检索增强推进到可运行系统的工程师按阶段跟进。",
-        "tag": "开源教程"
+        "what": "Zaneris/passenger 是 C# 与 .NET 的免费开源 IDE，支持 Windows、macOS、Linux，内置 step back debugging、Hot Reload、CPU 与内存 profiler、数据库工具、live XAML 预览、Godot 游戏、Aspire 与容器支持。",
+        "why": "它还提供可供 AI coding agent 调用的工具，是 .NET 开发者除现有 IDE 之外的新选项。",
+        "tag": "开源/IDE"
       }
     },
     {
-      "title": "vllm-project/vllm-ascend",
-      "url": "https://github.com/vllm-project/vllm-ascend",
+      "title": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
       "category": "开源趋势",
       "source": "github-trending",
       "published": null,
       "points": 0,
-      "score": 1.6252,
-      "summary": "Community maintained hardware plugin for vLLM on Huawei Ascend\nvLLM Ascend Plugin\nAbout Ascend | Documentation | Support Matrix | #SIG-Ascend | Users Forum | Weekly Meeting\nEnglish | 中文\nLatest News 🔥\n[2026/12] We released the new post release v0.30.0.post2 ! Please follow the official guide to start using vLLM Ascend Plugin on Ascend.\n[2026/10] We released the new official version v0.30.0 !",
+      "score": 1.5745,
+      "summary": "OpenAI Plugins\nPlugins\nThis repository contains a curated collection of Codex plugin examples.\nEach plugin lives under plugins/<name>/ with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/ , .app.json , .mcp.json , plugin-level agents/ , commands/ , hooks.json , assets/ , and other supporting files.\nThe default marketplace lives at .agents/plugins/marketplace.json and poin…",
       "authors": [],
       "analysis": {
-        "what": "vLLM 面向华为昇腾的社区维护硬件插件，附文档与支持矩阵；摘要列出 2026 年 10 月发布 v0.30.0、12 月发布 v0.30.0.post2 两个版本。",
-        "why": "昇腾上跑 vLLM 推理的入口项目，版本节奏显示其在跟进上游，但社区维护性质决定了要先查支持矩阵。",
-        "tag": "开源硬件适配"
+        "what": "openai/plugins 收录 Codex plugin 示例，每个插件位于 plugins/<name>/ 下，必须有 .codex-plugin/plugin.json manifest，可选带 skills/、.app.json、.mcp.json、agents/、commands/、hooks.json 等；默认 marketplace 在 .agents/plugins/marketplace.json。",
+        "why": "它等于给出了 Codex 插件的目录与清单规范，插件作者可据此对齐打包和分发结构。",
+        "tag": "开源/插件"
       }
     },
     {
-      "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
-      "url": "https://arxiv.org/abs/2612.27806v1",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "url": "https://arxiv.org/abs/2612.29424v1",
       "category": "论文速递",
       "source": "arxiv",
-      "published": "2026-12-17T03:07:24+00:00",
+      "published": "2026-12-17T18:58:00+00:00",
       "points": 0,
-      "score": 1.5294,
-      "summary": "Cloud observability and AIOps pipelines are often evaluated on loud faults such as crashes, resource spikes, and packet drops. In agentic cloud systems, services can accept well-formed but unauthorized requests while containers stay healthy and resource usage remains flat.",
+      "score": 1.2252,
+      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies.",
       "authors": [
-        "Shihao Weng",
-        "Jiongchi Yu",
-        "Yang Feng",
-        "Jinyang Liu"
+        "Qingle Liu",
+        "Chunyu Liu",
+        "Wenyi Li",
+        "Deyao Hong"
       ],
       "analysis": {
-        "what": "论文提出 Loghub-3.0，一个面向 agent 云系统、与软件工程对齐的大规模可观测性 benchmark，并指出现有评测多依赖崩溃、资源飙升等响故障。",
-        "why": "它点出云上 agent 的故障面在“静默越权”：容器健康、资源平稳，却接受了格式合法但未授权的请求。",
-        "tag": "论文可观测性"
+        "what": "FrontierCutBench 提出针对专业视频编辑与创作 agent 的基准，要求 agent 理解多模态原始素材、规划剪辑、调用代码或编辑工具并渲染成片；作者称现有基准只覆盖视觉子任务、短视频 diffusion 编辑或纯文本代理。",
+        "why": "它把评测目标从单点视觉子任务换成端到端成片流程，做视频 agent 的团队可对照其任务设定。",
+        "tag": "论文/基准"
       }
     },
     {
-      "title": "Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting",
-      "url": "https://arxiv.org/abs/2612.27750v1",
+      "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+      "url": "https://arxiv.org/abs/2612.29410v1",
       "category": "论文速递",
       "source": "arxiv",
-      "published": "2026-12-17T01:56:48+00:00",
+      "published": "2026-12-17T18:55:38+00:00",
       "points": 0,
-      "score": 1.4802,
-      "summary": "A vision-language model (VLM) can name a container from a photo. It cannot see how heavy the container is, and behind an opaque or metal wall it cannot see what is inside. In a nuclear glovebox, a wrong guess can send free liquid to a solid-waste drum or crush a fragile container. We built a robot that treats each VLM statement as a claim to check.",
+      "score": 1.2238,
+      "summary": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem.",
       "authors": [
-        "Prathap Selvakumar"
+        "Arnav Mantro",
+        "Leslie Barrett"
       ],
       "analysis": {
-        "what": "针对核废料手套箱分拣，作者让机器人把 VLM 的每条陈述当作待核验的 claim：VLM 能凭照片认容器，却看不出重量，也看不透不透明或金属壁后的内容。",
-        "why": "误判会把液体送进固废桶，把视觉断言先用触觉核查再执行，是具身 agent 在高风险场景的务实做法。",
-        "tag": "论文机器人"
+        "what": "论文 Ask Twice 研究如何判断 LLM 回答中每条 claim 是否被其引用的证据充分支持，并提出双向 cross-encoder 打分方法用于 faithfulness 评测。",
+        "why": "做带引用生成或 RAG 的团队需要 claim 级支撑性检查，这个方向提供了可参考的评测方法。",
+        "tag": "论文/评测"
       }
     },
     {
-      "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
-      "url": "https://arxiv.org/abs/2612.27764v1",
+      "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+      "url": "https://arxiv.org/abs/2612.29391v1",
       "category": "论文速递",
       "source": "arxiv",
-      "published": "2026-12-17T02:17:09+00:00",
+      "published": "2026-12-17T18:50:48+00:00",
       "points": 0,
-      "score": 1.4475,
-      "summary": "Smartwatches provide continuous longitudinal measurements of physiological and behavioral health, creating new opportunities for personalized health monitoring. However, translating an individual's anomalous wearable patterns into interpretable explanations of what may have contributed to those changes, and determining whether such relationships are supported by medical evidence, remains underexplored.",
+      "score": 1.2211,
+      "summary": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding.",
       "authors": [
-        "Farnaz Sadat Mirnezami",
-        "Heidar Davoudi",
-        "Ali Neshati"
+        "Sai T. Reddy",
+        "Evangelos Stamkopoulos",
+        "Théo Schifferli",
+        "Thomas Bikias"
       ],
       "analysis": {
-        "what": "提出 Causal Health Agent：用智能手表的长程生理与行为数据，把个体异常模式转成可解释的成因说明，并判断这些关系是否有医学证据支持。",
-        "why": "可穿戴数据的价值在于解释“为什么异常”，证据溯源是该类健康 agent 落地的门槛，作者称此环节仍缺研究。",
-        "tag": "论文健康"
+        "what": "论文类比蛋白语言模型能打分可折叠性却无法预测抗原结合，指出代码 LLM 学到的是单序列（one-body）句法似然，token likelihood 无法区分满足规格的程序与流畅的幻觉，并给出基于 semantic mutational learning 的热力学模型训练方案。",
+        "why": "它质疑用 token 概率判断代码正确性的常见做法，关注代码模型训练目标的人值得细读。",
+        "tag": "论文/代码模型"
       }
     },
     {
-      "title": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
-      "url": "https://arxiv.org/abs/2612.27759v1",
+      "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+      "url": "https://arxiv.org/abs/2612.29395v1",
       "category": "论文速递",
       "source": "arxiv",
-      "published": "2026-12-17T02:11:29+00:00",
+      "published": "2026-12-17T18:51:12+00:00",
       "points": 0,
-      "score": 1.4437,
-      "summary": "Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Because users query their history from fallible memory across recurring daily routines and under limited camera field of view, their questions frequently contain false premises, referential or temporal ambiguities, or unverifiable details.",
+      "score": 1.1832,
+      "summary": "Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to govern agentic AI work only if loyalty and care can be verified by an external auditor. We ask under what conditions an external verifier can determine that an agentic AI system is loyal or careful.",
       "authors": [
-        "Yuho Lee",
-        "Jisu Shin",
-        "Chanjoong Kim",
-        "Minsun Yu"
+        "Sebastian Benthall"
       ],
       "analysis": {
-        "what": "评测视频 agent 在数小时第一人称录像上的诊断性拒答：AI 眼镜持续录影，用户凭有失准确的记忆提问，问题常含错误前提、指代或时间歧义、无法核实的细节。",
-        "why": "记忆助手类产品的核心不是答得多，而是识别不该答的问题，这套评测把拒答拆成可量化的维度。",
-        "tag": "论文评测"
+        "what": "论文把 agentic AI 视为委托—代理问题，对应法律上的 loyalty 与 care 义务；作者指出相关治理提案只有在外部审计者能验证这两点时才成立，并追问外部验证者判定 agent 忠诚或谨慎所需的条件。",
+        "why": "它把 agent 治理的前提从可度量改为可审计验证，为审计与责任设计提出更基础的问题。",
+        "tag": "论文/治理"
       }
     },
     {
-      "title": "Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce",
-      "url": "https://arxiv.org/abs/2612.27733v1",
-      "category": "论文速递",
-      "source": "arxiv",
-      "published": "2026-12-17T01:28:29+00:00",
-      "points": 0,
-      "score": 1.4153,
-      "summary": "Shopping agents pay with cash and non-cash entitlements (points, miles, store credit, certificates, coupons). Cash budgets bound the first; reviewed evaluations do not. We formalize delegated authority over entitlement classes as a grant separate from cash budget and preference, defining Unauthorized Entitlement Consumption (UEC), scored independently of task utility (oracle shares gate logic).",
-      "authors": [
-        "Tural Hagverdiyev"
-      ],
-      "analysis": {
-        "what": "论文把 agent 对 points、miles、store credit、coupons 等非现金权益的代理权，形式化为独立于现金预算与偏好的 grant，并提出 Unauthorized Entitlement Consumption（UEC），与任务效用分开评分。",
-        "why": "做 agentic commerce 的开发者，现有现金预算和评测都约束不了权益消耗，需要单独加授权校验。",
-        "tag": "论文/安全"
-      }
-    },
-    {
-      "title": "Inference Scaling",
-      "url": "https://arxiv.org/abs/2612.27736v1",
-      "category": "论文速递",
-      "source": "arxiv",
-      "published": "2026-12-17T01:29:58+00:00",
-      "points": 0,
-      "score": 1.3934,
-      "summary": "Test-time scaling allocates extra compute at inference to improve complex-task performance. Yet naively scaling parallel samples or response length does not guarantee better outputs: feedback often arrives only after a full response finishes, whereas key decisions occur early in generation.",
-      "authors": [
-        "Xiangyu Chang",
-        "Min Zhao",
-        "Zichun Ye",
-        "Zili Wang"
-      ],
-      "analysis": {
-        "what": "文章指出 test-time scaling 通过分配额外算力提升复杂任务表现，但直接扩大并行采样数或拉长回复长度并不保证结果更好：反馈往往要等整段回复结束才拿到，关键决策却发生在生成早期。",
-        "why": "如果想靠单纯增加推理算力提升 agent 质量，先分清哪些早、哪些晚，否则这些算力不会带来更好结果。",
-        "tag": "论文/推理"
-      }
-    },
-    {
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
       "category": "行业动态",
-      "source": "hf-blog",
-      "published": "2026-12-17T22:51:03+00:00",
+      "source": "simonwillison",
+      "published": "2026-12-18T07:10:13+00:00",
       "points": 0,
-      "score": 1.6066,
-      "summary": "",
+      "score": 1.7587,
+      "summary": "Release: llm-openai-via-codex 0.1a1\nI fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.\nTags: openai , llm",
       "authors": [],
       "analysis": {
-        "what": "行业动态条目，标题为针对 agent 中模型交接（model handoff）微调 NVIDIA Nemotron 3.5 Decision，未附摘要，具体方法与结果不可见。",
-        "why": "模型交接是多模型 agent 的常见环节，但本条只有标题，需要回原始来源核实细节。",
-        "tag": "行业/微调"
+        "what": "llm 插件 llm-openai-via-codex 发布 0.1a1。作者修复了该插件与最新 LLM 版本的兼容性；它复用已有的 OpenAI Codex/ChatGPT 会话访问模型，用量计入现有订阅。",
+        "why": "已订阅 ChatGPT 的用户不必另开 API key，即可在命令行里调用模型。",
+        "tag": "工具/插件"
       }
     },
     {
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
       "category": "行业动态",
-      "source": "hf-blog",
-      "published": "2026-12-17T19:24:18+00:00",
+      "source": "simonwillison",
+      "published": "2026-12-18T21:31:00+00:00",
       "points": 0,
-      "score": 1.5838,
-      "summary": "📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin",
+      "score": 1.2627,
+      "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18)\nTwo new plugins for Datasette Advent today\ndatasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table\ndatasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports.\nYou can try them out d…",
       "authors": [],
       "analysis": {
-        "what": "为 Molmo 3 给 vLLM 增加 segmentation 与 text-free pointing 能力的 vLLM plugin，随附技术报告、模型与数据，以及插件代码链接。",
-        "why": "把 segmentation 与指向能力接进 vLLM 推理栈，便于在多模态部署中直接复用。",
-        "tag": "工具/多模态"
+        "what": "Datasette Advent 第 18 天发布两个插件：datasette-import-from-url 提供粘贴 CSV/TSV/JSON 链接建表的 UI，datasette-open-data-search 检索 Socrata 政府开放数据门户并预填导入表单。",
+        "why": "从检索到建表，开放数据的流程基本跑通，因此做快速数据分析更方便。",
+        "tag": "工具/数据"
+      }
+    },
+    {
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-18T19:58:31+00:00",
+      "points": 0,
+      "score": 1.2327,
+      "summary": "Release: datasette-import-from-url 0.1a1\nThe other of the two new plugins demonstrated in today's advent video .\nTags: datasette",
+      "authors": [],
+      "analysis": {
+        "what": "datasette-import-from-url 发布 0.1a1，是今日 advent 视频演示的两个新插件之一，摘要未给出更多细节。",
+        "why": "目前仍是 alpha 版，可先拿它验证 URL 导入流程，再决定是否接入现有 Datasette 实例。",
+        "tag": "开源/插件"
+      }
+    },
+    {
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-18T19:54:46+00:00",
+      "points": 0,
+      "score": 1.2315,
+      "summary": "Release: datasette-open-data-search 0.1a0\nOne of the two new plugins demonstrated in today's advent video .\nTags: datasette",
+      "authors": [],
+      "analysis": {
+        "what": "datasette-open-data-search 发布 0.1a0，同样属于今日 advent 视频演示的两个新插件，摘要未说明更多功能。",
+        "why": "它与 import-from-url 配合，可直接形成「搜索门户→导入表」的连贯工作流。",
+        "tag": "开源/插件"
+      }
+    },
+    {
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-18T17:30:39+00:00",
+      "points": 0,
+      "score": 1.1848,
+      "summary": "Release: ijson-pyodide 3.6.0.post1\nSee alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.\nYou can use it in pyproject.toml like this\ndependencies = [\n\"ijson; sys_platform != 'emscripten'\",\n\"ijson-pyodide;",
+      "authors": [],
+      "analysis": {
+        "what": "ijson 这个流式 JSON 解析库尚未提供 WebAssembly/Pyodide 的 wheel，作者先发布 ijson-pyodide 3.6.0.post1 作为过渡，并给出用 sys_platform 区分依赖的 pyproject.toml 写法。",
+        "why": "在浏览器内的 Pyodide 环境解析大 JSON 成为可能，可一直用到上游自己出包。",
+        "tag": "工具/兼容"
       }
     },
     {
@@ -408,61 +416,45 @@
       "source": "simonwillison",
       "published": "2026-12-17T22:32:19+00:00",
       "points": 0,
-      "score": 1.9188,
+      "score": 1.1531,
       "summary": "Tool: UK mountains in the Grand Canyon\nWhen I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole.\nThanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does...",
       "authors": [],
       "analysis": {
-        "what": "作者回想在亚利桑那大峡谷南缘时，好奇威尔士 Brecon Beacons 山脉能否塞进峡谷，并用 GPT-6.3 Astra 配合大量提示得到了结论：能塞下。",
-        "why": "一个用长提示把地理空间直觉题跑通的实例，可看模型如何被驱动完成这类估算。",
-        "tag": "工具/应用"
+        "what": "作者用 GPT-6.3 Astra 加大量提示词，回答了多年前的疑问：威尔士 Brecon Beacons 山脉能否装进大峡谷南缘的坑里；摘要中结论被截断。",
+        "why": "这是一个示例：把个人地理好奇心转成可以计算的问题，再交给模型求解。",
+        "tag": "工具/实验"
       }
     },
     {
-      "title": "Quoting Gilad Edelman",
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "category": "行业动态",
-      "source": "simonwillison",
-      "published": "2026-12-18T00:27:27+00:00",
-      "points": 0,
-      "score": 1.5798,
-      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slo…",
-      "authors": [],
-      "analysis": {
-        "what": "引述 Gilad Edelman 的观点：受损的是不作弊的写作者，他们按老办法逐字写下、承受情绪成本，结果机会、认可与转机被用 ChatGPT 生成漂亮空话的人拿走。",
-        "why": "讨论 AI 写作竞争时，这段把焦点从模型能力转向守规矩写作者的处境。",
-        "tag": "观点/写作"
-      }
-    },
-    {
-      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "url": "https://www.qbitai.com/2026/12/517972.html",
       "category": "中文圈",
       "source": "qbitai",
-      "published": "2026-12-17T10:54:26+00:00",
+      "published": "2026-12-18T13:33:17+00:00",
       "points": 0,
-      "score": 1.777,
-      "summary": "国产算力生态迎来新变量",
+      "score": 1.2962,
+      "summary": "大Bench理论是对的\nJay发自 凹非寺 量子位|公众号QbitAI",
       "authors": [],
       "analysis": {
-        "what": "中文圈报道称，DeepSeek 开源昇腾推理代码之后，话题转向用国产大模型反过来优化国产芯片，并称国产算力生态迎来新变量；具体方案细节未给出。",
-        "why": "推理代码开源与芯片优化形成回路，关注国产算力栈的开发者值得跟进后续细节。",
-        "tag": "开源/算力"
+        "what": "MiniMax 发布面向金融的 AI 评测集，称由 40 位专家联手共创，量子位文章把它称为金融 AI 的「终极考卷」。",
+        "why": "金融场景的评测基准又多了一个玩家，但摘要未给出题目规模与评测结果。",
+        "tag": "商业/评测"
       }
     },
     {
-      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-      "url": "https://www.qbitai.com/2026/12/517821.html",
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "url": "https://www.qbitai.com/2026/12/517876.html",
       "category": "中文圈",
       "source": "qbitai",
-      "published": "2026-12-17T11:48:44+00:00",
+      "published": "2026-12-18T09:38:27+00:00",
       "points": 0,
-      "score": 1.4454,
-      "summary": "24小时AI自主科研系统，完全开源",
+      "score": 1.1607,
+      "summary": "Livo要做仿生大脑。\n量子位 | 公众号QbitAI",
       "authors": [],
       "analysis": {
-        "what": "中文圈文章介绍一套 24 小时运行的 AI 自主科研系统，称完整开源，并以自主研究量子物理为例；文章未给出评测或复现细节。",
-        "why": "自主科研系统的开源实现值得看，但目前只有宣传性描述，需要自行验证。",
-        "tag": "开源/科研"
+        "what": "量子位对话陈安妮，谈到 Livo 要做「仿生大脑」，并称即使搞破产也要做仿生 Agent。",
+        "why": "国内团队押注仿生路线做 Agent，后续可关注其技术路径与落地进展。",
+        "tag": "商业/Agent"
       }
     }
   ]

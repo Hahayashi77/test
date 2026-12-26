@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "date": "2026-12-26",
+      "lede": "今日 HN 热榜上的两条 Anthropic 讨论都指向同一问题：模型规则与用户数据的用途边界；开源侧则出现把个人订阅和算力组织成多 bot、多机编排的项目。",
+      "takeaway": "最需注意 [1]：opt-out 是否等于退出训练，直接决定数据合规口径。",
+      "count": 24
+    },
+    {
       "date": "2026-12-19",
       "lede": "今天两条高分条目围绕 Anna's Archive 的离线索引与 torrent swarm 众包数据；另有文章直指 AI 基准分数不可靠，OpenAI 则补上双工视频。开源侧是 Fiber 与 Gemini skills。",
       "takeaway": "最该注意的一条：别用别人的 benchmark 分数选模型，要用自己的评测集验证。",

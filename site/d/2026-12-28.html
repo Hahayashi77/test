@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>每日技术简报 · 2026-12-28</title>
+<meta property="og:title" content="每日技术简报 · 2026-12-28">
+<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-12-28.html">
+<style>
+:root{
+  --ink:#14181f; --ink-2:#3d4653; --ink-3:#6b7686;
+  --bg:#fbfaf7; --card:#ffffff; --line:#e6e2da;
+  --accent:#0f62fe; --accent-soft:#e8f0ff;
+  --whale:#2b6cb0; --warm:#b45309;
+  --serif:"Iowan Old Style","Charter","Songti SC","Noto Serif CJK SC",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",
+         "Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:"SF Mono","JetBrains Mono",Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ink:#e9eaee; --ink-2:#b6bcc9; --ink-3:#8b94a5;
+    --bg:#0f1216; --card:#161a20; --line:#262b33;
+    --accent:#6ea8ff; --accent-soft:#1b2637; --whale:#7aa7d9; --warm:#e0a458; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px 72px}
+
+/* ── 报头 ── */
+header.top{padding:34px 0 22px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.masthead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.masthead h1{font-family:var(--serif);font-size:30px;margin:0;letter-spacing:-.4px}
+.masthead .date{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums}
+.masthead nav{margin-left:auto;font-size:13px;display:flex;gap:16px}
+.tagline{color:var(--ink-2);font-size:14px;margin-top:6px}
+
+/* ── 导语 ── */
+.lede{font-family:var(--serif);font-size:18.5px;line-height:1.72;color:var(--ink);
+  margin:0 0 26px;padding-left:16px;border-left:3px solid var(--accent)}
+.lede .lbl{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+
+/* ── 板块 ── */
+.section{margin:38px 0 0}
+.section h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600;margin:0 0 14px;padding-bottom:8px;
+  border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+.section h2 .count{font-variant-numeric:tabular-nums;color:var(--accent);
+  background:var(--accent-soft);border-radius:20px;padding:1px 8px;
+  font-size:11px;letter-spacing:0}
+
+/* ── 条目 ── */
+.item{padding:16px 0 18px;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:0}
+.item-head{display:flex;gap:10px;align-items:baseline}
+.rank{font-family:var(--mono);font-size:12px;color:var(--ink-3);
+  min-width:22px;padding-top:3px;font-variant-numeric:tabular-nums}
+.title{font-size:17px;font-weight:600;line-height:1.45;letter-spacing:-.1px;margin:0}
+.title a{color:var(--ink)}
+.title a:hover{color:var(--accent);text-decoration:none}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--ink-3);
+  margin:6px 0 0 32px;font-variant-numeric:tabular-nums}
+.meta .tag{color:var(--whale);background:var(--accent-soft);border-radius:4px;
+  padding:1px 7px;font-size:11px;font-weight:600;letter-spacing:.02em}
+.body{margin:8px 0 0 32px}
+.what{color:var(--ink-2);font-size:14.5px;margin:0}
+.why{color:var(--ink-2);font-size:13.5px;margin:7px 0 0;padding-left:11px;
+  border-left:2px solid var(--line)}
+.why b{color:var(--warm);font-weight:600;font-size:12px;letter-spacing:.06em}
+.raw{color:var(--ink-3);font-size:13.5px;margin:0}
+.authors{color:var(--ink-3);font-size:12.5px;margin-top:5px}
+
+/* ── 今日判断 / 页脚 ── */
+.takeaway{margin:44px 0 0;padding:20px 22px;background:var(--card);
+  border:1px solid var(--line);border-radius:10px}
+.takeaway .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--warm);font-weight:700}
+.takeaway p{margin:8px 0 0;font-size:15.5px;line-height:1.65}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--ink-3);display:flex;gap:16px;flex-wrap:wrap;
+  font-variant-numeric:tabular-nums}
+footer a{color:var(--ink-3);text-decoration:underline}
+.degraded{background:#fff8e6;border:1px solid #f0d9a8;color:#7a5a12;
+  padding:10px 14px;border-radius:8px;font-size:13px;margin-bottom:24px}
+@media (prefers-color-scheme: dark){.degraded{background:#2a2415;border-color:#4a3d1d;color:#e0bf7a}}
+
+/* ── 归档 ── */
+.arc-list{list-style:none;padding:0;margin:0}
+.arc-list li{display:flex;gap:14px;align-items:baseline;padding:11px 0;
+  border-bottom:1px solid var(--line);font-size:15px}
+.arc-list .d{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);min-width:88px}
+.arc-list .t{color:var(--ink-2);font-size:13.5px;margin-left:auto;text-align:right;
+  max-width:52%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:640px){
+  .masthead h1{font-size:24px}
+  .masthead nav{width:100%;margin-left:0}
+  .body,.meta{margin-left:0}
+  .rank{display:none}
+  .arc-list .t{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="masthead">
+    <h1>每日技术简报</h1>
+    <span class="date">2026 年 12 月 28 日 · 星期一</span>
+    <nav><a href="archive.html">归档</a><a href="feed.xml">RSS</a></nav>
+  </div>
+  <div class="tagline">AI · 开源 · 工程 —— 每天 5 分钟读完</div>
+</header><div class="lede"><span class="lbl">今日概述</span>今日主线是 AI 的物理与金融约束：EUV 产能占比、Linux 省电、AI 债务保险成本；另有两款让 Agent 读网页、控真机的开源工具。</div>
+<section class="section"><h2>社区热议<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">01</span>
+    <h3 class="title"><a href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de" target="_blank" rel="noopener">AI debt insurance cost surges to record level</a></h3>
+  </div>
+  <div class="meta"><span class="tag">商业金融</span><span>社区热议</span><span>HN 189 分</span></div>
+  <div class="body"><p class="what">社区热议帖，标题称 AI 相关债务的保险成本升至创纪录水平，HN 189 分；条目未附摘要，也没有给出具体机构、品种或数据口径。</p><p class="why"><b>为什么值得看</b> 若属实，这是信用市场对 AI 资本开支风险的定价信号；但标题无摘要支撑，需查原文核实再引用。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">02</span>
+    <h3 class="title"><a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share" target="_blank" rel="noopener">Nvidia&#x27;s AI chips use 6–9% of world EUV capacity, up from 1% in 2023</a></h3>
+  </div>
+  <div class="meta"><span class="tag">半导体产能</span><span>社区热议</span><span>HN 361 分</span></div>
+  <div class="body"><p class="what">测算称 2026 年 Nvidia AI 芯片占用全球 6–9% 的 EUV 产能，2023 年约 1%；EUV 光刻机仅由荷兰 ASML 生产，是先进制程的关键设备。</p><p class="why"><b>为什么值得看</b> AI 芯片产量将越来越受全球 EUV 产能增速约束，而非只取决于设计；文中亦说明了单次 EUV 曝光的计算口径。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">03</span>
+    <h3 class="title"><a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/" target="_blank" rel="noopener">Pulling up the ladder, locking down the future</a></h3>
+  </div>
+  <div class="meta"><span class="tag">观点热议</span><span>社区热议</span><span>HN 1103 分</span></div>
+  <div class="body"><p class="what">一篇 HN 1103 分的热议文章，作者把技术视为「均衡器」：相信只要时间和努力足够，就能弄清某件事怎么做并复现出来；摘要在此截断。</p><p class="why"><b>为什么值得看</b> 高热度说明「技术能否被复现、门槛是否在被重新抬高」是开发者的共同关切，值得读全文再判断论点。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">04</span>
+    <h3 class="title"><a href="https://axxzywastaken.github.io/aurora-feed/" target="_blank" rel="noopener">M4 Max on Linux: up to 2.8× the battery life</a></h3>
+  </div>
+  <div class="meta"><span class="tag">系统硬件</span><span>社区热议</span><span>HN 132 分</span></div>
+  <div class="body"><p class="what">实测 16 英寸 M4 Max MacBook Pro 运行 Linux 的续航：功耗比之前降低 32% 至 64%，最高约 2.8 倍续航，并公开 Linux、Mesa 与 Omarchy 的改动 changelog。</p><p class="why"><b>为什么值得看</b> 把 Apple Silicon 上 Linux 的能效差距量化并公开改动清单，想在 Mac 上跑 Linux 的开发者可直接复现。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">05</span>
+    <h3 class="title"><a href="http://chunkofcoal.com/posts/gpu-json/" target="_blank" rel="noopener">JSON Huang: an algorithm for parsing JSON on GPUs</a></h3>
+  </div>
+  <div class="meta"><span class="tag">算法性能</span><span>社区热议</span><span>HN 473 分</span></div>
+  <div class="body"><p class="what">关于在通用 GPU 上解析 JSON 的算法综述（第一部分）：从算法层面梳理如何把 JSON 解析映射到 GPU 并行执行，而非成品库。</p><p class="why"><b>为什么值得看</b> JSON 解析常是数据管道的串行瓶颈，把它搬到 GPU 是降低 CPU 侧开销的一条思路；目前只是概览，还需实现与基准。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">06</span>
+    <h3 class="title"><a href="https://www.sciencedaily.com/releases/2026/12/261220230524.htm" target="_blank" rel="noopener">New stool test detects 90% of colorectal cancer cases</a></h3>
+  </div>
+  <div class="meta"><span class="tag">医疗ML</span><span>社区热议</span><span>HN 297 分</span></div>
+  <div class="body"><p class="what">研究称肠道细菌的细微差异可指示结直肠癌：其机器学习工具用普通粪便样本检出 90% 的癌症病例，有望实现更简单、更便宜的早期筛查。</p><p class="why"><b>为什么值得看</b> ML 加低成本样本的筛查路径值得关注其误报率与人群验证；目前条目只给出了检出率这一个数字。</p></div>
+</article></section>
+<section class="section"><h2>开源趋势<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">07</span>
+    <h3 class="title"><a href="https://github.com/Panniantong/Agent-Reach" target="_blank" rel="noopener">Panniantong/Agent-Reach</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源工具</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">开源 CLI 工具 Agent-Reach：让 AI Agent 读取并搜索 Twitter、Reddit、YouTube、GitHub、B站、小红书，宣称零 API 费用，可本地装进 Claude Code、Codex、Cursor 等。</p><p class="why"><b>为什么值得看</b> 把社交平台数据接入 Agent 通常卡在 API 收费与配额，零费用方案有吸引力，但需注意平台条款与稳定性风险。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">08</span>
+    <h3 class="title"><a href="https://github.com/lusor-ai/lusor" target="_blank" rel="noopener">lusor-ai/lusor</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具Agent</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">lusor 提供云端真实 iPhone 与 Android 设备，可从 Claude、ChatGPT、Cursor、Codex 等或 @lusor/sdk、npx 驱动；强调模拟器测自己写的 App，它跑真机上的实际 App。</p><p class="why"><b>为什么值得看</b> 给 Agent 一层真机操作能力，适合验证真实第三方 App 的流程，是移动端 Agent 的一块基础设施。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">09</span>
+    <h3 class="title"><a href="https://github.com/NVIDIA/warp" target="_blank" rel="noopener">NVIDIA/warp</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/GPU计算</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">NVIDIA 的 Python 框架 Warp，把普通 Python 函数 JIT 编译成可在 CPU 或 GPU 上运行的 kernel 代码，并内置物理仿真、机器人、几何处理等 primitives。</p><p class="why"><b>为什么值得看</b> 想用 Python 写 GPU kernel 做仿真与机器人计算的开发者，可评估它能否替换手写 CUDA 与现有管线。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">10</span>
+    <h3 class="title"><a href="https://github.com/opendatalab/MinerU" target="_blank" rel="noopener">opendatalab/MinerU</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/文档解析</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">MinerU 用于解析 PDF 和 Office 文件、对扫描件和文档图片做 OCR，并转成 Markdown 或结构化 JSON，摘要强调它适合 Agentic 工作流。</p><p class="why"><b>为什么值得看</b> 文档解析是 agent 与 RAG 的前置环节，这套开源方案可作为自建解析管线的候选组件。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">11</span>
+    <h3 class="title"><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener">0x0funky/agent-sprite-forge</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/Agent技能</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">一组 Agent skills，把请求转成 2D 游戏美术：角色、动作、地图，摘要称现在还生成可在浏览器运行的完整游戏；面向 Claude Code、Codex、Grok 和 Antigravity。</p><p class="why"><b>为什么值得看</b> 展示 skill 封装如何把生成能力串成可交付产物，做 agent 工具链的人可参考其拆分方式。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">12</span>
+    <h3 class="title"><a href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener">Thysrael/Horizon</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/信息工具</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Horizon 是自建的 AI 新闻雷达，生成中英文每日简报，自我定位是“享受新闻本身，其余交给 Horizon”。</p><p class="why"><b>为什么值得看</b> 每日简报类工具已有开源实现，想自建信息筛选与汇总管道的开发者可直接读其代码。</p></div>
+</article></section>
+<section class="section"><h2>行业动态<span class="count">3</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">13</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/" target="_blank" rel="noopener">Endings and Beginnings</a></h3>
+  </div>
+  <div class="meta"><span class="tag">行业/Agent工程</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Armin Ronacher 的年终回顾，讨论 agentic engineering 的当前状态与接下来需要什么；评论者指出，退出这波浪潮的人的声音和经验恰恰最需要被听见。</p><p class="why"><b>为什么值得看</b> 在动手重写工程流程之前，这类关于 agentic engineering 边界与代价的复盘值得先读。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">14</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/27/hn-51072289/" target="_blank" rel="noopener">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a></h3>
+  </div>
+  <div class="meta"><span class="tag">行业/技术债</span><span>行业动态</span></div>
+  <div class="body"><p class="what">针对 Colin Percival 访谈的一则评论：评论者称重度使用 coding agents 后，对技术债的容忍度大幅下降，而过去累积技术债本是开发时间的权衡。</p><p class="why"><b>为什么值得看</b> 值得对照自己团队的取舍标准：当改动成本下降，技术债的容忍度是否也该随之下调。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">15</span>
+    <h3 class="title"><a href="https://simonwillison.net/2026/Dec/27/git-repos-static/" target="_blank" rel="noopener">Publishing Git repos with a static site generator</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/自建托管</span><span>行业动态</span></div>
+  <div class="body"><p class="what">Alex Chan 借助 Git 的“dumb protocol”，用 HTTP 静态文件服务提供只读仓库，把公开项目从 GitHub 迁到自建静态托管。</p><p class="why"><b>为什么值得看</b> 想减少对托管平台的依赖、自行掌控发布流程的开发者，这是实现成本很低的一条路径。</p></div>
+</article></section>
+<section class="section"><h2>中文圈<span class="count">9</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">16</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/519770.html" target="_blank" rel="noopener">暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness</a></h3>
+  </div>
+  <div class="meta"><span class="tag">观点/Agent架构</span><span>中文圈</span></div>
+  <div class="body"><p class="what">一篇中文文章援引 Claude Code 之父的观点：多 Agent 没有涌现、RAG 不如纯文本、好框架都在狂删 Harness，并称终极目标是亲手下架 Claude Code。</p><p class="why"><b>为什么值得看</b> 对正在堆多 Agent 与检索层的人，这是来自作者本人的反向信号，宜先核实原文再做架构决策。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">17</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/519794.html" target="_blank" rel="noopener">模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了</a></h3>
+  </div>
+  <div class="meta"><span class="tag">视频生成</span><span>中文圈</span></div>
+  <div class="body"><p class="what">中文圈一条「模幻2026」内容称，鹈鹕题材作品一年内从四肢乱飞进步到能拍出公路大片，并将这一变化概括为AI正式进入「许愿创作」时代。</p><p class="why"><b>为什么值得看</b> 判断视频生成是否真正可用，这种同一题材、跨一年的对比比参数更有参考价值，但成片需自行查验。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">18</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/519778.html" target="_blank" rel="noopener">237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」</a></h3>
+  </div>
+  <div class="meta"><span class="tag">研究观点</span><span>中文圈</span></div>
+  <div class="body"><p class="what">中文圈文章称OpenAI的翁家翌用237行纯代码「干翻」神经网络，并提出神经网络是否只是通向AGI的「脚手架」这一问题。</p><p class="why"><b>为什么值得看</b> 纯代码方案若复现无误，会改变对小模型实现路径的预期，但目前只是转述，需先找到原文与实验细节。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">19</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/519757.html" target="_blank" rel="noopener">原来OpenAI找到了数学猜想的万能钥匙！</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文</span><span>中文圈</span></div>
+  <div class="body"><p class="what">中文圈文章称OpenAI找到了攻克数学猜想的「万能钥匙」，摘要给出的关键词是「张量的欧几里得几何」。</p><p class="why"><b>为什么值得看</b> 数学猜想是通用模型能力的硬指标；标题很响，但缺方法细节，值得等明确的论文或摘要后再评估。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">20</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1267982#reply22" target="_blank" rel="noopener">有没有什么允许写爬虫的模型？</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/合规</span><span>中文圈</span></div>
+  <div class="body"><p class="what">论坛用户想写绕过浏览器特征检测的爬虫，先后被claude opus/sonnet各版本和gpt astra/sol各版本拒绝，于是询问deepseek或gemini是否可行。</p><p class="why"><b>为什么值得看</b> 这反映模型对绕过反爬检测类请求的拒答边界；即便换模型能写，绕过他人防护仍有合规风险。</p><div class="authors">milkleeeeee</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">21</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1268094#reply3" target="_blank" rel="noopener">请诸君来鉴定阿里云今日份运营邮件的 AI 味</a></h3>
+  </div>
+  <div class="meta"><span class="tag">文案质量</span><span>中文圈</span></div>
+  <div class="body"><p class="what">用户贴出阿里云面向用户的运营邮件，认为AI味明显，发给gemini鉴定也得出同样结论，并认为只要简单加两句约束就能避免。</p><p class="why"><b>为什么值得看</b> 用户可见文案带明显AI腔会损耗品牌信任，值得把风格约束与人工终审写进发布流程。</p><div class="authors">netox</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">22</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1268063#reply25" target="_blank" rel="noopener">现在还有纯人工写的技术文章 blog 吗</a></h3>
+  </div>
+  <div class="meta"><span class="tag">内容创作</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者回顾从手工折腾NAS、外设并写博文，到如今让AI把排障流程固化成记忆或skill；因觉得旧文不如AI方案而删掉，只剩情感思考。</p><p class="why"><b>为什么值得看</b> 纯人工技术写作的空间正被压缩，作者提出「还剩什么值得写」，这是内容生产者要回答的问题。</p><div class="authors">intome</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">23</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1268099#reply0" target="_blank" rel="noopener">出 ChatGPT Pro 成品号 200 档 满血版，1K/M</a></h3>
+  </div>
+  <div class="meta"><span class="tag">账号交易</span><span>中文圈</span></div>
+  <div class="body"><p class="what">论坛帖子出售ChatGPT Pro 200档「满血版」成品号，1K/月，需接码登录，掉订阅按30天质保退款，并声明禁止API分享、多人使用、反代，降智不质保。</p><p class="why"><b>为什么值得看</b> 账号转卖与共享违反服务条款，且依赖接码、随时可能掉订阅；团队应走官方渠道并核对账号来源。</p><div class="authors">phiclin</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">24</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1268071#reply8" target="_blank" rel="noopener">GPT 明天还会重置？直到元旦每天都重置？</a></h3>
+  </div>
+  <div class="meta"><span class="tag">传闻</span><span>中文圈</span></div>
+  <div class="body"><p class="what">论坛用户发帖询问GPT是否会明天重置额度、是否到元旦每天都重置；如果属实，就不用抠抠搜搜地使用。</p><p class="why"><b>为什么值得看</b> 重置节奏直接影响用量规划，但帖子只是疑问；在官方公告出来前，按现有额度约束规划使用更稳妥。</p><div class="authors">yuewolf</div></div>
+</article></section>
+<div class="takeaway"><div class="lbl">今日判断</div><p>Nvidia AI 芯片已占全球 EUV 产能 6–9%，产能而非设计正成为 AI 扩张的硬上限。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>3 次模型调用</span><span>$0.0044</span><span>生成于 2026-12-28 10:52</span><span><a href="index.html">最新一期</a></span></footer>
+</div>
+</body>
+</html>

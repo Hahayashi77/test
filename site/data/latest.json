@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28 10:52",
-  "lede": "今日主线是 AI 的物理与金融约束：EUV 产能占比、Linux 省电、AI 债务保险成本；另有两款让 Agent 读网页、控真机的开源工具。",
-  "takeaway": "Nvidia AI 芯片已占全球 EUV 产能 6–9%，产能而非设计正成为 AI 扩张的硬上限。",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29 12:37",
+  "lede": "今日热榜几乎被 Claude 相关争议占满：退出与替代、隐藏设备检查、官方撤回反欺诈测试；同时开源 Agent 工具在补多平台访问与浏览器界面。",
+  "takeaway": "Claude Desktop 的隐藏设备检查与 Anthropic 的撤回声明，是今天最该交叉核对的一条线。",
   "degraded": false,
   "usage": {
     "requests": 3,
     "failures": 0,
-    "prompt_tokens": 3329,
-    "completion_tokens": 6777,
-    "cache_hit_tokens": 896,
-    "cost_usd": 0.004434,
+    "prompt_tokens": 3599,
+    "completion_tokens": 6487,
+    "cache_hit_tokens": 0,
+    "cost_usd": 0.004432,
     "peak": false
   },
   "sources": [
@@ -23,7 +23,7 @@
     {
       "source": "github-trending",
       "category": "开源趋势",
-      "got": 11,
+      "got": 13,
       "error": null
     },
     {
@@ -59,99 +59,99 @@
   ],
   "items": [
     {
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-27T19:28:49+00:00",
-      "points": 189,
-      "score": 3.8298,
+      "published": "2026-12-28T20:16:25+00:00",
+      "points": 690,
+      "score": 4.1991,
       "summary": "",
       "authors": [],
       "analysis": {
-        "what": "社区热议帖，标题称 AI 相关债务的保险成本升至创纪录水平，HN 189 分；条目未附摘要，也没有给出具体机构、品种或数据口径。",
-        "why": "若属实，这是信用市场对 AI 资本开支风险的定价信号；但标题无摘要支撑，需查原文核实再引用。",
-        "tag": "商业金融"
+        "what": "HN 690 分的热门帖子称 Linux man-pages 因缺乏资金已不再维护。原条目未附摘要，未给出维护者、时间线或替代方案的具体信息。",
+        "why": "man-pages 是查 syscall 与 C 库接口行为的常用离线来源，若停止维护，需确认文档滞后范围与替代查证渠道。",
+        "tag": "开源/文档"
       }
     },
     {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-27T13:29:24+00:00",
-      "points": 361,
-      "score": 3.659,
-      "summary": "Extreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, are essential for printing the finest features of advanced chips at a large scale.\nWe estimate that Nvidia’s AI chips used 6–9% of the world’s EUV capacity in 2026, up from about 1% in 2023.\nThe larger this share becomes, the more AI chip production will depend on how fast global EUV capacity can grow.\nWe define a single EUV exposure…",
+      "published": "2026-12-28T19:51:59+00:00",
+      "points": 372,
+      "score": 4.1946,
+      "summary": "In a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer that already feels like a lost golden age",
       "authors": [],
       "analysis": {
-        "what": "测算称 2026 年 Nvidia AI 芯片占用全球 6–9% 的 EUV 产能，2023 年约 1%；EUV 光刻机仅由荷兰 ASML 生产，是先进制程的关键设备。",
-        "why": "AI 芯片产量将越来越受全球 EUV 产能增速约束，而非只取决于设计；文中亦说明了单次 EUV 曝光的计算口径。",
-        "tag": "半导体产能"
+        "what": "DeepSeek 工程师 Liu Shengyu 在年终文章里谈中美 AI 竞争、人类未来，以及回想起来已像失落黄金时代的夏天；HN 372 分。",
+        "why": "头部模型团队一线工程师的第一人称叙述，比官方口径更容易看出其对竞争节奏与行业氛围的判断。",
+        "tag": "人物/行业"
       }
     },
     {
-      "title": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-27T15:02:38+00:00",
-      "points": 1103,
-      "score": 3.1641,
-      "summary": "Technology, to me at least, has always been a sort of equalizer. I’ve always believed that I could, with enough time and effort, figure out how something was done and replicate it. I wrote a tiny …",
+      "published": "2026-12-28T20:36:07+00:00",
+      "points": 1413,
+      "score": 4.0979,
+      "summary": "Why are people leaving Claude? Read the latest news on research limits, bans and appeals. Compare alternatives and learn how to export your data and cancel.",
       "authors": [],
       "analysis": {
-        "what": "一篇 HN 1103 分的热议文章，作者把技术视为「均衡器」：相信只要时间和努力足够，就能弄清某件事怎么做并复现出来；摘要在此截断。",
-        "why": "高热度说明「技术能否被复现、门槛是否在被重新抬高」是开发者的共同关切，值得读全文再判断论点。",
-        "tag": "观点热议"
+        "what": "HN 1413 分的热帖「Time to DeClaude」指向一个聚合页，内容涉及人们为何离开 Claude：研究限制、封禁与申诉，并提供替代品对比、数据导出与取消订阅指引。",
+        "why": "分数居今日之首，说明对 Claude 使用限制与封号的关注已从个案转向「如何迁出」，值得对照自身用量与合规边界。",
+        "tag": "社区/产品"
       }
     },
     {
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-28T00:56:44+00:00",
-      "points": 132,
-      "score": 3.1035,
-      "summary": "Measured battery life of a 16-inch M4 Max MacBook Pro running Linux, before and after: 32% to 64% less power. Where the gains come from in plain English, plus a live changelog of the public Linux, Mesa and Omarchy work.",
+      "published": "2026-12-28T20:36:56+00:00",
+      "points": 785,
+      "score": 3.9379,
+      "summary": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check",
       "authors": [],
       "analysis": {
-        "what": "实测 16 英寸 M4 Max MacBook Pro 运行 Linux 的续航：功耗比之前降低 32% 至 64%，最高约 2.8 倍续航，并公开 Linux、Mesa 与 Omarchy 的改动 changelog。",
-        "why": "把 Apple Silicon 上 Linux 的能效差距量化并公开改动清单，想在 Mac 上跑 Linux 的开发者可直接复现。",
-        "tag": "系统硬件"
+        "what": "GitHub 项目 LayoutXML/Umber-Finch-check 提供检查工具，用于确认 Claude Desktop 的隐藏设备检查是否在你的电脑上运行过、是否被安装；HN 785 分。",
+        "why": "可作为本地核对安装痕迹的手段，与 Anthropic 的官方声明互为参照，是判断客户端行为边界的直接证据。",
+        "tag": "安全/工具"
       }
     },
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-27T16:51:00+00:00",
-      "points": 473,
-      "score": 3.0509,
-      "summary": "An algorithmic overview of JSON parsing on a general-purpose GPU, part 1",
+      "published": "2026-12-28T19:39:32+00:00",
+      "points": 355,
+      "score": 3.9367,
+      "summary": "At the start of each year, on January 1st, a new crop of works enter the public domain. Find our highlights of what lies in store for 2027 here.",
       "authors": [],
       "analysis": {
-        "what": "关于在通用 GPU 上解析 JSON 的算法综述（第一部分）：从算法层面梳理如何把 JSON 解析映射到 GPU 并行执行，而非成品库。",
-        "why": "JSON 解析常是数据管道的串行瓶颈，把它搬到 GPU 是降低 CPU 侧开销的一条思路；目前只是概览，还需实现与基准。",
-        "tag": "算法性能"
+        "what": "一篇盘点文章介绍每年 1 月 1 日进入公有领域的新一批作品，并列出了 2027 年值得关注的亮点；HN 355 分。",
+        "why": "公有领域清单直接决定可自由使用的素材范围，做内容、数据集或产品素材的团队可提前核对 2027 年到期作品。",
+        "tag": "版权/内容"
       }
     },
     {
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-27T18:46:34+00:00",
-      "points": 297,
-      "score": 3.0293,
-      "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+      "published": "2026-12-29T01:18:53+00:00",
+      "points": 141,
+      "score": 3.6659,
+      "summary": "We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed. Additionally, we are deleting the information collected as part of this test.",
       "authors": [],
       "analysis": {
-        "what": "研究称肠道细菌的细微差异可指示结直肠癌：其机器学习工具用普通粪便样本检出 90% 的癌症病例，有望实现更简单、更便宜的早期筛查。",
-        "why": "ML 加低成本样本的筛查路径值得关注其误报率与人群验证；目前条目只给出了检出率这一个数字。",
-        "tag": "医疗ML"
+        "what": "Anthropic 称已从 Claude Desktop 移除一项反欺诈测试，覆盖不到 10% 的 Free/Pro/Max/Ultra 账户，未读取聊天、文档或输入内容，并正删除已收集的信息。",
+        "why": "官方口径给出了范围、账户类型与数据处置三点事实，可与本地检查工具对照，评估客户端遥测边界。",
+        "tag": "安全/隐私"
       }
     },
     {
@@ -165,8 +165,40 @@
       "summary": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.\n👁️ Agent Reach\n让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题\n免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent\n用 ChatGPT、Claude App 等网页/手机端？也可以直接用 云端版 （免安装）\n免费本地安装 · 云端版\n简体中文 English 日本語 한국어 Español Português (Brasil) العربية\n💬 有问题、想要新平台、或者想看看别人怎么用？",
       "authors": [],
       "analysis": {
-        "what": "开源 CLI 工具 Agent-Reach：让 AI Agent 读取并搜索 Twitter、Reddit、YouTube、GitHub、B站、小红书，宣称零 API 费用，可本地装进 Claude Code、Codex、Cursor 等。",
-        "why": "把社交平台数据接入 Agent 通常卡在 API 收费与配额，零费用方案有吸引力，但需注意平台条款与稳定性风险。",
+        "what": "开源 CLI 项目 Agent-Reach 让 Agent 读取并搜索 Twitter、Reddit、YouTube、GitHub、B站、小红书等平台，宣称零 API 费用，可装入 Claude Code、Codex、Cursor 等，另有云端版。",
+        "why": "多平台内容抓取以往要逐家申请 API，若确如描述可省下费用，但需自行核查合规与稳定性风险。",
+        "tag": "开源/工具"
+      }
+    },
+    {
+      "title": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.9958,
+      "summary": "Web UI for the pi coding agent\nPi Web\n中文文档 | 日本語 | Русский\nLocal browser UI for the pi coding agent . Pi Web uses the same local configuration and session files as pi, so you can browse and resume conversations, run agent turns, configure models and resources, and inspect project files from a browser.\nFeatures\nSession workspace : browse, resume, rename, export, and delete conversations grouped by project, with runnin…",
+      "authors": [],
+      "analysis": {
+        "what": "pi-web 为 pi coding agent 提供本地浏览器 UI，复用 pi 的本地配置与 session 文件，可浏览与恢复对话、运行 agent turn、配置模型与资源、查看项目文件。",
+        "why": "对已有 pi 配置的用户是零迁移成本的界面层，也说明 coding agent 的竞争点延伸到了会话管理与项目上下文查看。",
+        "tag": "工具/开源"
+      }
+    },
+    {
+      "title": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.9808,
+      "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).\nOpen-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents\nEnglish · 简体中文\nWebsite · Tutorials · Features · Downloads · AI & MCP · Docs · Community\nMoltskin is a local-first, MIT open-source anti-detect fingerprint browser built on patch…",
+      "authors": [],
+      "analysis": {
+        "what": "Moltskin-Browser 是 MIT 开源的 anti-detect 指纹浏览器，基于打过补丁的 Chromium，提供隔离 profile、代理与本地 runtime，面向多账号场景和 Claude、GPT/Codex、MCP 等 agent。",
+        "why": "给需要多账号隔离与可编程浏览环境的 agent 开发者提供了一个自托管选项，而非只能买商业指纹浏览器。",
         "tag": "开源工具"
       }
     },
@@ -178,12 +210,12 @@
       "published": null,
       "points": 0,
       "score": 1.9808,
-      "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.\nDeutsch | English | Español | Français | 日本語 | 한국어 | Português | Русский | 中文\nDrive real iPhone and Android apps from Claude, ChatGPT, Cursor, Codex, Grok, Hermes, or Pi, or from code with @lusor/sdk and npx lusor-ai . Simulators test the apps you build. Lusor runs the real apps people actually live in.",
+      "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.\nWatch the product video\nDeutsch | English | Español | Français | 日本語 | 한국어 | Português | Русский | 中文\nDrive real iPhone and Android apps from Claude, ChatGPT, Cursor, Codex, Grok, Hermes, or Pi, or from code with @lusor/sdk and npx lusor-ai . Simulators test the apps you build. Lusor runs the real apps people actually live in.",
       "authors": [],
       "analysis": {
-        "what": "lusor 提供云端真实 iPhone 与 Android 设备，可从 Claude、ChatGPT、Cursor、Codex 等或 @lusor/sdk、npx 驱动；强调模拟器测自己写的 App，它跑真机上的实际 App。",
-        "why": "给 Agent 一层真机操作能力，适合验证真实第三方 App 的流程，是移动端 Agent 的一块基础设施。",
-        "tag": "工具Agent"
+        "what": "lusor 主打把 agent 带到移动端：云端规模化部署真实 iPhone 与 Android 设备，可由 Claude、ChatGPT、Cursor、Codex 等驱动真实 App，或通过 @lusor/sdk 与 npx 调用。",
+        "why": "摘要明确区分 simulator 与真实 App，信号是移动端自动化测试与操作开始按云真机服务来卖。",
+        "tag": "开源工具"
       }
     },
     {
@@ -197,9 +229,9 @@
       "summary": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.\nNVIDIA Warp\nDocumentation | Changelog\nWarp is a Python framework for GPU-accelerated simulation, robotics, and machine learning. Warp takes regular Python functions and JIT compiles them to efficient kernel code that can run on the CPU or GPU.\nWarp comes with a rich set of primitives for physics simulation, robotics, geometry processin…",
       "authors": [],
       "analysis": {
-        "what": "NVIDIA 的 Python 框架 Warp，把普通 Python 函数 JIT 编译成可在 CPU 或 GPU 上运行的 kernel 代码，并内置物理仿真、机器人、几何处理等 primitives。",
-        "why": "想用 Python 写 GPU kernel 做仿真与机器人计算的开发者，可评估它能否替换手写 CUDA 与现有管线。",
-        "tag": "开源/GPU计算"
+        "what": "NVIDIA Warp 是 Python 框架，把普通 Python 函数 JIT 编译为可在 CPU 或 GPU 上运行的 kernel，用于 GPU 加速仿真、机器人与机器学习，内置物理仿真、机器人、几何处理等 primitives。",
+        "why": "仿真与机器人方向不想写 CUDA 的团队可以留意，Python 入口加 JIT 编译是它的核心卖点。",
+        "tag": "开源框架"
       }
     },
     {
@@ -213,243 +245,213 @@
       "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.\nname: mineru description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON.",
       "authors": [],
       "analysis": {
-        "what": "MinerU 用于解析 PDF 和 Office 文件、对扫描件和文档图片做 OCR，并转成 Markdown 或结构化 JSON，摘要强调它适合 Agentic 工作流。",
-        "why": "文档解析是 agent 与 RAG 的前置环节，这套开源方案可作为自建解析管线的候选组件。",
-        "tag": "开源/文档解析"
+        "what": "MinerU 把 PDF、Office 等复杂文档转成适配 LLM 的 markdown 或 JSON，支持对扫描件与文档图像做 OCR，摘要中给出了面向 agent 的调用描述。",
+        "why": "文档解析是 agentic workflow 的入口环节，这类工具决定 RAG 与 agent 拿到的输入质量。",
+        "tag": "开源工具"
       }
     },
     {
-      "title": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "category": "开源趋势",
-      "source": "github-trending",
-      "published": null,
-      "points": 0,
-      "score": 1.4729,
-      "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\nAgent Sprite Forge\nLanguages: English | 繁體中文 | 简体中文 | 日本語 | 한국어\nAgent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\nFor Claude Code, Codex, Grok and Antigravity.\nWant it without the setup?",
-      "authors": [],
-      "analysis": {
-        "what": "一组 Agent skills，把请求转成 2D 游戏美术：角色、动作、地图，摘要称现在还生成可在浏览器运行的完整游戏；面向 Claude Code、Codex、Grok 和 Antigravity。",
-        "why": "展示 skill 封装如何把生成能力串成可交付产物，做 agent 工具链的人可参考其拆分方式。",
-        "tag": "开源/Agent技能"
-      }
-    },
-    {
-      "title": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "category": "开源趋势",
-      "source": "github-trending",
-      "published": null,
-      "points": 0,
-      "score": 1.3205,
-      "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达\n🌅 Horizon\nEnjoy the News itself. Leave others to Horizon\n📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese.",
-      "authors": [],
-      "analysis": {
-        "what": "Horizon 是自建的 AI 新闻雷达，生成中英文每日简报，自我定位是“享受新闻本身，其余交给 Horizon”。",
-        "why": "每日简报类工具已有开源实现，想自建信息筛选与汇总管道的开发者可直接读其代码。",
-        "tag": "开源/信息工具"
-      }
-    },
-    {
-      "title": "Endings and Beginnings",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "category": "行业动态",
-      "source": "simonwillison",
-      "published": "2026-12-27T11:54:04+00:00",
-      "points": 0,
-      "score": 1.3254,
-      "summary": "Endings and Beginnings\nArmin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.\nI share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction\nMany of the people I worked with, learned from and spent time with…",
-      "authors": [],
-      "analysis": {
-        "what": "Armin Ronacher 的年终回顾，讨论 agentic engineering 的当前状态与接下来需要什么；评论者指出，退出这波浪潮的人的声音和经验恰恰最需要被听见。",
-        "why": "在动手重写工程流程之前，这类关于 agentic engineering 边界与代价的复盘值得先读。",
-        "tag": "行业/Agent工程"
-      }
-    },
-    {
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-      "category": "行业动态",
-      "source": "simonwillison",
-      "published": "2026-12-27T10:05:56+00:00",
-      "points": 0,
-      "score": 1.2816,
-      "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News.\nSince I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.\nIt used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on.\nNow, telling an…",
-      "authors": [],
-      "analysis": {
-        "what": "针对 Colin Percival 访谈的一则评论：评论者称重度使用 coding agents 后，对技术债的容忍度大幅下降，而过去累积技术债本是开发时间的权衡。",
-        "why": "值得对照自己团队的取舍标准：当改动成本下降，技术债的容忍度是否也该随之下调。",
-        "tag": "行业/技术债"
-      }
-    },
-    {
-      "title": "Publishing Git repos with a static site generator",
-      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "category": "行业动态",
-      "source": "simonwillison",
-      "published": "2026-12-27T12:25:25+00:00",
-      "points": 0,
-      "score": 1.0705,
-      "summary": "Publishing Git repos with a static site generator\nLovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP.\nVia Lobste.rs\nTags: git , open-source",
-      "authors": [],
-      "analysis": {
-        "what": "Alex Chan 借助 Git 的“dumb protocol”，用 HTTP 静态文件服务提供只读仓库，把公开项目从 GitHub 迁到自建静态托管。",
-        "why": "想减少对托管平台的依赖、自行掌控发布流程的开发者，这是实现成本很低的一条路径。",
-        "tag": "开源/自建托管"
-      }
-    },
-    {
-      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-      "url": "https://www.qbitai.com/2026/12/519770.html",
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "url": "https://www.qbitai.com/2026/12/519889.html",
       "category": "中文圈",
       "source": "qbitai",
-      "published": "2026-12-27T02:20:08+00:00",
+      "published": "2026-12-28T02:58:09+00:00",
       "points": 0,
-      "score": 1.2222,
-      "summary": "终极目标是亲手下架Claude Code",
+      "score": 1.055,
+      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
       "authors": [],
       "analysis": {
-        "what": "一篇中文文章援引 Claude Code 之父的观点：多 Agent 没有涌现、RAG 不如纯文本、好框架都在狂删 Harness，并称终极目标是亲手下架 Claude Code。",
-        "why": "对正在堆多 Agent 与检索层的人，这是来自作者本人的反向信号，宜先核实原文再做架构决策。",
-        "tag": "观点/Agent架构"
+        "what": "腾讯云《企业级Token治理实践指南》指出 20% 的任务吃掉 80% 的 Token 预算，并拆解企业 AI 消耗来源，讨论如何按任务算账、兼顾成本与业务效果。",
+        "why": "提示 Token 用量暴涨不等于业务增长，把成本归因到具体任务是做 AI 预算时的实操动作。",
+        "tag": "商业/成本"
       }
     },
     {
-      "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
-      "url": "https://www.qbitai.com/2026/12/519794.html",
+      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "url": "https://www.qbitai.com/2026/12/519897.html",
       "category": "中文圈",
       "source": "qbitai",
-      "published": "2026-12-27T04:35:02+00:00",
+      "published": "2026-12-28T05:51:57+00:00",
       "points": 0,
-      "score": 1.0407,
-      "summary": "AI正式进入许愿创作时代",
+      "score": 1.0252,
+      "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。\n原本我以为，Claude Code之父Boris Cherny能一次性同时盯6个任务会话，就已经是高手了。",
       "authors": [],
       "analysis": {
-        "what": "中文圈一条「模幻2026」内容称，鹈鹕题材作品一年内从四肢乱飞进步到能拍出公路大片，并将这一变化概括为AI正式进入「许愿创作」时代。",
-        "why": "判断视频生成是否真正可用，这种同一题材、跨一年的对比比参数更有参考价值，但成片需自行查验。",
-        "tag": "视频生成"
+        "what": "MiniMax 公开 AI 管家 Bunny 的底层架构：通过一条可持续数月的主对话，最多同时推进 20 项独立任务；文中对比提到 Claude Code 之父 Boris Cherny 曾同时盯 6 个任务会话。",
+        "why": "值得看的是长周期主对话加多任务并行的架构思路，这是 agent 管家类产品的核心工程问题。",
+        "tag": "架构"
       }
     },
     {
-      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-      "url": "https://www.qbitai.com/2026/12/519778.html",
+      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "url": "https://www.qbitai.com/2026/12/519893.html",
       "category": "中文圈",
       "source": "qbitai",
-      "published": "2026-12-27T04:32:38+00:00",
+      "published": "2026-12-28T03:59:39+00:00",
       "points": 0,
-      "score": 1.0396,
-      "summary": "神经网络只是通向AGI的「脚手架」吗？",
+      "score": 0.9732,
+      "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
       "authors": [],
       "analysis": {
-        "what": "中文圈文章称OpenAI的翁家翌用237行纯代码「干翻」神经网络，并提出神经网络是否只是通向AGI的「脚手架」这一问题。",
-        "why": "纯代码方案若复现无误，会改变对小模型实现路径的预期，但目前只是转述，需先找到原文与实验细节。",
-        "tag": "研究观点"
+        "what": "360 首次起底“打金”攻击并发布金融行业专项 AI 安全防护方案，摘要强调企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+        "why": "防守方响应窗口被压缩这一点，对做金融安全与应急流程的团队是关键约束条件。",
+        "tag": "安全"
       }
     },
     {
-      "title": "原来OpenAI找到了数学猜想的万能钥匙！",
-      "url": "https://www.qbitai.com/2026/12/519757.html",
+      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "url": "https://www.qbitai.com/2026/12/519915.html",
       "category": "中文圈",
       "source": "qbitai",
-      "published": "2026-12-27T02:15:14+00:00",
+      "published": "2026-12-28T07:02:16+00:00",
       "points": 0,
-      "score": 0.9755,
-      "summary": "张量的欧几里得几何",
+      "score": 0.9369,
+      "summary": "成本节省率最高达66.5%",
       "authors": [],
       "analysis": {
-        "what": "中文圈文章称OpenAI找到了攻克数学猜想的「万能钥匙」，摘要给出的关键词是「张量的欧几里得几何」。",
-        "why": "数学猜想是通用模型能力的硬指标；标题很响，但缺方法细节，值得等明确的论文或摘要后再评估。",
-        "tag": "论文"
+        "what": "openJiuwen 的 JiuwenRouter 拿下模型路由双榜第一，在质量不降的前提下实现显著降本，摘要给出的成本节省率最高达 66.5%。",
+        "why": "若数据属实，模型路由是当下最直接的 AI 降本杠杆，可与 Token 治理一并评估。",
+        "tag": "模型路由"
       }
     },
     {
-      "title": "有没有什么允许写爬虫的模型？",
-      "url": "https://www.v2ex.com/t/1267982#reply22",
+      "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+      "url": "https://www.qbitai.com/2026/12/519877.html",
       "category": "中文圈",
-      "source": "v2ex",
-      "published": "2026-12-27T11:43:08+00:00",
+      "source": "qbitai",
+      "published": "2026-12-28T00:37:34+00:00",
       "points": 0,
-      "score": 1.4108,
-      "summary": "想写个爬虫，目标有比较重的防护，会检测浏览器特征判断是不是爬虫。我想让 ai 帮我绕过检测，但是先后被 claude opus / sonnet 各个版本，还有 gpt astra / sol 各个版本拒绝。\n有什么别的模型可以写吗，比如 deepseek？或者 gemini 可以么",
-      "authors": [
-        "milkleeeeee"
-      ],
+      "score": 0.8863,
+      "summary": "6天时间，从弱BSD干到强BSD\n公众号 QbitAI\n又一道千禧年难题被OpenAI突破！",
+      "authors": [],
       "analysis": {
-        "what": "论坛用户想写绕过浏览器特征检测的爬虫，先后被claude opus/sonnet各版本和gpt astra/sol各版本拒绝，于是询问deepseek或gemini是否可行。",
-        "why": "这反映模型对绕过反爬检测类请求的拒答边界；即便换模型能写，绕过他人防护仍有合规风险。",
-        "tag": "安全/合规"
+        "what": "中文公众号称OpenAI在6天内连发8篇论文，从弱BSD推进到强BSD，宣称完整证明BSD猜想，并称解题范围超出原版要求。",
+        "why": "千禧年难题级别的宣称需要同行验证，先看论文原文与审稿结论，别急着当定论。",
+        "tag": "论文/研究"
       }
     },
     {
-      "title": "请诸君来鉴定阿里云今日份运营邮件的 AI 味",
-      "url": "https://www.v2ex.com/t/1268094#reply3",
+      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "url": "https://www.qbitai.com/2026/12/519945.html",
       "category": "中文圈",
-      "source": "v2ex",
-      "published": "2026-12-28T02:23:43+00:00",
+      "source": "qbitai",
+      "published": "2026-12-28T07:32:44+00:00",
       "points": 0,
-      "score": 1.0469,
-      "summary": "个人感觉文字 AI 味太明显了，发给 gemini 鉴定了下也认为如此\n总感觉作为面向用户的邮件，只要简单约束两句，就不能生成这样的味道\n不知道大家如何评说：）",
-      "authors": [
-        "netox"
-      ],
+      "score": 0.8263,
+      "summary": "巨头集体拉闸",
+      "authors": [],
       "analysis": {
-        "what": "用户贴出阿里云面向用户的运营邮件，认为AI味明显，发给gemini鉴定也得出同样结论，并认为只要简单加两句约束就能避免。",
-        "why": "用户可见文案带明显AI腔会损耗品牌信任，值得把风格约束与人工终审写进发布流程。",
-        "tag": "文案质量"
+        "what": "消息称谷歌对Gemini的数学能力设置限制，触及三条红线时直接拒答；条目未披露三条红线的具体内容。",
+        "why": "若属实，说明大厂在数学这类高敏感能力上主动设限，做数学类产品的要留意可用性边界。",
+        "tag": "商业/合规"
       }
     },
     {
-      "title": "现在还有纯人工写的技术文章 blog 吗",
-      "url": "https://www.v2ex.com/t/1268063#reply25",
+      "title": "被 Cloudflare 忽悠了，这套 Agent Ready 的规范到底有几个 Agent 在用？",
+      "url": "https://www.v2ex.com/t/1268383#reply2",
       "category": "中文圈",
       "source": "v2ex",
-      "published": "2026-12-28T01:36:08+00:00",
+      "published": "2026-12-29T02:09:22+00:00",
       "points": 0,
-      "score": 1.0349,
-      "summary": "前 ai 时代我折腾各种东西（nas，外设），最后产出几篇高质量博文的时候心情最快乐，别人给我正反馈的时候更快乐\n去年的这时候已经不人工编码了，但我还需要在记事本记一些基础的命令和方法，用来手工迅速操作环境之类的，还能产出一些人工排障流程的博客，虽然也没人看..\n今年...ai 能把排障流程直接固化进记忆或者成 skill，调教好之后现在完全知道无数个集群和环境，能自己去操作了\n然后看了看自己多年前写的技术博文，相比 ai 给出的无数种解决方案好像都显得很菜，于是默默都删了，最后博客里只留了一些纯人类手写的情感思考\n最顶级的那些博客 比如各种大佬规范整理的技术教学早就成 ai 养料了\n普通人是不是也都像我一样只能写哲学思考了\n现在还有纯人工写的技术文章 blog 吗",
+      "score": 1.6015,
+      "summary": "前阵子看了 Cloudflare 的这篇博客 ，就给自己的小站折腾了半天，llms.txt、Markdown、OpenAPI、API Catalog 全安排上了\n今天特意试了一下，只给 AI 一个首页地址，让它帮我查点数据\n有 Computer Use 能力的，直接打开浏览器在那儿点点点\n没有 Computer Use 能力的更绝，顺着首页的 GitHub 链接摸到开源仓库，翻了半天源码，发现我提供了 OpenAPI，然后调接口拿到了数据\n我都给看乐了，源码都知道去翻，怎么就想不到去根目录看一眼 llms.txt 呢？\n我的网站确实是 Agent Ready 了，Agent 自己还没 Ready",
       "authors": [
-        "intome"
+        "FlashEcho"
       ],
       "analysis": {
-        "what": "作者回顾从手工折腾NAS、外设并写博文，到如今让AI把排障流程固化成记忆或skill；因觉得旧文不如AI方案而删掉，只剩情感思考。",
-        "why": "纯人工技术写作的空间正被压缩，作者提出「还剩什么值得写」，这是内容生产者要回答的问题。",
-        "tag": "内容创作"
+        "what": "作者照Cloudflare博客给站点配齐llms.txt、OpenAPI等Agent Ready规范，实测AI却去翻GitHub源码、调接口拿数据，没想到去看llms.txt。",
+        "why": "规范写好了不代表Agent会读，依赖Agent取数据的产品别假设它按你预期的路径发现信息。",
+        "tag": "Agent/规范"
       }
     },
     {
-      "title": "出 ChatGPT Pro 成品号 200 档 满血版，1K/M",
-      "url": "https://www.v2ex.com/t/1268099#reply0",
+      "title": "Codex CLI + Ego Browser 有这么搭配干活的吗？",
+      "url": "https://www.v2ex.com/t/1268416#reply1",
       "category": "中文圈",
       "source": "v2ex",
-      "published": "2026-12-28T02:33:36+00:00",
+      "published": "2026-12-29T03:08:15+00:00",
       "points": 0,
-      "score": 0.9687,
-      "summary": "出 ChatGPT Pro 200 档 满血版，1K/M\n成品号，需要联系我接码用于登录\n1K/月，掉订阅按 30 天质保退款，禁 API 分享，不当使用/多人使用/反代/降智不质保。\n支付与联系方式 支付方式：支付宝 联系方式：直接论坛站内私信 PM，或绿泡泡：cGhpY2xpbg==",
+      "score": 1.2286,
+      "summary": "最近在尝试使用 Codex CLI + Ego Browser（ego-lite） 搭建一套 AI 辅助开发工作流，主要用于前端项目的开发、浏览器操作、页面调试和自动化测试。目前整体体验还不错，不过要频繁的做确认流程才会继续下去，之前也没用过其他的流程，有没有更成熟的 AI Agent 前端开发工作流，可以实现编码、浏览器调试、问题修复和自动验证的完整闭环？",
       "authors": [
-        "phiclin"
+        "987061290"
       ],
       "analysis": {
-        "what": "论坛帖子出售ChatGPT Pro 200档「满血版」成品号，1K/月，需接码登录，掉订阅按30天质保退款，并声明禁止API分享、多人使用、反代，降智不质保。",
-        "why": "账号转卖与共享违反服务条款，且依赖接码、随时可能掉订阅；团队应走官方渠道并核对账号来源。",
-        "tag": "账号交易"
+        "what": "作者用Codex CLI搭配Ego Browser（ego-lite）做前端开发、页面调试和自动化测试，体验尚可，但需频繁人工确认流程才继续。",
+        "why": "缺的是编码—调试—修复—验证的完整闭环，有成熟方案的人值得给出对照。",
+        "tag": "工具/工作流"
       }
     },
     {
-      "title": "GPT 明天还会重置？直到元旦每天都重置？",
-      "url": "https://www.v2ex.com/t/1268071#reply8",
+      "title": "AI 时代工程质量问题？",
+      "url": "https://www.v2ex.com/t/1268364#reply35",
       "category": "中文圈",
       "source": "v2ex",
-      "published": "2026-12-28T01:53:03+00:00",
+      "published": "2026-12-29T01:30:27+00:00",
       "points": 0,
-      "score": 0.9592,
-      "summary": "真这样的话，我就不抠抠搜搜用了。",
+      "score": 1.1024,
+      "summary": "今年春节后基本完全使用 AI 之后，基本没有手写过代码，但是会对工程质量有疑问。\n我是春节换了份工作，前司有个实习生搞了产品（ AI 做，他手改 )，demo 跑通，但测试环境上都没办法良好的运行，然后他就立马请假跑路，最后是我来填坑，last day 还在给他改这个东西。\n现司又是啥 2 小时出 demo ，老板更是天天技术无用论。这边的特点可能主要都是做对内的小东西，不要求质量可以理解。\n刚才还在看 这个帖子 都说现在不会编程的人也能做软件, 有点儿好奇,这里手的\"不会编程的人\" 已经扩散到多大范围了? ，好像就算站内的很多人也对于工程质量没有要求？\n从我个人的角度来说，这种 xx 天做了 xx，ai 辅助用 rust 重写了 xx。真会有人愿意用自己的系统，数据来帮别人完成自嗨？",
       "authors": [
-        "yuewolf"
+        "sinnosong1"
       ],
       "analysis": {
-        "what": "论坛用户发帖询问GPT是否会明天重置额度、是否到元旦每天都重置；如果属实，就不用抠抠搜搜地使用。",
-        "why": "重置节奏直接影响用量规划，但帖子只是疑问；在官方公告出来前，按现有额度约束规划使用更稳妥。",
-        "tag": "传闻"
+        "what": "作者春节后基本不手写代码，举前司实习生用AI做demo跑不通就请假跑路、现司2小时出demo老板讲技术无用论为例，质疑工程质量要求。",
+        "why": "AI拉低出demo的门槛后，测试环境可用性和质量责任由谁承担，是团队要回答的问题。",
+        "tag": "工程/观点"
+      }
+    },
+    {
+      "title": "OpenAI 明天 12 月 30 号再来一次重置",
+      "url": "https://www.v2ex.com/t/1268396#reply4",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-29T02:25:17+00:00",
+      "points": 0,
+      "score": 1.0196,
+      "summary": "我没理解错吧，明天 12 月 30 号再来一次重置",
+      "authors": [
+        "naixiangapp"
+      ],
+      "analysis": {
+        "what": "帖子称OpenAI在12月30日再来一次重置，原帖仅一句确认式提问，未说明重置对象和范围。",
+        "why": "缺少官方口径与细节，涉及额度、配额的使用安排先别当真，等官方公告再动手。",
+        "tag": "商业/传闻"
+      }
+    },
+    {
+      "title": "A/ 在其 claude desktop 中植入过木马模块: umber-finch.bin",
+      "url": "https://www.v2ex.com/t/1268337#reply38",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-28T22:49:55+00:00",
+      "points": 0,
+      "score": 0.8909,
+      "summary": "hn 原帖\nX 上神棍公司内部某神棍的解释\n检测脚本\n移除了该模块的第三方 desktop\nClaude Desktop 内置了一个名为 Umber Finch 的设备检查模块。 在 Windows 版离线测试中，该模块执行了 153 次系统查询，生成了包含 136 个字段的报告。\n以下是目前公开披露的具体采集和检查项目。\n一、地理位置与语言\n系统语言\n系统国家及地区设置\n系统时区\n系统时间同步配置（NTP）\n二、设备唯一标识\nWindows MachineGuid\nWindows SQM MachineId\nWindows 产品 ID\nWindows 安装日期\n硬件配置文件 GUID\n系统开机 ID\nTPM 背书公钥\nTPM 存储根公钥\n本地持久化随机标识\n硬件密钥公钥及签名\n三、电脑硬件信息\nCPU 型号\nCPU 架构\nCPU 核心数量\nCPU 修订版本\nCPU 拓扑结构\n内存容量\n显卡厂商\n显卡设备 ID\n显卡驱动版本\n硬…",
+      "authors": [
+        "iintothewind"
+      ],
+      "analysis": {
+        "what": "帖子称Claude Desktop内置设备检查模块umber-finch.bin，Windows离线测试中执行153次系统查询、生成136字段报告，采集时区、机器GUID、TPM公钥与硬件信息。",
+        "why": "桌面端AI客户端的本机采集范围值得逐个核对，贴出的检测脚本可直接自查。",
+        "tag": "安全/隐私"
+      }
+    },
+    {
+      "title": "今年以来，你们都替换了哪些 app？我先来",
+      "url": "https://www.v2ex.com/t/1268246#reply131",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-28T08:51:07+00:00",
+      "points": 0,
+      "score": 0.8139,
+      "summary": "WPS -> craft-anything 里面的三件套 wordcraft/pdfcraft/gridcraft (Rust)\ndatagrip -> DBX （Rust）\nhelium -> egolite\nzed -> winc （Rust）\nraycast -> hapigo -> launchx（这个是去年 12 月开始自己用 AI 做的，要求不高的朋友可以试一试，主打一个想要啥自己加，免费无广）\n1capture -> fotilo (两个都是在 v 站获得的兑换码，都挺好用，目前在用 fotilo, 主要 1capture 给我感觉有时候会卡顿不知道为什么，可能我的 m1 太老了)\n昨天刚把鼠须管换成青简（Rust）\n前两天刷推我才知道原来苹果的密码就能设定 MFA 那种二次验证码，直接从 google authorization 全部迁移了，好处是在 egolite 中使用搭配插件我不用再拿起手机看一眼了\n可以看…",
+      "authors": [
+        "EricYuan1"
+      ],
+      "analysis": {
+        "what": "作者列出今年替换的app：WPS→craft-anything三件套、datagrip→DBX、zed→winc、鼠须管→青简，多为Rust实现；raycast→launchx为自己用AI所做。",
+        "why": "换软件清单反映本地优先、Rust工具和自建小工具在开发者中的接受度，可作为选型参考。",
+        "tag": "工具/选型"
       }
     }
   ]

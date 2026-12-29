@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>每日技术简报 · 2026-12-29</title>
+<meta property="og:title" content="每日技术简报 · 2026-12-29">
+<link rel="canonical" href="https://hahayashi77.github.io/test/d/2026-12-29.html">
+<style>
+:root{
+  --ink:#14181f; --ink-2:#3d4653; --ink-3:#6b7686;
+  --bg:#fbfaf7; --card:#ffffff; --line:#e6e2da;
+  --accent:#0f62fe; --accent-soft:#e8f0ff;
+  --whale:#2b6cb0; --warm:#b45309;
+  --serif:"Iowan Old Style","Charter","Songti SC","Noto Serif CJK SC",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",
+         "Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --mono:"SF Mono","JetBrains Mono",Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ink:#e9eaee; --ink-2:#b6bcc9; --ink-3:#8b94a5;
+    --bg:#0f1216; --card:#161a20; --line:#262b33;
+    --accent:#6ea8ff; --accent-soft:#1b2637; --whale:#7aa7d9; --warm:#e0a458; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px 72px}
+
+/* ── 报头 ── */
+header.top{padding:34px 0 22px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.masthead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.masthead h1{font-family:var(--serif);font-size:30px;margin:0;letter-spacing:-.4px}
+.masthead .date{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums}
+.masthead nav{margin-left:auto;font-size:13px;display:flex;gap:16px}
+.tagline{color:var(--ink-2);font-size:14px;margin-top:6px}
+
+/* ── 导语 ── */
+.lede{font-family:var(--serif);font-size:18.5px;line-height:1.72;color:var(--ink);
+  margin:0 0 26px;padding-left:16px;border-left:3px solid var(--accent)}
+.lede .lbl{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+
+/* ── 板块 ── */
+.section{margin:38px 0 0}
+.section h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:600;margin:0 0 14px;padding-bottom:8px;
+  border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px}
+.section h2 .count{font-variant-numeric:tabular-nums;color:var(--accent);
+  background:var(--accent-soft);border-radius:20px;padding:1px 8px;
+  font-size:11px;letter-spacing:0}
+
+/* ── 条目 ── */
+.item{padding:16px 0 18px;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:0}
+.item-head{display:flex;gap:10px;align-items:baseline}
+.rank{font-family:var(--mono);font-size:12px;color:var(--ink-3);
+  min-width:22px;padding-top:3px;font-variant-numeric:tabular-nums}
+.title{font-size:17px;font-weight:600;line-height:1.45;letter-spacing:-.1px;margin:0}
+.title a{color:var(--ink)}
+.title a:hover{color:var(--accent);text-decoration:none}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--ink-3);
+  margin:6px 0 0 32px;font-variant-numeric:tabular-nums}
+.meta .tag{color:var(--whale);background:var(--accent-soft);border-radius:4px;
+  padding:1px 7px;font-size:11px;font-weight:600;letter-spacing:.02em}
+.body{margin:8px 0 0 32px}
+.what{color:var(--ink-2);font-size:14.5px;margin:0}
+.why{color:var(--ink-2);font-size:13.5px;margin:7px 0 0;padding-left:11px;
+  border-left:2px solid var(--line)}
+.why b{color:var(--warm);font-weight:600;font-size:12px;letter-spacing:.06em}
+.raw{color:var(--ink-3);font-size:13.5px;margin:0}
+.authors{color:var(--ink-3);font-size:12.5px;margin-top:5px}
+
+/* ── 今日判断 / 页脚 ── */
+.takeaway{margin:44px 0 0;padding:20px 22px;background:var(--card);
+  border:1px solid var(--line);border-radius:10px}
+.takeaway .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--warm);font-weight:700}
+.takeaway p{margin:8px 0 0;font-size:15.5px;line-height:1.65}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--ink-3);display:flex;gap:16px;flex-wrap:wrap;
+  font-variant-numeric:tabular-nums}
+footer a{color:var(--ink-3);text-decoration:underline}
+.degraded{background:#fff8e6;border:1px solid #f0d9a8;color:#7a5a12;
+  padding:10px 14px;border-radius:8px;font-size:13px;margin-bottom:24px}
+@media (prefers-color-scheme: dark){.degraded{background:#2a2415;border-color:#4a3d1d;color:#e0bf7a}}
+
+/* ── 归档 ── */
+.arc-list{list-style:none;padding:0;margin:0}
+.arc-list li{display:flex;gap:14px;align-items:baseline;padding:11px 0;
+  border-bottom:1px solid var(--line);font-size:15px}
+.arc-list .d{font-family:var(--mono);font-size:12.5px;color:var(--ink-3);min-width:88px}
+.arc-list .t{color:var(--ink-2);font-size:13.5px;margin-left:auto;text-align:right;
+  max-width:52%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:640px){
+  .masthead h1{font-size:24px}
+  .masthead nav{width:100%;margin-left:0}
+  .body,.meta{margin-left:0}
+  .rank{display:none}
+  .arc-list .t{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="masthead">
+    <h1>每日技术简报</h1>
+    <span class="date">2026 年 12 月 29 日 · 星期二</span>
+    <nav><a href="archive.html">归档</a><a href="feed.xml">RSS</a></nav>
+  </div>
+  <div class="tagline">AI · 开源 · 工程 —— 每天 5 分钟读完</div>
+</header><div class="lede"><span class="lbl">今日概述</span>今日热榜几乎被 Claude 相关争议占满：退出与替代、隐藏设备检查、官方撤回反欺诈测试；同时开源 Agent 工具在补多平台访问与浏览器界面。</div>
+<section class="section"><h2>社区热议<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">01</span>
+    <h3 class="title"><a href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/" target="_blank" rel="noopener">Linux man-pages are no longer maintained due to lack of funding</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/文档</span><span>社区热议</span><span>HN 690 分</span></div>
+  <div class="body"><p class="what">HN 690 分的热门帖子称 Linux man-pages 因缺乏资金已不再维护。原条目未附摘要，未给出维护者、时间线或替代方案的具体信息。</p><p class="why"><b>为什么值得看</b> man-pages 是查 syscall 与 C 库接口行为的常用离线来源，若停止维护，需确认文档滞后范围与替代查证渠道。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">02</span>
+    <h3 class="title"><a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer" target="_blank" rel="noopener">The Mind of a DeepSeek Engineer</a></h3>
+  </div>
+  <div class="meta"><span class="tag">人物/行业</span><span>社区热议</span><span>HN 372 分</span></div>
+  <div class="body"><p class="what">DeepSeek 工程师 Liu Shengyu 在年终文章里谈中美 AI 竞争、人类未来，以及回想起来已像失落黄金时代的夏天；HN 372 分。</p><p class="why"><b>为什么值得看</b> 头部模型团队一线工程师的第一人称叙述，比官方口径更容易看出其对竞争节奏与行业氛围的判断。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">03</span>
+    <h3 class="title"><a href="https://de-claude.net/" target="_blank" rel="noopener">Time to DeClaude</a></h3>
+  </div>
+  <div class="meta"><span class="tag">社区/产品</span><span>社区热议</span><span>HN 1413 分</span></div>
+  <div class="body"><p class="what">HN 1413 分的热帖「Time to DeClaude」指向一个聚合页，内容涉及人们为何离开 Claude：研究限制、封禁与申诉，并提供替代品对比、数据导出与取消订阅指引。</p><p class="why"><b>为什么值得看</b> 分数居今日之首，说明对 Claude 使用限制与封号的关注已从个案转向「如何迁出」，值得对照自身用量与合规边界。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">04</span>
+    <h3 class="title"><a href="https://github.com/LayoutXML/Umber-Finch-check" target="_blank" rel="noopener">Check if Claude Desktop&#x27;s hidden device check ran on your computer</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/工具</span><span>社区热议</span><span>HN 785 分</span></div>
+  <div class="body"><p class="what">GitHub 项目 LayoutXML/Umber-Finch-check 提供检查工具，用于确认 Claude Desktop 的隐藏设备检查是否在你的电脑上运行过、是否被安装；HN 785 分。</p><p class="why"><b>为什么值得看</b> 可作为本地核对安装痕迹的手段，与 Anthropic 的官方声明互为参照，是判断客户端行为边界的直接证据。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">05</span>
+    <h3 class="title"><a href="https://publicdomainreview.org/features/entering-the-public-domain/2027/" target="_blank" rel="noopener">What will enter the public domain in 2027?</a></h3>
+  </div>
+  <div class="meta"><span class="tag">版权/内容</span><span>社区热议</span><span>HN 355 分</span></div>
+  <div class="body"><p class="what">一篇盘点文章介绍每年 1 月 1 日进入公有领域的新一批作品，并列出了 2027 年值得关注的亮点；HN 355 分。</p><p class="why"><b>为什么值得看</b> 公有领域清单直接决定可自由使用的素材范围，做内容、数据集或产品素材的团队可提前核对 2027 年到期作品。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">06</span>
+    <h3 class="title"><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener">Removing a fraud prevention test from Claude</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/隐私</span><span>社区热议</span><span>HN 141 分</span></div>
+  <div class="body"><p class="what">Anthropic 称已从 Claude Desktop 移除一项反欺诈测试，覆盖不到 10% 的 Free/Pro/Max/Ultra 账户，未读取聊天、文档或输入内容，并正删除已收集的信息。</p><p class="why"><b>为什么值得看</b> 官方口径给出了范围、账户类型与数据处置三点事实，可与本地检查工具对照，评估客户端遥测边界。</p></div>
+</article></section>
+<section class="section"><h2>开源趋势<span class="count">6</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">07</span>
+    <h3 class="title"><a href="https://github.com/Panniantong/Agent-Reach" target="_blank" rel="noopener">Panniantong/Agent-Reach</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源/工具</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">开源 CLI 项目 Agent-Reach 让 Agent 读取并搜索 Twitter、Reddit、YouTube、GitHub、B站、小红书等平台，宣称零 API 费用，可装入 Claude Code、Codex、Cursor 等，另有云端版。</p><p class="why"><b>为什么值得看</b> 多平台内容抓取以往要逐家申请 API，若确如描述可省下费用，但需自行核查合规与稳定性风险。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">08</span>
+    <h3 class="title"><a href="https://github.com/agegr/pi-web" target="_blank" rel="noopener">agegr/pi-web</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/开源</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">pi-web 为 pi coding agent 提供本地浏览器 UI，复用 pi 的本地配置与 session 文件，可浏览与恢复对话、运行 agent turn、配置模型与资源、查看项目文件。</p><p class="why"><b>为什么值得看</b> 对已有 pi 配置的用户是零迁移成本的界面层，也说明 coding agent 的竞争点延伸到了会话管理与项目上下文查看。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">09</span>
+    <h3 class="title"><a href="https://github.com/yushui2022/Moltskin-Browser" target="_blank" rel="noopener">yushui2022/Moltskin-Browser</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源工具</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">Moltskin-Browser 是 MIT 开源的 anti-detect 指纹浏览器，基于打过补丁的 Chromium，提供隔离 profile、代理与本地 runtime，面向多账号场景和 Claude、GPT/Codex、MCP 等 agent。</p><p class="why"><b>为什么值得看</b> 给需要多账号隔离与可编程浏览环境的 agent 开发者提供了一个自托管选项，而非只能买商业指纹浏览器。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">10</span>
+    <h3 class="title"><a href="https://github.com/lusor-ai/lusor" target="_blank" rel="noopener">lusor-ai/lusor</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源工具</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">lusor 主打把 agent 带到移动端：云端规模化部署真实 iPhone 与 Android 设备，可由 Claude、ChatGPT、Cursor、Codex 等驱动真实 App，或通过 @lusor/sdk 与 npx 调用。</p><p class="why"><b>为什么值得看</b> 摘要明确区分 simulator 与真实 App，信号是移动端自动化测试与操作开始按云真机服务来卖。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">11</span>
+    <h3 class="title"><a href="https://github.com/NVIDIA/warp" target="_blank" rel="noopener">NVIDIA/warp</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源框架</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">NVIDIA Warp 是 Python 框架，把普通 Python 函数 JIT 编译为可在 CPU 或 GPU 上运行的 kernel，用于 GPU 加速仿真、机器人与机器学习，内置物理仿真、机器人、几何处理等 primitives。</p><p class="why"><b>为什么值得看</b> 仿真与机器人方向不想写 CUDA 的团队可以留意，Python 入口加 JIT 编译是它的核心卖点。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">12</span>
+    <h3 class="title"><a href="https://github.com/opendatalab/MinerU" target="_blank" rel="noopener">opendatalab/MinerU</a></h3>
+  </div>
+  <div class="meta"><span class="tag">开源工具</span><span>开源趋势</span></div>
+  <div class="body"><p class="what">MinerU 把 PDF、Office 等复杂文档转成适配 LLM 的 markdown 或 JSON，支持对扫描件与文档图像做 OCR，摘要中给出了面向 agent 的调用描述。</p><p class="why"><b>为什么值得看</b> 文档解析是 agentic workflow 的入口环节，这类工具决定 RAG 与 agent 拿到的输入质量。</p></div>
+</article></section>
+<section class="section"><h2>中文圈<span class="count">12</span></h2><article class="item">
+  <div class="item-head">
+    <span class="rank">13</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/519889.html" target="_blank" rel="noopener">20%任务吃掉80%Token预算！大模型算账指南来了</a></h3>
+  </div>
+  <div class="meta"><span class="tag">商业/成本</span><span>中文圈</span></div>
+  <div class="body"><p class="what">腾讯云《企业级Token治理实践指南》指出 20% 的任务吃掉 80% 的 Token 预算，并拆解企业 AI 消耗来源，讨论如何按任务算账、兼顾成本与业务效果。</p><p class="why"><b>为什么值得看</b> 提示 Token 用量暴涨不等于业务增长，把成本归因到具体任务是做 AI 预算时的实操动作。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">14</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/519897.html" target="_blank" rel="noopener">MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务</a></h3>
+  </div>
+  <div class="meta"><span class="tag">架构</span><span>中文圈</span></div>
+  <div class="body"><p class="what">MiniMax 公开 AI 管家 Bunny 的底层架构：通过一条可持续数月的主对话，最多同时推进 20 项独立任务；文中对比提到 Claude Code 之父 Boris Cherny 曾同时盯 6 个任务会话。</p><p class="why"><b>为什么值得看</b> 值得看的是长周期主对话加多任务并行的架构思路，这是 agent 管家类产品的核心工程问题。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">15</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/519893.html" target="_blank" rel="noopener">360首次起底“打金”攻击，发布金融行业专项AI安全防护方案</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全</span><span>中文圈</span></div>
+  <div class="body"><p class="what">360 首次起底“打金”攻击并发布金融行业专项 AI 安全防护方案，摘要强调企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。</p><p class="why"><b>为什么值得看</b> 防守方响应窗口被压缩这一点，对做金融安全与应急流程的团队是关键约束条件。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">16</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/519915.html" target="_blank" rel="noopener">openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本</a></h3>
+  </div>
+  <div class="meta"><span class="tag">模型路由</span><span>中文圈</span></div>
+  <div class="body"><p class="what">openJiuwen 的 JiuwenRouter 拿下模型路由双榜第一，在质量不降的前提下实现显著降本，摘要给出的成本节省率最高达 66.5%。</p><p class="why"><b>为什么值得看</b> 若数据属实，模型路由是当下最直接的 AI 降本杠杆，可与 Token 治理一并评估。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">17</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/519877.html" target="_blank" rel="noopener">OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求</a></h3>
+  </div>
+  <div class="meta"><span class="tag">论文/研究</span><span>中文圈</span></div>
+  <div class="body"><p class="what">中文公众号称OpenAI在6天内连发8篇论文，从弱BSD推进到强BSD，宣称完整证明BSD猜想，并称解题范围超出原版要求。</p><p class="why"><b>为什么值得看</b> 千禧年难题级别的宣称需要同行验证，先看论文原文与审稿结论，别急着当定论。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">18</span>
+    <h3 class="title"><a href="https://www.qbitai.com/2026/12/519945.html" target="_blank" rel="noopener">突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答</a></h3>
+  </div>
+  <div class="meta"><span class="tag">商业/合规</span><span>中文圈</span></div>
+  <div class="body"><p class="what">消息称谷歌对Gemini的数学能力设置限制，触及三条红线时直接拒答；条目未披露三条红线的具体内容。</p><p class="why"><b>为什么值得看</b> 若属实，说明大厂在数学这类高敏感能力上主动设限，做数学类产品的要留意可用性边界。</p></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">19</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1268383#reply2" target="_blank" rel="noopener">被 Cloudflare 忽悠了，这套 Agent Ready 的规范到底有几个 Agent 在用？</a></h3>
+  </div>
+  <div class="meta"><span class="tag">Agent/规范</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者照Cloudflare博客给站点配齐llms.txt、OpenAPI等Agent Ready规范，实测AI却去翻GitHub源码、调接口拿数据，没想到去看llms.txt。</p><p class="why"><b>为什么值得看</b> 规范写好了不代表Agent会读，依赖Agent取数据的产品别假设它按你预期的路径发现信息。</p><div class="authors">FlashEcho</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">20</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1268416#reply1" target="_blank" rel="noopener">Codex CLI + Ego Browser 有这么搭配干活的吗？</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/工作流</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者用Codex CLI搭配Ego Browser（ego-lite）做前端开发、页面调试和自动化测试，体验尚可，但需频繁人工确认流程才继续。</p><p class="why"><b>为什么值得看</b> 缺的是编码—调试—修复—验证的完整闭环，有成熟方案的人值得给出对照。</p><div class="authors">987061290</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">21</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1268364#reply35" target="_blank" rel="noopener">AI 时代工程质量问题？</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工程/观点</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者春节后基本不手写代码，举前司实习生用AI做demo跑不通就请假跑路、现司2小时出demo老板讲技术无用论为例，质疑工程质量要求。</p><p class="why"><b>为什么值得看</b> AI拉低出demo的门槛后，测试环境可用性和质量责任由谁承担，是团队要回答的问题。</p><div class="authors">sinnosong1</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">22</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1268396#reply4" target="_blank" rel="noopener">OpenAI 明天 12 月 30 号再来一次重置</a></h3>
+  </div>
+  <div class="meta"><span class="tag">商业/传闻</span><span>中文圈</span></div>
+  <div class="body"><p class="what">帖子称OpenAI在12月30日再来一次重置，原帖仅一句确认式提问，未说明重置对象和范围。</p><p class="why"><b>为什么值得看</b> 缺少官方口径与细节，涉及额度、配额的使用安排先别当真，等官方公告再动手。</p><div class="authors">naixiangapp</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">23</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1268337#reply38" target="_blank" rel="noopener">A/ 在其 claude desktop 中植入过木马模块: umber-finch.bin</a></h3>
+  </div>
+  <div class="meta"><span class="tag">安全/隐私</span><span>中文圈</span></div>
+  <div class="body"><p class="what">帖子称Claude Desktop内置设备检查模块umber-finch.bin，Windows离线测试中执行153次系统查询、生成136字段报告，采集时区、机器GUID、TPM公钥与硬件信息。</p><p class="why"><b>为什么值得看</b> 桌面端AI客户端的本机采集范围值得逐个核对，贴出的检测脚本可直接自查。</p><div class="authors">iintothewind</div></div>
+</article>
+<article class="item">
+  <div class="item-head">
+    <span class="rank">24</span>
+    <h3 class="title"><a href="https://www.v2ex.com/t/1268246#reply131" target="_blank" rel="noopener">今年以来，你们都替换了哪些 app？我先来</a></h3>
+  </div>
+  <div class="meta"><span class="tag">工具/选型</span><span>中文圈</span></div>
+  <div class="body"><p class="what">作者列出今年替换的app：WPS→craft-anything三件套、datagrip→DBX、zed→winc、鼠须管→青简，多为Rust实现；raycast→launchx为自己用AI所做。</p><p class="why"><b>为什么值得看</b> 换软件清单反映本地优先、Rust工具和自建小工具在开发者中的接受度，可作为选型参考。</p><div class="authors">EricYuan1</div></div>
+</article></section>
+<div class="takeaway"><div class="lbl">今日判断</div><p>Claude Desktop 的隐藏设备检查与 Anthropic 的撤回声明，是今天最该交叉核对的一条线。</p></div><footer><span>24 条 · 来自 7 个信源</span><span>3 次模型调用</span><span>$0.0044</span><span>生成于 2026-12-29 12:37</span><span><a href="index.html">最新一期</a></span></footer>
+</div>
+</body>
+</html>

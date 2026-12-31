@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30 11:29",
-  "lede": "今天注意力集中在安全：glibc 修掉一个潜伏 26 年、可无密码拿到 root 的 su 漏洞，另有测试环境被未授权外泄的披露；开源侧则是一批让 agent 读取社交平台数据的工具。",
-  "takeaway": "同一个 glibc 漏洞说明：命令行工具对用户输入字符集的信任，可能就是本地提权面。",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31 11:40",
+  "lede": "Ladybird 补齐 Windows 平台；开源侧给 Agent 接入社交平台与微信的项目密集出现；LLM 原理与 RSS 的讨论同时走热。",
+  "takeaway": "给 Agent 接入社交数据的开源工具已成趋势，但平台条款与账号风险暂无说明。",
   "degraded": false,
   "usage": {
     "requests": 3,
     "failures": 0,
-    "prompt_tokens": 3427,
-    "completion_tokens": 5707,
+    "prompt_tokens": 3444,
+    "completion_tokens": 6352,
     "cache_hit_tokens": 0,
-    "cost_usd": 0.003938,
+    "cost_usd": 0.004328,
     "peak": false
   },
   "sources": [
     {
       "source": "hn",
       "category": "社区热议",
-      "got": 16,
+      "got": 15,
       "error": null
     },
     {
@@ -59,99 +59,99 @@
   ],
   "items": [
     {
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-29T20:50:58+00:00",
-      "points": 351,
-      "score": 4.0853,
-      "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second”",
+      "published": "2026-12-30T16:50:14+00:00",
+      "points": 977,
+      "score": 4.1406,
+      "summary": "Alpha builds of Ladybird are now available for Windows, alongside macOS and Linux.",
       "authors": [],
       "analysis": {
-        "what": "HN 用户征集“短而信息密度高”的书，举例《The Machinery of Life》以约 150 页加大量图示讲清蛋白质合成与细胞机制，求非教科书类的同类读物。",
-        "why": "351 分说明大家仍在找高“eurekas per second”的学习材料，可作为自学书单入口。",
-        "tag": "学习资源"
+        "what": "Ladybird 浏览器发布 Windows 平台的 Alpha 构建，此前已支持 macOS 与 Linux；该消息在 HN 获得 977 分。",
+        "why": "Windows 用户此前只能看别人试用，现在可以亲自参与这个独立浏览器引擎的早期测试并反馈问题。",
+        "tag": "浏览器/开源"
       }
     },
     {
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-29T23:33:38+00:00",
-      "points": 166,
-      "score": 3.3791,
-      "summary": "Image: Shutterstock.com.\nKrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we’ve learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026.",
+      "published": "2026-12-30T16:38:29+00:00",
+      "points": 807,
+      "score": 4.0655,
+      "summary": "How would you write a program that completes “The capital of France is”? Try sampling one token at a time.",
       "authors": [],
       "analysis": {
-        "what": "KrebsOnSecurity 庆祝上线 17 周年，文章称过去一年在安全领域反复被考验，发稿量比以往少很多，但 2026 年访问量创下纪录。",
-        "why": "单人多产的安全博客仍是重要信息源，发稿量与流量的反差值得留意。",
-        "tag": "安全媒体"
+        "what": "一篇可视化、直觉导向的 LLM 原理指南：从“法国的首都是”这句补全开始，讲解逐 token 采样如何生成文本。",
+        "why": "适合拿来给团队做入门材料：作者不推导公式，直接展示 one token at a time 的生成机制。",
+        "tag": "科普/LLM"
       }
     },
     {
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-29T20:01:30+00:00",
-      "points": 820,
-      "score": 3.3229,
-      "summary": "Any user on most Linux systems could pick the character set su uses for errors. It led to root (CVE-2026-136270). glibc fixed it on December 8, 2026.",
+      "published": "2026-12-30T16:34:35+00:00",
+      "points": 435,
+      "score": 3.7148,
+      "summary": "LOG IN, TURN ON, FREAK OUT. Contribute to xraymemory/shrooms.md development by creating an account on GitHub.",
       "authors": [],
       "analysis": {
-        "what": "披露一个潜伏 26 年的 glibc 漏洞（CVE-2026-136270）：多数 Linux 上任意用户可控制 su 报错所用字符集，从而无密码拿到 root；glibc 已于 12 月 8 日修复。",
-        "why": "影响面覆盖几乎所有 Linux 发行版，应核对补丁版本；也提醒提权面常在报错路径上。",
-        "tag": "安全漏洞"
+        "what": "GitHub 仓库 xraymemory/shrooms.md，自称是给 agent 的“娱乐性药物”，口号为 LOG IN, TURN ON, FREAK OUT。",
+        "why": "获得 435 分说明“给 Agent 加状态”这类玩法有热度，但摘要里没有给出任何具体实现方式。",
+        "tag": "趣味/Agent"
       }
     },
     {
-      "title": "Why is everyone making the same game?",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-29T22:09:08+00:00",
-      "points": 359,
-      "score": 3.2138,
-      "summary": "On the Déjà vu every time I open a social media feed",
+      "published": "2026-12-31T01:14:32+00:00",
+      "points": 159,
+      "score": 3.1297,
+      "summary": "",
       "authors": [],
       "analysis": {
-        "what": "一篇讨论“为什么大家都在做同一个游戏”的文章，从每次打开社交媒体信息流都看到同样的东西说起。",
-        "why": "359 分说明这种同质化感受相当普遍，对做产品与内容的人是观察信号。",
-        "tag": "行业观察"
+        "what": "一条没有摘要的 HN 讨论，标题指控 Anthropic 用一个名为 Glistening Summit 的组件替换了先前的 Umber Finch spyware。",
+        "why": "这是针对 Anthropic 遥测行为的指控，摘要中没有该讨论的具体证据，需读原文再判断。",
+        "tag": "安全/争议"
       }
     },
     {
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "title": "RSS is the modern web at a more sensible pace",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-29T14:16:35+00:00",
-      "points": 1566,
-      "score": 3.1271,
-      "summary": "Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.",
+      "published": "2026-12-30T20:12:23+00:00",
+      "points": 349,
+      "score": 3.0993,
+      "summary": "I’m coming around to the idea that all social networks are bad. I think this is partly due to the sheer vastness of them. I don’t think human beings are really designed for a town square the size of the entire human race.",
       "authors": [],
       "analysis": {
-        "what": "公告称安全团队发现一台独立测试环境被未授权地对外访问与数据外带，并称“这是我们目前所知”，细节有限；该帖在 HN 获 1566 分。",
-        "why": "测试环境常被排除在防护之外，是最该检查的地方；完整上下文仍需看原文。",
-        "tag": "安全事件"
+        "what": "作者认为社交网络都糟糕，部分原因是规模过大：人类并不适合一个覆盖全人类的 town square，而 RSS 的节奏更合理。",
+        "why": "对开发者的启发是：信息获取可以回到自己控制节奏的订阅流，不依赖平台推荐。",
+        "tag": "观点/协议"
       }
     },
     {
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-29T16:56:17+00:00",
-      "points": 615,
-      "score": 3.086,
-      "summary": "Live maps of electricity in Europe, one per country.",
+      "published": "2026-12-30T17:21:28+00:00",
+      "points": 345,
+      "score": 2.954,
+      "summary": "",
       "authors": [],
       "analysis": {
-        "what": "名为 Europe's Electricity, Live 的网站，用实时地图呈现欧洲各国电力数据，一国一图。",
-        "why": "对能源、电价与跨区调度相关的数据工作，是现成的公开数据源与可视化参考。",
-        "tag": "数据可视化"
+        "what": "一篇题为 Down the USB-C rabbit hole 的文章，在 HN 获得 345 分，本批未提供正文摘要。",
+        "why": "接口标准仍能引发高热度讨论，说明 USB-C 的复杂性对硬件与终端开发者是长期关注的问题。",
+        "tag": "硬件/科普"
       }
     },
     {
@@ -165,9 +165,9 @@
       "summary": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.\n👁️ Agent Reach\n让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题\n免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent\n用 ChatGPT、Claude App 等网页/手机端？也可以直接用 云端版 （免安装）\n免费本地安装 · 云端版\n简体中文 English 日本語 한국어 Español Português (Brasil) العربية\n💬 有问题、想要新平台、或者想看看别人怎么用？",
       "authors": [],
       "analysis": {
-        "what": "开源项目 Agent-Reach：一个 CLI 让 agent 读取和搜索 Twitter、Reddit、YouTube、GitHub、B站、小红书内容，宣称零 API 费用，可本地装进多家 Agent。",
-        "why": "抓取式数据接入能省 API 成本，但需自行评估平台条款与长期稳定性风险。",
-        "tag": "开源工具"
+        "what": "开源项目 Agent Reach 提供单一 CLI，让 AI agent 读取并搜索 Twitter、Reddit、YouTube、GitHub、B站与小红书，主打零 API 费用。",
+        "why": "它支持一键装进 Claude Code、Codex、Cursor 等常用 Agent，另有云端版，使多平台数据接入成本明显降低。",
+        "tag": "开源/工具"
       }
     },
     {
@@ -181,196 +181,211 @@
       "summary": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端\nAgent WeChat\nEnglish | 简体中文\nOpen source WeChat client alternative for desktop, AI agents, and automation.\n开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。",
       "authors": [],
       "analysis": {
-        "what": "开源微信客户端替代品 agent-wechat，提供桌面端、CLI、HTTP API 与 OpenClaw AI 智能体接入，声称无需运行官方微信。",
-        "why": "把 IM 接入 agent 自动化的实践样本，但非官方客户端在账号安全与合规上有风险。",
-        "tag": "开源工具"
+        "what": "开源项目 agent-wechat 提供替代官方微信的客户端，覆盖桌面端、CLI、HTTP API 与 OpenClaw 智能体，无需运行官方微信。",
+        "why": "它为微信自动化和 Agent 工作流提供了新路径，但摘要未提及协议来源、合规性与账号风险。",
+        "tag": "开源/自动化"
       }
     },
     {
-      "title": "lusor-ai/lusor",
-      "url": "https://github.com/lusor-ai/lusor",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
       "category": "开源趋势",
       "source": "github-trending",
       "published": null,
       "points": 0,
-      "score": 1.9808,
-      "summary": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.\nWatch the product video\nDeutsch | English | Español | Français | 日本語 | 한국어 | Português | Русский | 中文\nDrive real iPhone and Android apps from Claude, ChatGPT, Cursor, Codex, Grok, Hermes, or Pi, or from code with @lusor/sdk and npx lusor-ai . Simulators test the apps you build. Lusor runs the real apps people actually live in.",
+      "score": 1.7776,
+      "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\nAgent Sprite Forge\nLanguages: English | 繁體中文 | 简体中文 | 日本語 | 한국어 | Français | Tiếng Việt\nAgent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser.\nFor Claude Code, Codex, Grok and Antigravity.",
       "authors": [],
       "analysis": {
-        "what": "Lusor 是一个开源项目，可让 Claude、ChatGPT、Cursor、Codex 等驱动云端真实 iPhone 和 Android 设备上的应用，提供 SDK 和 npx 命令行入口；它定位于模拟器测不到的真实应用场景。",
-        "why": "让 coding agent 直接操作真实移动设备，可用于移动端自动化测试，但需要额外考虑设备规模与账号风险。",
-        "tag": "开源/移动Agent"
+        "what": "开源项目 Agent Sprite Forge 提供一组 agent skills，把需求转成 2D 游戏美术，覆盖角色、动作、地图，乃至可直接在浏览器里玩的完整游戏，文档含简繁中文等七种语言。",
+        "why": "可直接配合 Claude Code、Codex、Grok、Antigravity 使用，让美术资产生成进入现有 agent 工作流。",
+        "tag": "开源/agent"
       }
     },
     {
-      "title": "yushui2022/Moltskin-Browser",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
       "category": "开源趋势",
       "source": "github-trending",
       "published": null,
       "points": 0,
-      "score": 1.9808,
-      "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).\nOpen-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents\nEnglish · 简体中文 · Français\nWebsite · Tutorials · Features · Downloads · AI & MCP · Docs · Discord · Community\nMoltskin is a local-first, MIT open-source anti-detect fingerprint b…",
+      "score": 1.6252,
+      "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.\nInstall · Website · Guide · Benchmark · Releases\nRender Anything makes videos, ads, motion graphics and games on your own computer. Your AI agent does the editing, and you say what to change.",
       "authors": [],
       "analysis": {
-        "what": "Moltskin-Browser 是基于补丁版 Chromium 的开源反检测指纹浏览器，提供隔离 profile、代理和本地运行时，面向多账号运营以及 Claude、GPT、MCP 等 agent。",
-        "why": "把指纹隔离和代理能力做成 agent 可调用的本地运行时，但同时会带来滥用和合规边界问题。",
-        "tag": "开源/浏览器"
+        "what": "raea（Render Anything Engine）让用户用自然语言指挥 AI 在本机生成视频、广告、动态图形、3D 与游戏，技术栈为 TypeScript、Solid 与 Three.js，使用本机 GPU 渲染，支持 macOS、Linux、Windows。",
+        "why": "渲染留在本地而不是云端，且以 TypeScript 为主，对前端和图形开发者接入成本较低。",
+        "tag": "开源/渲染"
       }
     },
     {
-      "title": "NVIDIA/warp",
-      "url": "https://github.com/NVIDIA/warp",
-      "category": "开源趋势",
-      "source": "github-trending",
-      "published": null,
-      "points": 0,
-      "score": 1.5967,
-      "summary": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.\nNVIDIA Warp\nDocumentation | Changelog\nWarp is a Python framework for GPU-accelerated simulation, robotics, and machine learning. Warp takes regular Python functions and JIT compiles them to efficient kernel code that can run on the CPU or GPU.\nWarp comes with a rich set of primitives for physics simulation, robotics, geometry processin…",
-      "authors": [],
-      "analysis": {
-        "what": "NVIDIA Warp 是一个 Python 框架，将普通 Python 函数 JIT 编译成可运行在 CPU 或 GPU 上的 kernel，并提供物理仿真、机器人、几何处理等原语。",
-        "why": "适合需要 GPU 加速仿真或机器人计算的开发者，用 Python 写 kernel 可降低 CUDA 门槛。",
-        "tag": "开源/GPU仿真"
-      }
-    },
-    {
-      "title": "opendatalab/MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
       "category": "开源趋势",
       "source": "github-trending",
       "published": null,
       "points": 0,
       "score": 1.5745,
-      "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.\nname: mineru description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON.",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.\nSkills For Real Engineers\nMy agent skills that I use every day to do real engineering - not vibe coding.\nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process.",
       "authors": [],
       "analysis": {
-        "what": "MinerU 将 PDF、Office 等复杂文档转成适合 LLM 的 Markdown 或 JSON，支持扫描件与图片 OCR；其 name/description 字段写明，供 agent 优先调用来解析文档。",
-        "why": "文档解析是 agentic workflow 的常见瓶颈，这条同时示范了给 agent 写工具描述的方式。",
-        "tag": "开源/文档解析"
+        "what": "作者公开自己 .agents 目录里日常工程用的 agent skills，强调是真实工程用途，而非 vibe coding；文中提到 GSD、BMAD、Spec-Kit 等方案试图通过接管流程来帮忙。",
+        "why": "在大量“一句话生成”项目之外，这是少见的以真实工程协作流程为中心的 skills 集合。",
+        "tag": "开源/工程"
       }
     },
     {
-      "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
-      "url": "https://arxiv.org/abs/2612.46389v1",
-      "category": "论文速递",
-      "source": "arxiv",
-      "published": "2026-12-29T11:05:28+00:00",
+      "title": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
       "points": 0,
-      "score": 2.2409,
-      "summary": "Detect-then-remove defenses protect language model agents from indirect prompt injection by stripping suspicious spans from untrusted tool outputs. These spans can also contain facts essential to the task. We show how this overlap turns sanitization into an attacker-controlled deletion primitive. An adaptive attacker places a mild trigger near a value they cannot modify directly.",
-      "authors": [
-        "Weixian Deng",
-        "Zhiwei Xu",
-        "Xiaolin Peng",
-        "Tian Qiu"
-      ],
+      "score": 1.5745,
+      "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.\nImpeccable\nThe bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with critique and audit .\nFrom your project root\nnpx impeccable install\nIt installs the skills for your c…",
+      "authors": [],
       "analysis": {
-        "what": "论文指出：先检测再删除的防御会剥除不可信工具输出中的可疑片段，而这些片段可能包含任务必需的事实；攻击者在无法直接修改的值附近放置温和触发点，就能让消毒器充当删除原语。",
-        "why": "提醒 cleansing 类防御会产生可用性损失，攻击者可利用它精确删除信息，因此需要评估残余风险。",
-        "tag": "论文/安全"
+        "what": "Impeccable 为 coding agent 提供一套设计词汇表：用 polish、bolder 调整效果，用 critique、audit 做评审，目的是在交付前拦截“AI slop”；安装方式为 npx impeccable install。",
+        "why": "把审美与评审变成可触发的指令，比反复描述“再好看一点”更可执行。",
+        "tag": "工具/设计"
       }
     },
     {
-      "title": "MCP-TRIDENT: Finding MCP Server Vulnerabilities through Repository-Adaptive Query Synthesis",
-      "url": "https://arxiv.org/abs/2612.46434v1",
+      "title": "Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions",
+      "url": "https://arxiv.org/abs/2612.48287v1",
       "category": "论文速递",
       "source": "arxiv",
-      "published": "2026-12-29T11:37:21+00:00",
+      "published": "2026-12-30T11:41:01+00:00",
       "points": 0,
-      "score": 1.9195,
-      "summary": "Model Context Protocol (MCP) connects AI agents to external systems, but vulnerabilities in otherwise trusted server code can expose sensitive operations to untrusted inputs. Detecting such flaws is challenging because inputs arrive through multiple MCP capabilities and server interfaces, while their paths to sensitive operations depend on each repository's implementation.",
+      "score": 2.1149,
+      "summary": "As large language models (LLMs) based agents increasingly serve as interfaces for retrieving and reasoning over multimodal information, structured video descriptions offer an efficient textual representation of video content. Existing approaches to dense video captioning primarily rely on supervised fine-tuning (SFT) with curated instruction-response data, which is costly to scale and can limit generalization by opti…",
       "authors": [
-        "Shiwu Zhao",
-        "Yeting Li",
-        "Xingchen Chen",
-        "Ze Jin"
+        "Awais Rauf",
+        "Ahmed Hasssan",
+        "Gabriel Weisz",
+        "Gregory Slabaugh"
       ],
       "analysis": {
-        "what": "论文提出 MCP-TRIDENT，针对 MCP 服务器：输入经多种 MCP 能力与接口进入，到敏感操作的路径依赖各仓库的实现，因此用仓库自适应的查询合成来发现漏洞。",
-        "why": "MCP 正成为 agent 连接外部系统的标准接口，该方法值得做 MCP server 安全审计的团队参考。",
-        "tag": "论文/MCP安全"
+        "what": "论文提出段级奖励优化方法，用于时序定位且描述细粒度的视频描述任务；作者指出，现有 dense video captioning 方法主要依赖精心构造指令-响应对做 SFT，成本高且泛化受限。",
+        "why": "视频描述作为多模态检索与推理的文本表示，若 reward 能下探到片段级别，数据成本有望下降。",
+        "tag": "论文/视频"
       }
     },
     {
-      "title": "From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy",
-      "url": "https://arxiv.org/abs/2612.46433v1",
+      "title": "What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
+      "url": "https://arxiv.org/abs/2612.48281v1",
       "category": "论文速递",
       "source": "arxiv",
-      "published": "2026-12-29T11:36:07+00:00",
+      "published": "2026-12-30T11:38:29+00:00",
       "points": 0,
-      "score": 1.8329,
-      "summary": "Large language models (LLMs) exhibit sycophancy, prioritizing agreement with users over accurate or critical engagement. While prior work has identified diverse sycophancy subtypes and shown that user reception varies, how users differentially evaluate distinct subtypes and what factors shape their divergent judgments remain understudied.",
+      "score": 2.1133,
+      "summary": "When policies conflict, agents can perform worse with successful peer demonstrations than with no memory. A peer can show an agent what to check and then take an action the agent's policy forbids. We present FLEET, a training-free method that selects which steps to share and when a failure warrants a rule.",
       "authors": [
-        "Yuchen Wu",
-        "Yumeng Wang",
-        "Yi Evie Zhang",
-        "Ge Wang"
+        "Ruiyi Yang",
+        "Du Yin",
+        "Zechen Li",
+        "Lihuan Li"
       ],
       "analysis": {
-        "what": "论文聚焦情境化 LLM 迎合行为：模型倾向于同意用户，而非给出准确或批判性回应；已有工作识别了多种迎合子类型，但用户如何区别评价这些子类型、哪些因素影响判断仍缺少研究。",
-        "why": "对设计 agent 交互的人有用，迎合并非单一问题，不同子类型需要不同的界面与提示策略。",
-        "tag": "论文/人机交互"
+        "what": "论文观察到，当策略冲突时，成功的同伴示范可能让 agent 表现不如完全无记忆；FLEET 是免训练方法，用于挑选共享哪些步骤，以及判断某次失败是否值得固化为规则。",
+        "why": "多智能体共享经验需要选择性设计，直接照搬成功轨迹会引入冲突行为。",
+        "tag": "论文/多智能体"
       }
     },
     {
-      "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
-      "url": "https://arxiv.org/abs/2612.46406v1",
+      "title": "Survivors: Coalitions, Brokers, and Double Agents in LLM Gameplay",
+      "url": "https://arxiv.org/abs/2612.48259v1",
       "category": "论文速递",
       "source": "arxiv",
-      "published": "2026-12-29T11:16:52+00:00",
+      "published": "2026-12-30T11:22:30+00:00",
       "points": 0,
-      "score": 1.8219,
-      "summary": "Enterprise risk agents face correlated outages when nominally redundant suppliers share an unobserved upstream component. Most multi-period benchmarks summarize trajectories with a single terminal score and evaluate tool-calling large language models (LLMs) separately from single-pass System-1 decision models.",
+      "score": 2.1027,
+      "summary": "Language-model agents increasingly interact with one another, yet studies of multi-agent games assign roles or shared goals, leaving open which social structures agents build when coordination pays but is not required. We study 100 ten-player elimination games modeled on Survivor with Qwen3.5-27B (4-bit), in 50 matched pairs with extended reasoning disabled and enabled.",
       "authors": [
-        "Zidan Zhu"
+        "Niranjan Chebrolu",
+        "Kokil Jaidka"
       ],
       "analysis": {
-        "what": "论文给出 SPOF-Bench：当名义冗余的供应商共享未观测的上游组件时，企业风险 agent 会遭遇相关故障；现有基准用单一终局分数概括多期轨迹，并把调用工具的 LLM 与单次 System-1 决策模型分开评估，该文在匹配预算下做比较。",
-        "why": "提示 agent 做供应链与风险管理评估时，要看过程而非只看终局分数，并把成本预算对齐。",
-        "tag": "论文/风险评估"
+        "what": "论文研究语言模型 agent 自发形成的社交结构：让 Qwen3.5-27B（4-bit）参加 100 局十人淘汰制 Survivor 式游戏，按 50 对匹配并分别在关闭与开启 extended reasoning 下运行，考察联盟、网络中间人与双重身份。",
+        "why": "在协调有利但不强制的设定下观察 agent 结盟行为，比固定角色更能暴露其策略倾向。",
+        "tag": "论文/博弈"
       }
     },
     {
-      "title": "Continual Self-Improvement for Personal Agents",
-      "url": "https://arxiv.org/abs/2612.46397v1",
+      "title": "Automating Planning Research with AI Agents",
+      "url": "https://arxiv.org/abs/2612.48240v1",
       "category": "论文速递",
       "source": "arxiv",
-      "published": "2026-12-29T11:12:43+00:00",
+      "published": "2026-12-30T11:13:05+00:00",
       "points": 0,
-      "score": 1.7627,
-      "summary": "Reinforcement learning with verifiable rewards (RLVR) has unlocked strong reasoning and tool-use capabilities in large language models, yet bringing recursive self-improvement (RSI) to personal agents remains constrained by the cost of authoring user-specific tasks and verifiers without eroding general competence.",
+      "score": 2.0965,
+      "summary": "Automated planners rely on decades of algorithmic research and engineering. So far, large language models (LLMs) have helped planning mostly by generating plans directly or writing single components inside existing planners. In this paper, we show that off-the-shelf AI agents can automate much of the research and engineering cycle, building and verifying complete planners from scratch.",
       "authors": [
-        "Junming Liu",
-        "Zhicheng Zhang",
-        "Gongsheng Li",
-        "Yuze Zhao"
+        "Augusto B. Corrêa",
+        "André G. Pereira",
+        "Jendrik Seipp"
       ],
       "analysis": {
-        "what": "论文讨论把带可验证奖励的强化学习（RLVR）用于个人Agent的递归自我改进（RSI），指出难点在于为每个用户编写专属任务与verifier成本高，且要避免侵蚀通用能力。",
-        "why": "若想做能持续自我提升的Agent产品，任务与验证器怎么构造就是首要瓶颈。",
-        "tag": "论文/Agent"
+        "what": "论文指出，此前 LLM 在自动规划领域多用于直接生成计划，或为现有 planner 编写单个组件；本文展示现成 AI agent 能自动化大部分研究与工程流程，从零构建并验证完整 planner。",
+        "why": "这类工作对已有 planner 工程范式的冲击值得关注，因为它验证整套研究与工程流程，没有只生成一个计划。",
+        "tag": "论文/规划"
       }
     },
     {
-      "title": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel",
-      "url": "https://arxiv.org/abs/2612.46393v1",
+      "title": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
+      "url": "https://arxiv.org/abs/2612.48312v1",
       "category": "论文速递",
       "source": "arxiv",
-      "published": "2026-12-29T11:09:12+00:00",
+      "published": "2026-12-30T12:00:15+00:00",
       "points": 0,
-      "score": 1.7607,
-      "summary": "Scaling artificial intelligence requires increasingly capable and energy-efficient chips. Rising hardware complexity, full-flow verification demands, and costly, irreversible tape-outs at advanced nodes strain engineering capacity. These pressures motivate a shift from AI-assisted electronic design automation (EDA) toward recursive self-improvement (RSI), in which design agents can modify the mechanisms that govern h…",
+      "score": 1.9839,
+      "summary": "3D simulation environments are essential infrastructure for embodied AI, where rapid iteration demands generating environments at scale. Yet expanding coverage across diverse inputs, multi-room layouts, and long-tail domains often breaks prompt fidelity, functional organization, or task feasibility.",
       "authors": [
-        "Biao Shi",
-        "Zhongxin Huang",
-        "Xing Zhang",
-        "Ke Sun"
+        "Rongkang Chen",
+        "Yuchen Kang",
+        "Lei Yi"
       ],
       "analysis": {
-        "what": "论文主张芯片设计从AI辅助EDA走向递归自我改进（RSI）：由设计Agent修改支配设计流程自身的机制，以缓解复杂度、全流程验证需求与先进节点流片成本（摘要末尾截断）。",
-        "why": "EDA有验证、时序、功耗这类明确反馈信号，是RSI较容易闭环的场景，也连着算力与芯片的相互驱动。",
-        "tag": "论文/芯片EDA"
+        "what": "论文提出 AVeG，用 agent 式流程生成可验证、任务感知的 3D 仿真环境，针对覆盖多样输入、多房间布局与长尾领域时 prompt 保真度、功能组织与任务可行性被破坏的问题。",
+        "why": "具身智能训练依赖环境规模化生成，环境保真度与任务可行性是卡住迭代的瓶颈。",
+        "tag": "论文/具身智能"
+      }
+    },
+    {
+      "title": "Teaching Video Agents When and Where to Look with Counterfactual Information Gain",
+      "url": "https://arxiv.org/abs/2612.48290v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-30T11:44:56+00:00",
+      "points": 0,
+      "score": 1.86,
+      "summary": "Video agents that actively retrieve fine-grained visual evidence during reasoning have shown strong potential for long video understanding. However, frame retrieval can incur high context token costs, and irrelevant retrieval can introduce noise that reduces model performance.",
+      "authors": [
+        "Yijie Ding",
+        "Yuxiao Qu",
+        "Gunjan Dhanuka",
+        "Yonatan Bisk"
+      ],
+      "analysis": {
+        "what": "论文用 counterfactual information gain 教视频 agent 何时、何处检索视觉证据，针对帧检索消耗大量 context token、无关检索引入噪声降低性能的问题。",
+        "why": "长视频理解中检索策略直接决定 token 成本与准确率，思路可迁移到取帧式 RAG。",
+        "tag": "论文/视频理解"
+      }
+    },
+    {
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-30T12:44:22+00:00",
+      "points": 0,
+      "score": 1.5102,
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.\n— Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment\nTags: ai-ethics , gemini , google , g…",
+      "authors": [],
+      "analysis": {
+        "what": "Helen Toner 评论 Google「测试环境未经授权外泄」公告：若权重没被偷应立即说清；当前措辞像已被拿走，若属实则为首个头部 AI 公司案例。",
+        "why": "模型权重外泄的披露口径不应含糊，安全与合规团队值得对照自查响应流程。",
+        "tag": "安全/治理"
       }
     },
     {
@@ -380,13 +395,13 @@
       "source": "simonwillison",
       "published": "2026-12-30T01:28:11+00:00",
       "points": 0,
-      "score": 2.0977,
+      "score": 1.2743,
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had.\nTags: generative-ai , openai , 3d-printing , ai , llms",
       "authors": [],
       "analysis": {
-        "what": "有人用OpenAI的Skydive语音控制Mac上的Bambu Studio，口述一个简单3D物体，由模型生成后直接发送到打印机，称这是最像钢铁侠Jarvis的体验。",
-        "why": "语音到建模再到打印的链路已能串起来，说明Agent式交互在具体工作流中开始可用。",
-        "tag": "工具/3D打印"
+        "what": "作者用 OpenAI 的 Skydive 语音控制 Mac 上的 Bambu Studio，口述一个简单 3D 物体，它完成建模并发送到打印机。",
+        "why": "语音 agent 打通建模到打印，是工具调用链路的一个端到端体验样本。",
+        "tag": "工具/语音交互"
       }
     },
     {
@@ -396,79 +411,65 @@
       "source": "simonwillison",
       "published": "2026-12-29T20:24:35+00:00",
       "points": 0,
-      "score": 1.8796,
+      "score": 1.0726,
       "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.\nProject goals\nBig feature launches\nAlex Garcia's video contributions\nRecording and editing the videos\nUsing coding agents to…",
       "authors": [],
       "analysis": {
-        "what": "作者回顾Datasette的12月视频倒数日历：12月1日至25日每天一支短片，介绍2026年新增功能，22支由本人录制、3支由Alex Garcia制作。",
-        "why": "把功能更新拆成日更短视频是可复用的发布方法；文中也提到用coding agent参与制作。",
-        "tag": "工具/文档"
+        "what": "作者回顾 12 月 1 日至 25 日的 Datasette 视频 advent calendar：每日一条短视频讲 2026 年新增功能，他录 22 条、Alex Garcia 录 3 条，并复盘目标、发布与录制剪辑。",
+        "why": "小团队做功能宣发可复用的模板：短周期日更，并让 coding agent 参与制作。",
+        "tag": "开源/项目复盘"
       }
     },
     {
-      "title": "Quoting Amos Wenger",
-      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-      "category": "行业动态",
-      "source": "simonwillison",
-      "published": "2026-12-30T01:19:23+00:00",
-      "points": 0,
-      "score": 1.3082,
-      "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.\nFor me, it feels like I’ve graduated to a new level of agency.\nI never wanted to be a software engineer, or an artisanal coder.\nAs a kid?",
-      "authors": [],
-      "analysis": {
-        "what": "Amos Wenger说二十多岁时确实享受手写代码，也享受争论0起始还是1起始索引；现在他觉得自己升到了新的能动性层次，并称从不想当软件工程师或手工艺式程序员。",
-        "why": "编码Agent普及后，手写代码正从职业身份变成一种可选偏好，这条代表了不少资深开发者的心态转变。",
-        "tag": "观点/编码Agent"
-      }
-    },
-    {
-      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
-      "url": "https://www.qbitai.com/2026/12/520025.html",
+      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+      "url": "https://www.qbitai.com/2026/12/520088.html",
       "category": "中文圈",
       "source": "qbitai",
-      "published": "2026-12-29T06:47:36+00:00",
+      "published": "2026-12-30T06:13:28+00:00",
       "points": 0,
-      "score": 1.3785,
-      "summary": "国产算力快速适配",
+      "score": 1.1861,
+      "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
       "authors": [],
       "analysis": {
-        "what": "Sand.ai开源视频生成模型MAGI-2，放出全套代码与权重，并强调对国产算力的快速适配；摘要未给出模型规模与评测数据。",
-        "why": "视频模型开源权重并适配国产卡，对想自部署或做推理优化的团队是可评估的选项。",
-        "tag": "开源/视频模型"
+        "what": "B站「AI无限竞技场」12 月 30 日发布 2026 AI 测评趋势观察并同步升级模型测评榜单，其中 00 后创作者占比超五成，生活兴趣类测评更受青睐。",
+        "why": "中文 AI 测评的内容供给结构在变，可作为选型信息源与传播渠道的参考。",
+        "tag": "中文圈/内容生态"
       }
     },
     {
-      "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
-      "url": "https://www.qbitai.com/2026/12/519988.html",
-      "category": "中文圈",
-      "source": "qbitai",
-      "published": "2026-12-29T02:51:21+00:00",
-      "points": 0,
-      "score": 1.2169,
-      "summary": "“Agent一天，地上一年”",
-      "authors": [],
-      "analysis": {
-        "what": "一条中文圈帖子称某DeepSeek相关作者拒绝去睡，提到今年拿到很多华为卡，并用Agent一天，地上一年形容当下的节奏；原帖可核实信息有限。",
-        "why": "只能当作国内算力供给与Agent开发节奏的一个侧面信号，缺少具体细节。",
-        "tag": "动态/算力"
-      }
-    },
-    {
-      "title": "tx 这草台班子啊",
-      "url": "https://www.v2ex.com/t/1268691#reply8",
+      "title": "照这个发展趋势不出一天天地球就会进入 2027",
+      "url": "https://www.v2ex.com/t/1268943#reply16",
       "category": "中文圈",
       "source": "v2ex",
-      "published": "2026-12-30T02:23:16+00:00",
+      "published": "2026-12-31T01:45:38+00:00",
       "points": 0,
-      "score": 1.0365,
-      "summary": "昨天 WorkBuddy 和 CodeBuddy cli 都能正常用\n今早来一看，两端都掉了。重新登录，一会儿又掉。\n只登录 CodeBuddy cli，还是掉。\n让哈基米看了一下\n新日志直接揭示了本质：这不是残留缓存的问题，而是当前新版 CodeBuddy CLI 自身在国内版登录与请求域名路由上的客户端代码 Bug。\n仔细看这三行日志（时间 10:07:06，是你清空缓存重新登录后发生的）\n1. [AuthRefresh] endpoint https://copilot.tencent.com mismatches session domain www.codebuddy.cn; pin refresh to https://www.codebuddy.cn\n2.",
+      "score": 1.1817,
+      "summary": "这一年发展的太快了。\n从年初的 glm4.5 到现在使用 gpt6.3；从古法编程到许愿式编程；ai 也从原始人变成了赛博神仙。\n自己作为底层牛马，有一种深深的无力感。不知道按照这个趋势下去，程序员这个行业还能发展几年。\n和好几个朋友探讨了关于未来的出路，大家都抱着一种悲观的态度看着未来，包括我自己。都说 ai 拉低了人的上限，但是下限也在不断的提高，结果就是大家的竞争力变得越来越低。\n哎，做好日结工的每一天了。",
       "authors": [
-        "kestrelBright"
+        "amonone"
       ],
       "analysis": {
-        "what": "用户反映WorkBuddy与CodeBuddy CLI登录反复掉线；重登后日志显示会话域为www.codebuddy.cn、刷新端点却指向copilot.tencent.com，判断是新版CLI国内版域名路由的客户端Bug。",
-        "why": "排查时先看会话域与端点是否匹配，能快速区分缓存残留和客户端Bug，也提示国内版登录路由是易出问题处。",
-        "tag": "工具/Bug"
+        "what": "作者感叹一年变化太快：年初用 glm4.5、如今用 gpt6.3，从古法编程到许愿式编程；与朋友讨论出路普遍悲观，认为 AI 拉低上限也抬高下限，竞争力反而下降。",
+        "why": "一线开发者的情绪样本，可据此检查自己的技能与定位是否正被摊平。",
+        "tag": "中文圈/职业观察"
+      }
+    },
+    {
+      "title": "在 Agent 时代，重新思考人月神话的极限",
+      "url": "https://www.v2ex.com/t/1268971#reply5",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-31T02:25:10+00:00",
+      "points": 0,
+      "score": 1.1137,
+      "summary": "昨天听了最新一期 Lex Fridman 的 podcast，对于 multi-agent 场景有了一些新的感悟。\n除了在纯并发场景下提升速度，要想在多 agent 使用中达到超过单 agent 的效果，其实是一个管理 context window 和 token (attention) 使用的过程。\n通过构建一个更好的 agent topology，我们是不是能够使得模型的 attention 和 task 所需的 attention 更好地 align，达到一个理论上的最高效，我想这可能是下一步值得去更多研究的事情。\n这件事情其实让我一直回想到多年前读《人月神话》时候的一些想法，其实《人月神话》的 assumption 一直是建立在所有的 worker 类似我们当前 agent 的架构下的，其中摒弃了很多人因为个人欲望所导致的一些更复杂的问题。",
+      "authors": [
+        "yicheng47"
+      ],
+      "analysis": {
+        "what": "作者结合 podcast 谈 multi-agent：除并发提速，关键在于用 agent topology 管理 context window 与 attention，让模型注意力与任务需求对齐，并联系《人月神话》的假设。",
+        "why": "把多 agent 当组织设计问题：关注 attention 分配与拓扑，而非只堆并发。",
+        "tag": "中文圈/Agent工程"
       }
     }
   ]

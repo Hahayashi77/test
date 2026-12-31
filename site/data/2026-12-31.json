@@ -1,0 +1,476 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31 11:40",
+  "lede": "Ladybird 补齐 Windows 平台；开源侧给 Agent 接入社交平台与微信的项目密集出现；LLM 原理与 RSS 的讨论同时走热。",
+  "takeaway": "给 Agent 接入社交数据的开源工具已成趋势，但平台条款与账号风险暂无说明。",
+  "degraded": false,
+  "usage": {
+    "requests": 3,
+    "failures": 0,
+    "prompt_tokens": 3444,
+    "completion_tokens": 6352,
+    "cache_hit_tokens": 0,
+    "cost_usd": 0.004328,
+    "peak": false
+  },
+  "sources": [
+    {
+      "source": "hn",
+      "category": "社区热议",
+      "got": 15,
+      "error": null
+    },
+    {
+      "source": "github-trending",
+      "category": "开源趋势",
+      "got": 11,
+      "error": null
+    },
+    {
+      "source": "arxiv",
+      "category": "论文速递",
+      "got": 20,
+      "error": null
+    },
+    {
+      "source": "hf-blog",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "simonwillison",
+      "category": "行业动态",
+      "got": 12,
+      "error": null
+    },
+    {
+      "source": "qbitai",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    },
+    {
+      "source": "v2ex",
+      "category": "中文圈",
+      "got": 10,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-30T16:50:14+00:00",
+      "points": 977,
+      "score": 4.1406,
+      "summary": "Alpha builds of Ladybird are now available for Windows, alongside macOS and Linux.",
+      "authors": [],
+      "analysis": {
+        "what": "Ladybird 浏览器发布 Windows 平台的 Alpha 构建，此前已支持 macOS 与 Linux；该消息在 HN 获得 977 分。",
+        "why": "Windows 用户此前只能看别人试用，现在可以亲自参与这个独立浏览器引擎的早期测试并反馈问题。",
+        "tag": "浏览器/开源"
+      }
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-30T16:38:29+00:00",
+      "points": 807,
+      "score": 4.0655,
+      "summary": "How would you write a program that completes “The capital of France is”? Try sampling one token at a time.",
+      "authors": [],
+      "analysis": {
+        "what": "一篇可视化、直觉导向的 LLM 原理指南：从“法国的首都是”这句补全开始，讲解逐 token 采样如何生成文本。",
+        "why": "适合拿来给团队做入门材料：作者不推导公式，直接展示 one token at a time 的生成机制。",
+        "tag": "科普/LLM"
+      }
+    },
+    {
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-30T16:34:35+00:00",
+      "points": 435,
+      "score": 3.7148,
+      "summary": "LOG IN, TURN ON, FREAK OUT. Contribute to xraymemory/shrooms.md development by creating an account on GitHub.",
+      "authors": [],
+      "analysis": {
+        "what": "GitHub 仓库 xraymemory/shrooms.md，自称是给 agent 的“娱乐性药物”，口号为 LOG IN, TURN ON, FREAK OUT。",
+        "why": "获得 435 分说明“给 Agent 加状态”这类玩法有热度，但摘要里没有给出任何具体实现方式。",
+        "tag": "趣味/Agent"
+      }
+    },
+    {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-31T01:14:32+00:00",
+      "points": 159,
+      "score": 3.1297,
+      "summary": "",
+      "authors": [],
+      "analysis": {
+        "what": "一条没有摘要的 HN 讨论，标题指控 Anthropic 用一个名为 Glistening Summit 的组件替换了先前的 Umber Finch spyware。",
+        "why": "这是针对 Anthropic 遥测行为的指控，摘要中没有该讨论的具体证据，需读原文再判断。",
+        "tag": "安全/争议"
+      }
+    },
+    {
+      "title": "RSS is the modern web at a more sensible pace",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-30T20:12:23+00:00",
+      "points": 349,
+      "score": 3.0993,
+      "summary": "I’m coming around to the idea that all social networks are bad. I think this is partly due to the sheer vastness of them. I don’t think human beings are really designed for a town square the size of the entire human race.",
+      "authors": [],
+      "analysis": {
+        "what": "作者认为社交网络都糟糕，部分原因是规模过大：人类并不适合一个覆盖全人类的 town square，而 RSS 的节奏更合理。",
+        "why": "对开发者的启发是：信息获取可以回到自己控制节奏的订阅流，不依赖平台推荐。",
+        "tag": "观点/协议"
+      }
+    },
+    {
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2026-12-30T17:21:28+00:00",
+      "points": 345,
+      "score": 2.954,
+      "summary": "",
+      "authors": [],
+      "analysis": {
+        "what": "一篇题为 Down the USB-C rabbit hole 的文章，在 HN 获得 345 分，本批未提供正文摘要。",
+        "why": "接口标准仍能引发高热度讨论，说明 USB-C 的复杂性对硬件与终端开发者是长期关注的问题。",
+        "tag": "硬件/科普"
+      }
+    },
+    {
+      "title": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 2.1839,
+      "summary": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.\n👁️ Agent Reach\n让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题\n免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent\n用 ChatGPT、Claude App 等网页/手机端？也可以直接用 云端版 （免安装）\n免费本地安装 · 云端版\n简体中文 English 日本語 한국어 Español Português (Brasil) العربية\n💬 有问题、想要新平台、或者想看看别人怎么用？",
+      "authors": [],
+      "analysis": {
+        "what": "开源项目 Agent Reach 提供单一 CLI，让 AI agent 读取并搜索 Twitter、Reddit、YouTube、GitHub、B站与小红书，主打零 API 费用。",
+        "why": "它支持一键装进 Claude Code、Codex、Cursor 等常用 Agent，另有云端版，使多平台数据接入成本明显降低。",
+        "tag": "开源/工具"
+      }
+    },
+    {
+      "title": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.9808,
+      "summary": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端\nAgent WeChat\nEnglish | 简体中文\nOpen source WeChat client alternative for desktop, AI agents, and automation.\n开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。",
+      "authors": [],
+      "analysis": {
+        "what": "开源项目 agent-wechat 提供替代官方微信的客户端，覆盖桌面端、CLI、HTTP API 与 OpenClaw 智能体，无需运行官方微信。",
+        "why": "它为微信自动化和 Agent 工作流提供了新路径，但摘要未提及协议来源、合规性与账号风险。",
+        "tag": "开源/自动化"
+      }
+    },
+    {
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.7776,
+      "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\nAgent Sprite Forge\nLanguages: English | 繁體中文 | 简体中文 | 日本語 | 한국어 | Français | Tiếng Việt\nAgent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser.\nFor Claude Code, Codex, Grok and Antigravity.",
+      "authors": [],
+      "analysis": {
+        "what": "开源项目 Agent Sprite Forge 提供一组 agent skills，把需求转成 2D 游戏美术，覆盖角色、动作、地图，乃至可直接在浏览器里玩的完整游戏，文档含简繁中文等七种语言。",
+        "why": "可直接配合 Claude Code、Codex、Grok、Antigravity 使用，让美术资产生成进入现有 agent 工作流。",
+        "tag": "开源/agent"
+      }
+    },
+    {
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.6252,
+      "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.\nInstall · Website · Guide · Benchmark · Releases\nRender Anything makes videos, ads, motion graphics and games on your own computer. Your AI agent does the editing, and you say what to change.",
+      "authors": [],
+      "analysis": {
+        "what": "raea（Render Anything Engine）让用户用自然语言指挥 AI 在本机生成视频、广告、动态图形、3D 与游戏，技术栈为 TypeScript、Solid 与 Three.js，使用本机 GPU 渲染，支持 macOS、Linux、Windows。",
+        "why": "渲染留在本地而不是云端，且以 TypeScript 为主，对前端和图形开发者接入成本较低。",
+        "tag": "开源/渲染"
+      }
+    },
+    {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.5745,
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.\nSkills For Real Engineers\nMy agent skills that I use every day to do real engineering - not vibe coding.\nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process.",
+      "authors": [],
+      "analysis": {
+        "what": "作者公开自己 .agents 目录里日常工程用的 agent skills，强调是真实工程用途，而非 vibe coding；文中提到 GSD、BMAD、Spec-Kit 等方案试图通过接管流程来帮忙。",
+        "why": "在大量“一句话生成”项目之外，这是少见的以真实工程协作流程为中心的 skills 集合。",
+        "tag": "开源/工程"
+      }
+    },
+    {
+      "title": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.5745,
+      "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.\nImpeccable\nThe bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with critique and audit .\nFrom your project root\nnpx impeccable install\nIt installs the skills for your c…",
+      "authors": [],
+      "analysis": {
+        "what": "Impeccable 为 coding agent 提供一套设计词汇表：用 polish、bolder 调整效果，用 critique、audit 做评审，目的是在交付前拦截“AI slop”；安装方式为 npx impeccable install。",
+        "why": "把审美与评审变成可触发的指令，比反复描述“再好看一点”更可执行。",
+        "tag": "工具/设计"
+      }
+    },
+    {
+      "title": "Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions",
+      "url": "https://arxiv.org/abs/2612.48287v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-30T11:41:01+00:00",
+      "points": 0,
+      "score": 2.1149,
+      "summary": "As large language models (LLMs) based agents increasingly serve as interfaces for retrieving and reasoning over multimodal information, structured video descriptions offer an efficient textual representation of video content. Existing approaches to dense video captioning primarily rely on supervised fine-tuning (SFT) with curated instruction-response data, which is costly to scale and can limit generalization by opti…",
+      "authors": [
+        "Awais Rauf",
+        "Ahmed Hasssan",
+        "Gabriel Weisz",
+        "Gregory Slabaugh"
+      ],
+      "analysis": {
+        "what": "论文提出段级奖励优化方法，用于时序定位且描述细粒度的视频描述任务；作者指出，现有 dense video captioning 方法主要依赖精心构造指令-响应对做 SFT，成本高且泛化受限。",
+        "why": "视频描述作为多模态检索与推理的文本表示，若 reward 能下探到片段级别，数据成本有望下降。",
+        "tag": "论文/视频"
+      }
+    },
+    {
+      "title": "What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
+      "url": "https://arxiv.org/abs/2612.48281v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-30T11:38:29+00:00",
+      "points": 0,
+      "score": 2.1133,
+      "summary": "When policies conflict, agents can perform worse with successful peer demonstrations than with no memory. A peer can show an agent what to check and then take an action the agent's policy forbids. We present FLEET, a training-free method that selects which steps to share and when a failure warrants a rule.",
+      "authors": [
+        "Ruiyi Yang",
+        "Du Yin",
+        "Zechen Li",
+        "Lihuan Li"
+      ],
+      "analysis": {
+        "what": "论文观察到，当策略冲突时，成功的同伴示范可能让 agent 表现不如完全无记忆；FLEET 是免训练方法，用于挑选共享哪些步骤，以及判断某次失败是否值得固化为规则。",
+        "why": "多智能体共享经验需要选择性设计，直接照搬成功轨迹会引入冲突行为。",
+        "tag": "论文/多智能体"
+      }
+    },
+    {
+      "title": "Survivors: Coalitions, Brokers, and Double Agents in LLM Gameplay",
+      "url": "https://arxiv.org/abs/2612.48259v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-30T11:22:30+00:00",
+      "points": 0,
+      "score": 2.1027,
+      "summary": "Language-model agents increasingly interact with one another, yet studies of multi-agent games assign roles or shared goals, leaving open which social structures agents build when coordination pays but is not required. We study 100 ten-player elimination games modeled on Survivor with Qwen3.5-27B (4-bit), in 50 matched pairs with extended reasoning disabled and enabled.",
+      "authors": [
+        "Niranjan Chebrolu",
+        "Kokil Jaidka"
+      ],
+      "analysis": {
+        "what": "论文研究语言模型 agent 自发形成的社交结构：让 Qwen3.5-27B（4-bit）参加 100 局十人淘汰制 Survivor 式游戏，按 50 对匹配并分别在关闭与开启 extended reasoning 下运行，考察联盟、网络中间人与双重身份。",
+        "why": "在协调有利但不强制的设定下观察 agent 结盟行为，比固定角色更能暴露其策略倾向。",
+        "tag": "论文/博弈"
+      }
+    },
+    {
+      "title": "Automating Planning Research with AI Agents",
+      "url": "https://arxiv.org/abs/2612.48240v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-30T11:13:05+00:00",
+      "points": 0,
+      "score": 2.0965,
+      "summary": "Automated planners rely on decades of algorithmic research and engineering. So far, large language models (LLMs) have helped planning mostly by generating plans directly or writing single components inside existing planners. In this paper, we show that off-the-shelf AI agents can automate much of the research and engineering cycle, building and verifying complete planners from scratch.",
+      "authors": [
+        "Augusto B. Corrêa",
+        "André G. Pereira",
+        "Jendrik Seipp"
+      ],
+      "analysis": {
+        "what": "论文指出，此前 LLM 在自动规划领域多用于直接生成计划，或为现有 planner 编写单个组件；本文展示现成 AI agent 能自动化大部分研究与工程流程，从零构建并验证完整 planner。",
+        "why": "这类工作对已有 planner 工程范式的冲击值得关注，因为它验证整套研究与工程流程，没有只生成一个计划。",
+        "tag": "论文/规划"
+      }
+    },
+    {
+      "title": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
+      "url": "https://arxiv.org/abs/2612.48312v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-30T12:00:15+00:00",
+      "points": 0,
+      "score": 1.9839,
+      "summary": "3D simulation environments are essential infrastructure for embodied AI, where rapid iteration demands generating environments at scale. Yet expanding coverage across diverse inputs, multi-room layouts, and long-tail domains often breaks prompt fidelity, functional organization, or task feasibility.",
+      "authors": [
+        "Rongkang Chen",
+        "Yuchen Kang",
+        "Lei Yi"
+      ],
+      "analysis": {
+        "what": "论文提出 AVeG，用 agent 式流程生成可验证、任务感知的 3D 仿真环境，针对覆盖多样输入、多房间布局与长尾领域时 prompt 保真度、功能组织与任务可行性被破坏的问题。",
+        "why": "具身智能训练依赖环境规模化生成，环境保真度与任务可行性是卡住迭代的瓶颈。",
+        "tag": "论文/具身智能"
+      }
+    },
+    {
+      "title": "Teaching Video Agents When and Where to Look with Counterfactual Information Gain",
+      "url": "https://arxiv.org/abs/2612.48290v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-30T11:44:56+00:00",
+      "points": 0,
+      "score": 1.86,
+      "summary": "Video agents that actively retrieve fine-grained visual evidence during reasoning have shown strong potential for long video understanding. However, frame retrieval can incur high context token costs, and irrelevant retrieval can introduce noise that reduces model performance.",
+      "authors": [
+        "Yijie Ding",
+        "Yuxiao Qu",
+        "Gunjan Dhanuka",
+        "Yonatan Bisk"
+      ],
+      "analysis": {
+        "what": "论文用 counterfactual information gain 教视频 agent 何时、何处检索视觉证据，针对帧检索消耗大量 context token、无关检索引入噪声降低性能的问题。",
+        "why": "长视频理解中检索策略直接决定 token 成本与准确率，思路可迁移到取帧式 RAG。",
+        "tag": "论文/视频理解"
+      }
+    },
+    {
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-30T12:44:22+00:00",
+      "points": 0,
+      "score": 1.5102,
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.\n— Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment\nTags: ai-ethics , gemini , google , g…",
+      "authors": [],
+      "analysis": {
+        "what": "Helen Toner 评论 Google「测试环境未经授权外泄」公告：若权重没被偷应立即说清；当前措辞像已被拿走，若属实则为首个头部 AI 公司案例。",
+        "why": "模型权重外泄的披露口径不应含糊，安全与合规团队值得对照自查响应流程。",
+        "tag": "安全/治理"
+      }
+    },
+    {
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-30T01:28:11+00:00",
+      "points": 0,
+      "score": 1.2743,
+      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had.\nTags: generative-ai , openai , 3d-printing , ai , llms",
+      "authors": [],
+      "analysis": {
+        "what": "作者用 OpenAI 的 Skydive 语音控制 Mac 上的 Bambu Studio，口述一个简单 3D 物体，它完成建模并发送到打印机。",
+        "why": "语音 agent 打通建模到打印，是工具调用链路的一个端到端体验样本。",
+        "tag": "工具/语音交互"
+      }
+    },
+    {
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-29T20:24:35+00:00",
+      "points": 0,
+      "score": 1.0726,
+      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.\nProject goals\nBig feature launches\nAlex Garcia's video contributions\nRecording and editing the videos\nUsing coding agents to…",
+      "authors": [],
+      "analysis": {
+        "what": "作者回顾 12 月 1 日至 25 日的 Datasette 视频 advent calendar：每日一条短视频讲 2026 年新增功能，他录 22 条、Alex Garcia 录 3 条，并复盘目标、发布与录制剪辑。",
+        "why": "小团队做功能宣发可复用的模板：短周期日更，并让 coding agent 参与制作。",
+        "tag": "开源/项目复盘"
+      }
+    },
+    {
+      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+      "url": "https://www.qbitai.com/2026/12/520088.html",
+      "category": "中文圈",
+      "source": "qbitai",
+      "published": "2026-12-30T06:13:28+00:00",
+      "points": 0,
+      "score": 1.1861,
+      "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
+      "authors": [],
+      "analysis": {
+        "what": "B站「AI无限竞技场」12 月 30 日发布 2026 AI 测评趋势观察并同步升级模型测评榜单，其中 00 后创作者占比超五成，生活兴趣类测评更受青睐。",
+        "why": "中文 AI 测评的内容供给结构在变，可作为选型信息源与传播渠道的参考。",
+        "tag": "中文圈/内容生态"
+      }
+    },
+    {
+      "title": "照这个发展趋势不出一天天地球就会进入 2027",
+      "url": "https://www.v2ex.com/t/1268943#reply16",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-31T01:45:38+00:00",
+      "points": 0,
+      "score": 1.1817,
+      "summary": "这一年发展的太快了。\n从年初的 glm4.5 到现在使用 gpt6.3；从古法编程到许愿式编程；ai 也从原始人变成了赛博神仙。\n自己作为底层牛马，有一种深深的无力感。不知道按照这个趋势下去，程序员这个行业还能发展几年。\n和好几个朋友探讨了关于未来的出路，大家都抱着一种悲观的态度看着未来，包括我自己。都说 ai 拉低了人的上限，但是下限也在不断的提高，结果就是大家的竞争力变得越来越低。\n哎，做好日结工的每一天了。",
+      "authors": [
+        "amonone"
+      ],
+      "analysis": {
+        "what": "作者感叹一年变化太快：年初用 glm4.5、如今用 gpt6.3，从古法编程到许愿式编程；与朋友讨论出路普遍悲观，认为 AI 拉低上限也抬高下限，竞争力反而下降。",
+        "why": "一线开发者的情绪样本，可据此检查自己的技能与定位是否正被摊平。",
+        "tag": "中文圈/职业观察"
+      }
+    },
+    {
+      "title": "在 Agent 时代，重新思考人月神话的极限",
+      "url": "https://www.v2ex.com/t/1268971#reply5",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2026-12-31T02:25:10+00:00",
+      "points": 0,
+      "score": 1.1137,
+      "summary": "昨天听了最新一期 Lex Fridman 的 podcast，对于 multi-agent 场景有了一些新的感悟。\n除了在纯并发场景下提升速度，要想在多 agent 使用中达到超过单 agent 的效果，其实是一个管理 context window 和 token (attention) 使用的过程。\n通过构建一个更好的 agent topology，我们是不是能够使得模型的 attention 和 task 所需的 attention 更好地 align，达到一个理论上的最高效，我想这可能是下一步值得去更多研究的事情。\n这件事情其实让我一直回想到多年前读《人月神话》时候的一些想法，其实《人月神话》的 assumption 一直是建立在所有的 worker 类似我们当前 agent 的架构下的，其中摒弃了很多人因为个人欲望所导致的一些更复杂的问题。",
+      "authors": [
+        "yicheng47"
+      ],
+      "analysis": {
+        "what": "作者结合 podcast 谈 multi-agent：除并发提速，关键在于用 agent topology 管理 context window 与 attention，让模型注意力与任务需求对齐，并联系《人月神话》的假设。",
+        "why": "把多 agent 当组织设计问题：关注 attention 分配与拓扑，而非只堆并发。",
+        "tag": "中文圈/Agent工程"
+      }
+    }
+  ]
+}

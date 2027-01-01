@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "date": "2027-01-01",
+      "lede": "今天的讨论集中在对 AI 桌面客户端隐私行为的质疑：Claude Desktop 被指把明文聊天标题发给 Sift 追踪器，ChatGPT Desktop 被指在关闭训练与分析选项后仍上传本地 Git diff。与此同时，社区开始寻找 Claude 的替代品，Grok 5 发布并进入编码与知识工作的前沿模型竞争。",
+      "takeaway": "桌面端 AI 客户端的默认数据路径值得立刻自查：明文标题与本地代码 diff 都可能外发。",
+      "count": 24
+    },
+    {
       "date": "2026-12-31",
       "lede": "Ladybird 补齐 Windows 平台；开源侧给 Agent 接入社交平台与微信的项目密集出现；LLM 原理与 RSS 的讨论同时走热。",
       "takeaway": "给 Agent 接入社交数据的开源工具已成趋势，但平台条款与账号风险暂无说明。",

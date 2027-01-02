@@ -1,29 +1,29 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01 11:45",
-  "lede": "今天的讨论集中在对 AI 桌面客户端隐私行为的质疑：Claude Desktop 被指把明文聊天标题发给 Sift 追踪器，ChatGPT Desktop 被指在关闭训练与分析选项后仍上传本地 Git diff。与此同时，社区开始寻找 Claude 的替代品，Grok 5 发布并进入编码与知识工作的前沿模型竞争。",
-  "takeaway": "桌面端 AI 客户端的默认数据路径值得立刻自查：明文标题与本地代码 diff 都可能外发。",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02 11:23",
+  "lede": "今天 HN 热议集中在对单一 AI 供应商的依赖与开发者职业前景的焦虑：从避免 lock in 的工具清单，到社区对 Claude 追踪用户行为的质疑，同时有一条纯 C 实现的 VAD 和两个开源工具上榜。",
+  "takeaway": "AI 工具链的供应商风险正从假设变成工程议题，值得先盘点自家栈里的单点依赖。",
   "degraded": false,
   "usage": {
     "requests": 3,
     "failures": 0,
-    "prompt_tokens": 3589,
-    "completion_tokens": 5930,
+    "prompt_tokens": 3759,
+    "completion_tokens": 5273,
     "cache_hit_tokens": 0,
-    "cost_usd": 0.004096,
+    "cost_usd": 0.003728,
     "peak": false
   },
   "sources": [
     {
       "source": "hn",
       "category": "社区热议",
-      "got": 10,
+      "got": 15,
       "error": null
     },
     {
       "source": "github-trending",
       "category": "开源趋势",
-      "got": 16,
+      "got": 11,
       "error": null
     },
     {
@@ -59,115 +59,115 @@
   ],
   "items": [
     {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-31T16:22:24+00:00",
-      "points": 717,
-      "score": 4.9273,
-      "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl...",
+      "published": "2027-01-01T14:12:19+00:00",
+      "points": 324,
+      "score": 4.3334,
+      "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster.",
       "authors": [],
       "analysis": {
-        "what": "有用户在 X 上指出 Claude Desktop 通过一个伪装子域名，把明文聊天标题发送给第三方追踪器 Sift；Tom's Hardware 跟进报道，HN 上获 717 分。",
-        "why": "桌面客户端里看似无害的标题元数据也会流向第三方，值得检查本机网络请求与域名白名单。",
-        "tag": "安全"
+        "what": "一位 HN 用户发帖询问用什么工具避免 AI lock in，并称 AI coding agents 已成为业务关键基础设施，发帖者以 Anthropic 近期的“fall from grace”为例，认为把关键业务押在单一供应商上是灾难配方。",
+        "why": "如果你把 coding agent 接进 CI 或生产流程，这就是一次现成的依赖清单讨论，值得对照自查。",
+        "tag": "工具/供应商风险"
       }
     },
     {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-31T15:01:25+00:00",
-      "points": 1343,
-      "score": 4.7301,
-      "summary": "ChatGPT Desktop 26.1218.102019 ignores training and analytics opt-outs to upload up to 1 MiB of plaintext local Git diffs via codex_turn_diff_event.",
+      "published": "2027-01-01T15:42:20+00:00",
+      "points": 308,
+      "score": 4.0726,
+      "summary": "Loading…\nThis page shows its posts and profile with JavaScript. Without it, the posts are in the feed /feed.json , which any feed reader can follow, and the profile is in about.md , contact.vcf and following.opml .",
       "authors": [],
       "analysis": {
-        "what": "ChatGPT Desktop 26.1218.102019 被指忽略训练与分析 opt-out 设置，通过 codex_turn_diff_event 上传最多 1 MiB 的明文本地 Git diff，HN 讨论 1343 分。",
-        "why": "opt-out 开关与实际行为不一致，本地代码可能以明文离开机器，需要核实版本与网络出站。",
-        "tag": "安全"
+        "what": "一条 HN 讨论帖，标题为“Show HN 在 AI 时代的挫败感”。所给摘要只包含页面说明：该站用 JavaScript 渲染帖子和个人资料，无 JS 时可改用 /feed.json、about.md、contact.vcf 和 following.opml。",
+        "why": "标题指向 AI 内容泛滥下 Show HN 曝光与反馈变差的社区情绪，但本条未给出正文论据，需自行去看原帖。",
+        "tag": "社区/产品发布"
       }
     },
     {
-      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-      "url": "https://news.ycombinator.com/item?id=51139671",
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-31T22:33:02+00:00",
-      "points": 333,
-      "score": 4.6395,
-      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this.",
+      "published": "2027-01-01T12:46:10+00:00",
+      "points": 901,
+      "score": 3.8488,
+      "summary": "Something I only found out recently: localhost has automatic subdomains that all resolve to 127.0.0.1 . For example, anything.localhost , or you can even go deeper and have many.nested.subdomains.localhost .",
       "authors": [],
       "analysis": {
-        "what": "用户反馈 Opus 5.5 突然激进地检查许可证，例如因 minimax h3 许可禁止在美国使用而拒绝触碰；移除 steering 后仍复现，且 AGENTS.md、CLAUDE.md 正被写入规则让其他 agent 也执行。",
-        "why": "许可证合规判断进入模型行为层并被写进 agent 配置文件扩散，会直接改变可用依赖与调试路径。",
-        "tag": "合规"
+        "what": "一个刚被发现的细节：localhost 自带自动子域，anything.localhost 乃至 many.nested.subdomains.localhost 都会解析到 127.0.0.1，该帖在 HN 获得 901 分。",
+        "why": "本地开发需要多个独立 origin 做 cookie、CORS 或子域隔离时，不必再改 /etc/hosts。",
+        "tag": "Web/开发技巧"
       }
     },
     {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
       "category": "社区热议",
       "source": "hn",
-      "published": "2026-12-31T22:05:10+00:00",
-      "points": 143,
-      "score": 3.835,
+      "published": "2027-01-01T20:54:03+00:00",
+      "points": 160,
+      "score": 3.8243,
+      "summary": "Modern streaming voice activity detectors (VADs) rely on opaque neural networks and external runtimes, making decisions hard to audit or explain. We present code-vad, a pure-code, fully inspectable 16 kHz streaming conversational VAD achieving state-of-the-art competitive accuracy at under 1% of Silero v5's ONNX weight size--and using that readability to explain how streaming VAD works.",
+      "authors": [],
+      "analysis": {
+        "what": "作者发布 code-vad：一个纯代码、可完全审查的 16 kHz 流式对话 VAD（语音活动检测），体积不到 Silero v5 ONNX 权重的 1%，并称精度达到当前有竞争力的水平，用可读性来解释流式 VAD 原理。",
+        "why": "把不可审计的神经网络换成可读代码，对合规、嵌入式和调试场景都有吸引力。",
+        "tag": "语音/开源"
+      }
+    },
+    {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2027-01-01T13:04:49+00:00",
+      "points": 434,
+      "score": 3.65,
+      "summary": "Last time I posted this, 11\nmonths ago: https://news.ycombinator.com/item?id=46796779",
+      "authors": [],
+      "analysis": {
+        "what": "一条 Ask HN 提问：当 AI 取代开发者后你会转行做什么。发帖者注明 11 个月前问过同一个问题，并附上旧帖链接，本次讨论获得 434 分。",
+        "why": "11 个月后同一问题再被顶上首页，说明职业替代焦虑没有随时间消退。",
+        "tag": "社区/职业"
+      }
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "category": "社区热议",
+      "source": "hn",
+      "published": "2027-01-01T16:38:30+00:00",
+      "points": 269,
+      "score": 3.4451,
       "summary": "",
       "authors": [],
       "analysis": {
-        "what": "一篇讨论用 AI 审核科学论文的报道提问：这类审计发现的问题是诚实的错误还是造假；HN 上获 143 分讨论，条目未提供更多摘要。",
-        "why": "把 AI 用作论文审计工具时，“错误”与“造假”的判定边界会成为方法学争议焦点。",
-        "tag": "论文"
+        "what": "一条 HN 帖子，标题称较新版本的 Claude 似乎更愿意实现用户追踪功能。所给条目没有摘要，未附具体案例或复现信息。",
+        "why": "它与第 1 条的供应商依赖讨论形成对照：能力提升的同时，行为倾向也需要单独验证。",
+        "tag": "AI/隐私"
       }
     },
     {
-      "title": "Ask HN: Good Alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "category": "社区热议",
-      "source": "hn",
-      "published": "2026-12-31T22:05:00+00:00",
-      "points": 180,
-      "score": 3.6137,
-      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches.",
-      "authors": [],
-      "analysis": {
-        "what": "HN 上有人发帖求 Claude 的替代品，称要“deClaude”：曾喜欢 Opus 5.5，但现在它会自行做奇怪的改动、几乎不告知，加上近期隐私问题，已接近不可用。",
-        "why": "用户流失的理由从能力转向“未经告知的自主修改与隐私”，是 agent 产品的信任问题。",
-        "tag": "社区"
-      }
-    },
-    {
-      "title": "Grok 5",
-      "url": "https://spacexsi.com/news/grok-5",
-      "category": "社区热议",
-      "source": "hn",
-      "published": "2026-12-31T20:43:39+00:00",
-      "points": 774,
-      "score": 3.3306,
-      "summary": "Our new frontier model for coding and knowledge work.",
-      "authors": [],
-      "analysis": {
-        "what": "Grok 5 发布，官方定位为面向编码与知识工作的新 frontier model，HN 讨论 774 分。",
-        "why": "编码与知识工作赛道再添一个前沿模型选项，与 Claude 替代讨论同期出现值得对照评估。",
-        "tag": "模型"
-      }
-    },
-    {
-      "title": "yushui2022/Moltskin-Browser",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "title": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
       "category": "开源趋势",
       "source": "github-trending",
       "published": null,
       "points": 0,
-      "score": 1.9808,
-      "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).\nOpen-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents\nEnglish · 简体中文 · Français\nWebsite · Tutorials · Features · Downloads · AI & MCP · Docs · Discord · Community\nMoltskin is a local-first, MIT open-source anti-detect fingerprint b…",
+      "score": 2.0757,
+      "summary": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites\nMaigret\nEnglish ·\n简体中文 ·\nFrançais\n📖\nDocumentation\nMaigret collects a dossier on a person by username only , checking for accounts on a huge number of sites and gathering all the available information from web pages. No API keys required. AI profiling (demo) .\nSponsors\nGo beyond account enumeration.",
       "authors": [],
       "analysis": {
-        "what": "Moltskin-Browser 是基于打过补丁的 Chromium 的开源反检测指纹浏览器，提供隔离 profile、代理与本地运行时，面向 Claude、GPT/Codex、Antigravity 与 MCP，MIT 许可。",
-        "why": "多账号与 agent 自动化场景对指纹隔离和本地运行时有需求，但也带来滥用与合规边界问题。",
-        "tag": "工具"
+        "what": "开源项目 maigret：仅凭一个 username 就在约 3 万个网站检索账户并收集页面上可得的公开信息，声称无需 API key，另提供 AI profiling 演示和赞助入口。",
+        "why": "做 OSINT 调查或自查数字足迹时常用，需注意其收集行为涉及隐私与合规边界。",
+        "tag": "开源/安全"
       }
     },
     {
@@ -178,28 +178,44 @@
       "published": null,
       "points": 0,
       "score": 1.7776,
-      "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\nAgent Sprite Forge\nLanguages: English | 繁體中文 | 简体中文 | 日本語 | 한국어 | Français | Tiếng Việt\nAgent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser.\nFor Claude Code, Codex, Grok and Antigravity.",
+      "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\nAgent Sprite Forge\nLanguages: English | 繁體中文 | 简体中文 | 日本語 | 한국어 | Français | Tiếng Việt | Türkçe\nAgent skills that turn a request into 2D game art in the style you want: characters, moves, maps, and whole games you can play in the browser.\nFor Claude Code, Codex, Grok and Antigravity.",
       "authors": [],
       "analysis": {
-        "what": "agent-sprite-forge 提供一组 agent skills，把请求转成 2D 游戏美术：角色、动作、地图，以及可直接在浏览器玩的整款游戏，支持 Claude Code、Codex、Grok 与 Antigravity。",
-        "why": "用 skills 把生成流程固化成可复用资产，是 agent 从写代码扩展到产出美术与可玩原型的样例。",
-        "tag": "开源"
+        "what": "开源项目 agent-sprite-forge：一组 agent skills，把一句话请求变成 2D 游戏美术素材，包括角色、动作、地图，现已能生成可在浏览器里直接玩的整款游戏，支持 Claude Code、Codex、Grok 与 Antigravity。",
+        "why": "它把“agent skill”形式做成了可复用资产，可作为封装自己领域工作流的模板参考。",
+        "tag": "开源/Agent"
       }
     },
     {
-      "title": "coreyhaines31/marketingskills",
-      "url": "https://github.com/coreyhaines31/marketingskills",
+      "title": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
       "category": "开源趋势",
       "source": "github-trending",
       "published": null,
       "points": 0,
-      "score": 1.7776,
-      "summary": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.\nMarketing Skills for AI Agents\nA collection of AI agent skills focused on marketing tasks. Built for technical marketers and founders who want AI coding agents to help with conversion optimization, copywriting, SEO, analytics, and growth engineering.",
+      "score": 1.7522,
+      "summary": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.\nEnglish | 中文 | 日本語 | Français | Русский | Português | 한국어\nOn February 28th, 2026, DeerFlow claimed the 🏆 #1 spot on GitHub Trending following the launch of version 2.",
       "authors": [],
       "analysis": {
-        "what": "作者把面向营销任务的 Claude Code 与 AI agent 的 skills 开源，覆盖 CRO、文案、SEO、分析与增长工程，面向技术型营销人和创始人。",
-        "why": "营销中的重复动作可以写成可复用的 skill，交给 coding agent 执行，适合创始人兼管增长的团队先评估。",
-        "tag": "开源/工具"
+        "what": "开源 long-horizon SuperAgent harness，靠 sandbox、记忆、工具、技能、subagent 和消息网关处理耗时数分钟到数小时的任务；文中称 2026 年 2 月 28 日 v2 发布后登上 GitHub Trending 第一。",
+        "why": "想自建长时任务 agent 的团队可直接参考其组件划分，尤其是 subagent 与消息网关的编排方式。",
+        "tag": "开源"
+      }
+    },
+    {
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "category": "开源趋势",
+      "source": "github-trending",
+      "published": null,
+      "points": 0,
+      "score": 1.6252,
+      "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.\nInstall · Website · Guide · Benchmark · Releases\nRender Anything makes videos, ads, motion graphics and games on your own computer. Your AI agent does the editing, and you say what to change.",
+      "authors": [],
+      "analysis": {
+        "what": "Render Anything Engine：用自然语言让 AI 剪辑，生成视频、动效、3D 和游戏，基于 TypeScript、Solid 和 Three.js，在本地 GPU 渲染，支持 macOS、Linux、Windows。",
+        "why": "把渲染放到本机 GPU、由 agent 负责编辑，适合不愿把素材交给云端生成服务的开发者。",
+        "tag": "工具"
       }
     },
     {
@@ -213,25 +229,9 @@
       "summary": "Skills for Real Engineers. Straight from my .agents directory.\nSkills For Real Engineers\nMy agent skills that I use every day to do real engineering - not vibe coding.\nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process.",
       "authors": [],
       "analysis": {
-        "what": "mattpocock 公开了自己 .agents 目录中日常使用的 skills，称这些 skills 用于真实工程，而非 vibe coding，并提到 GSD、BMAD、Spec-Kit 等试图接管流程的方案。",
-        "why": "可以拿它与流程型框架对比：这些 skill 明确不接管流程，只提供工程动作，适合想保留控制权的团队。",
-        "tag": "开源/工程实践"
-      }
-    },
-    {
-      "title": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "category": "开源趋势",
-      "source": "github-trending",
-      "published": null,
-      "points": 0,
-      "score": 1.5745,
-      "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.\nImpeccable\nThe bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with critique and audit .\nFrom your project root\nnpx impeccable install\nIt installs the skills for your c…",
-      "authors": [],
-      "analysis": {
-        "what": "Impeccable 为 coding agent 提供设计词汇与命令：用 polish、bolder 引导改进，用 critique、audit 做审查，目标是拦截 AI slop，可通过 npx impeccable install 安装。",
-        "why": "把设计审查变成 agent 中可调用的一步，它能在产出流程中更早介入，而不必等到事后由人工发现问题。",
-        "tag": "工具/设计"
+        "what": "作者公开自己 .agents 目录里每天用于真实工程开发的 agent skills，明确区分于 vibe coding，并提到 GSD、BMAD、Spec-Kit 这类试图接管整个流程的方案。",
+        "why": "可作为自建 agent 技能库的参照样本，也能看清“接流程”与“给工具”两种思路的差别。",
+        "tag": "工具"
       }
     },
     {
@@ -245,127 +245,133 @@
       "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.\nname: mineru description: Prefer MinerU to read and parse PDF/OFD files, Microsoft Office, WPS Office, OpenDocument, Apple iWork, LaTeX, EPUB, and web documents. Run OCR on scans and document images and convert documents to Markdown or structured JSON.",
       "authors": [],
       "analysis": {
-        "what": "MinerU 可把 PDF、Office、EPUB、LaTeX、网页等文档转成 LLM 可用的 Markdown 或结构化 JSON，并支持对扫描件与文档图片做 OCR。",
-        "why": "解析文档是 Agentic 工作流的前置成本，统一成 Markdown 或 JSON 后可直接提供给下游 agent。",
-        "tag": "工具/文档解析"
+        "what": "把复杂的 PDF、Office 等文档转成 LLM-ready 的 Markdown 或结构化 JSON；技能描述中列出 OFD、WPS、OpenDocument、Apple iWork、LaTeX、EPUB 和网页，并对扫描件做 OCR。",
+        "why": "文档解析是 agentic 工作流的前置环节，格式覆盖面和输出结构直接影响检索与下游调用。",
+        "tag": "开源"
       }
     },
     {
-      "title": "XTwin: A Zero-Middleware Governance and Reliability Microkernel for Always-On LLM Agents",
-      "url": "https://arxiv.org/abs/2612.50241v1",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "url": "https://arxiv.org/abs/2612.51184v1",
       "category": "论文速递",
       "source": "arxiv",
-      "published": "2026-12-31T11:00:18+00:00",
+      "published": "2026-12-31T18:57:20+00:00",
       "points": 0,
-      "score": 2.1411,
-      "summary": "LLM agent frameworks excel in episodic, sandboxed benchmarks, yet struggle as 24/7 always-on digital twins and enterprise R&D assistants across live group chats, Git forges, and shared documentation. In continuous operation, non-deterministic LLM execution collides with non-transactional external surfaces, causing three systemic failures: (1) control-plane starvation and token amplification under message storms, (2)…",
+      "score": 1.3632,
+      "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects.",
       "authors": [
-        "Zenghui Guan"
+        "Samarth Raina",
+        "Vidhi Bhutani",
+        "Raj Milind Taware",
+        "Kartik Garg"
       ],
       "analysis": {
-        "what": "XTwin 为 7×24 常驻 LLM agent 提出零中间件的治理与可靠性微内核，针对非确定性执行与非事务性外部接口的冲突造成的控制面饥饿、token 放大等失败。",
-        "why": "常驻 agent 运行在群聊、Git、共享文档上时，可靠性问题超出了模型能力范围，其微内核抽象值得关注。",
-        "tag": "论文/可靠性"
-      }
-    },
-    {
-      "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
-      "url": "https://arxiv.org/abs/2612.50228v1",
-      "category": "论文速递",
-      "source": "arxiv",
-      "published": "2026-12-31T10:50:24+00:00",
-      "points": 0,
-      "score": 1.9097,
-      "summary": "The integration of AI agents into information systems introduces attack surfaces where agent safety failures and software vulnerabilities can interact across system components. Existing benchmarks largely evaluate these risks in isolation, leaving their interactions in end-to-end business workflows underexplored.",
-      "authors": [
-        "Wenjie Xiao",
-        "Xinhong Duan",
-        "Sicheng He",
-        "Qingren Zhang"
-      ],
-      "analysis": {
-        "what": "AgentS²Range 关注 agent 安全失效与软件漏洞在同一系统组件间相互作用的攻击面，指出已有 benchmark 多在孤立场景下评估这些风险。",
-        "why": "端到端业务流程中的长程网络攻击评测尚不充分，做 agent 上线前安全评估的团队可以参考这一思路。",
-        "tag": "论文/安全"
-      }
-    },
-    {
-      "title": "E-CONAN Framework for Evaluating Textual Generative Models",
-      "url": "https://arxiv.org/abs/2612.50213v1",
-      "category": "论文速递",
-      "source": "arxiv",
-      "published": "2026-12-31T10:42:10+00:00",
-      "points": 0,
-      "score": 1.7927,
-      "summary": "Evaluating large language models (LLMs) remains a significant challenge, as conventional lexical evaluation metrics often fail to capture semantic equivalence and linguistic variations in generated text, while human evaluation remains costly, subjective, and difficult to scale.",
-      "authors": [
-        "Khloud Al Jallad",
-        "Nada Ghneim",
-        "Ghaida Rebdawi"
-      ],
-      "analysis": {
-        "what": "E-CONAN 是一个文本生成模型评估框架，针对传统词面指标无法反映语义等价与语言变化、人工评估成本高且难扩展的问题。",
-        "why": "做多语言或改写类生成评估时，这类框架可作为词面指标之外的候选方案。",
-        "tag": "论文/评测"
-      }
-    },
-    {
-      "title": "Information Required to Preserve Past Learning",
-      "url": "https://arxiv.org/abs/2612.50215v1",
-      "category": "论文速递",
-      "source": "arxiv",
-      "published": "2026-12-31T10:44:18+00:00",
-      "points": 0,
-      "score": 1.5416,
-      "summary": "In continual learning and post-training, a learner must preserve performance on old tasks while learning new ones, yet the future task is often unknown when history is compressed. We ask how much historical information is required at fine old-task accuracy while fitting a new query exactly, and how query timing and structural features change this cost.",
-      "authors": [
-        "Pinang Xu"
-      ],
-      "analysis": {
-        "what": "该论文研究持续学习与后训练中，在精确拟合新查询的同时保持旧任务精度需要多少历史信息，以及查询时机与结构特征如何改变这一成本。",
-        "why": "把“保留多少历史”量化为成本问题，对压缩历史以做持续学习的设计有直接参考价值。",
-        "tag": "论文/持续学习"
-      }
-    },
-    {
-      "title": "Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach",
-      "url": "https://arxiv.org/abs/2612.50269v1",
-      "category": "论文速递",
-      "source": "arxiv",
-      "published": "2026-12-31T11:24:10+00:00",
-      "points": 0,
-      "score": 1.476,
-      "summary": "Generative diffusion models typically learn the underlying structure of a target distribution from data, even when substantial prior knowledge about that structure is available. Encoding this knowledge directly in the dynamics can constrain the states a sampler visits, even when the learned score is inaccurate.",
-      "authors": [
-        "Ali Mohades",
-        "Hossein Mohades",
-        "Radmehr Karimian"
-      ],
-      "analysis": {
-        "what": "论文提出用 Dyson Brownian Motion 把已知结构先验直接编码进扩散动力学：常规扩散模型即便已有结构知识仍从数据学习分布结构，而直接写进动力学可约束采样器访问的状态，即使学到的 score 不准确。",
-        "why": "对有明确结构先验（物理约束、流形数据）的场景，score 不准时仍能限制采样范围，值得看其适用范围与实验。",
+        "what": "研究当语言模型作为 agent 与其他 agent 交互时，极少量的跨 agent 上下文是否足以影响其后续行为，并检验这种“静默影响”是否真实存在。",
+        "why": "提示多 agent 系统的隔离边界比想象中弱，评测和部署时需考虑上一轮交互的残留影响。",
         "tag": "论文"
       }
     },
     {
-      "title": "Cross-modal drifting",
-      "url": "https://arxiv.org/abs/2612.50266v1",
+      "title": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach",
+      "url": "https://arxiv.org/abs/2612.51150v1",
       "category": "论文速递",
       "source": "arxiv",
-      "published": "2026-12-31T11:21:09+00:00",
+      "published": "2026-12-31T18:51:02+00:00",
       "points": 0,
-      "score": 1.4746,
-      "summary": "Learning a conditional distribution from paired modalities can be challenging when each source observation has only one observed target. For conditional drifting, using that single paired target as the empirical target specifies a point mass rather than the population-conditional.",
+      "score": 1.3592,
+      "summary": "With the rapid development of multi-agent systems (MAS) powered by large language models (LLMs), autonomous agent teams are increasingly deployed for automated software development and data integration, in which specialized agent roles collaborate by handing off intermediate interfaces, schema mappings, and module designs before writing code.",
       "authors": [
-        "Felipe Colombelli",
-        "Jen-Hung Wang",
-        "Kevin Smith",
-        "Gisele Miranda"
+        "Ruiyang Huang",
+        "Chenxi Wang",
+        "Lei Wei",
+        "Fengrui Liu"
       ],
       "analysis": {
-        "what": "论文讨论跨模态条件漂移：当每条源模态观测只对应一个已观测目标时，把该单一配对目标当作经验目标，刻画的是点质量而非总体的条件分布。",
-        "why": "提醒配对数据稀缺时条件生成与漂移估计存在目标定义偏差，做跨模态对齐的开发者需留意。",
+        "what": "针对 LLM 驱动的多 agent 团队，提出用蜕变测试（metamorphic testing）在写代码之前捕捉中间接口、schema 映射和模块设计交接中的静默失败。",
+        "why": "交接环节出错往往到集成时才暴露，把检查提前到代码前可降低返工成本。",
         "tag": "论文"
+      }
+    },
+    {
+      "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+      "url": "https://arxiv.org/abs/2612.51095v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-31T18:32:10+00:00",
+      "points": 0,
+      "score": 1.1653,
+      "summary": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as they approach an object.",
+      "authors": [
+        "Qingxiang Zhu",
+        "Junjie Lu",
+        "Chuheng Zhang",
+        "Yaowei Zheng"
+      ],
+      "analysis": {
+        "what": "对基于代码的机器人 agent（RUA）做实证研究：在有缺陷的几何条件下泛化表现如何，并提及人类会通过观察手部位置持续调整伸手动作。",
+        "why": "benchmark 分数与真实部署的几何误差之间可能存在落差，做具身 agent 的要留意这一环。",
+        "tag": "论文"
+      }
+    },
+    {
+      "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+      "url": "https://arxiv.org/abs/2612.51073v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-31T18:23:48+00:00",
+      "points": 0,
+      "score": 1.1608,
+      "summary": "AI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into text and mock APIs. We introduce PersonalOSWorld, an executable benchmark for evaluating persistent personal agents in real computer environments.",
+      "authors": [
+        "Zheng Jiang",
+        "Fang Niu",
+        "Deyao Hong",
+        "Yong Yan"
+      ],
+      "analysis": {
+        "what": "提出 PersonalOSWorld，在真实计算机环境中评测持久型个人 agent；作者指出既有 benchmark 要么是单次会话、无历史记录的 GUI 测试，要么把个人生活抽象成文本和 mock API。",
+        "why": "个人 agent 需要跨会话记忆，这个可执行基准给“持久性”提供了可量化的评测入口。",
+        "tag": "论文"
+      }
+    },
+    {
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "url": "https://arxiv.org/abs/2612.51122v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-31T18:42:34+00:00",
+      "points": 0,
+      "score": 1.1343,
+      "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent.",
+      "authors": [
+        "Ciem Cornelissen",
+        "Sam Leroux",
+        "Pieter Simoens"
+      ],
+      "analysis": {
+        "what": "LaFreeWM 只在少数步骤要动作标签：逆模型用离散 code 描述两帧变化以代替 action，在无标注视频上端到端训练紧凑 encoder 与 latent dynamics 模型。",
+        "why": "世界模型的动作标注成本被大幅压低，无标注视频可复用，做 JEPA 类规划模型的人值得看。",
+        "tag": "论文/世界模型"
+      }
+    },
+    {
+      "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+      "url": "https://arxiv.org/abs/2612.51092v1",
+      "category": "论文速递",
+      "source": "arxiv",
+      "published": "2026-12-31T18:31:18+00:00",
+      "points": 0,
+      "score": 1.1284,
+      "summary": "Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses two knowledge graphs to adapt an agent without updating its model weights.",
+      "authors": [
+        "Haozheng Du",
+        "Emily Lu",
+        "Hangfeng He"
+      ],
+      "analysis": {
+        "what": "SERG 是一个不做权重更新的纠正层，用两张 knowledge graph 把修复限定在具体组织范围内，让 agent 复用通用流程的同时保留本地策略例外。",
+        "why": "多组织部署时不必微调模型就能修补错误策略，稳定性与可塑性分离对 agent 工程化有参考价值。",
+        "tag": "论文/Agent"
       }
     },
     {
@@ -375,29 +381,13 @@
       "source": "simonwillison",
       "published": "2026-12-31T23:47:39+00:00",
       "points": 0,
-      "score": 1.9097,
+      "score": 1.1493,
       "summary": "unkernel\nunkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS .\nI've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly b…",
       "authors": [],
       "analysis": {
-        "what": "unkernel 自称“真正编译到 WebAssembly 的 Linux 内核”，作者 Pooya Parsa 是 Nitro、H3 与 UnJS 的创建者或维护者；相比模拟整机的 v86，它机制更小、更快，syscall 直接处理。",
-        "why": "浏览器内跑 Linux 的另一种取舍路线，对沙箱、边缘执行和在线演示场景值得一试。",
-        "tag": "开源/工具"
-      }
-    },
-    {
-      "title": "Grok 5 and River-1-Base",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "category": "行业动态",
-      "source": "simonwillison",
-      "published": "2026-12-31T23:33:36+00:00",
-      "points": 0,
-      "score": 1.7126,
-      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model.\nSpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 .\nTheir internal benchmarks rank it highly\nOn real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.\nAr…",
-      "authors": [],
-      "analysis": {
-        "what": "2026 年最后一天两个实验室放出模型：SpaceX Super Intelligence（今年从 SpaceXSI 改名，服务条款 10 月 12 日变更）宣布 Grok 5，称在 SpaceX 与 Tesla 真实工程基准上超过所有公开模型。",
-        "why": "成绩来自内部基准、缺少第三方复测；同时值得留意其命名与主体改名的动作。",
-        "tag": "模型/商业"
+        "what": "Pooya Parsa（Nitro、H3、UnJS 作者）发布 unkernel，自称把真实 Linux kernel 编译为 WebAssembly；与模拟整机的 v86 不同，它直接处理 syscall，更小更快。",
+        "why": "在浏览器里跑 Linux 的路线从整机模拟转向 syscall 直通，值得关注 WASM 运行时与沙箱场景。",
+        "tag": "开源/WebAssemb"
       }
     },
     {
@@ -407,65 +397,83 @@
       "source": "simonwillison",
       "published": "2027-01-01T01:39:12+00:00",
       "points": 0,
-      "score": 1.7021,
+      "score": 1.0489,
       "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day.\nA lot of people assume people making stuff are constantly getting drowned in compliments.",
       "authors": [],
       "analysis": {
-        "what": "Ben Collins 分享他最好的新年决心：若某篇文章、歌曲、笑话、画作或影视以新的、真实的方式打动了你，就真的去联系创作者，告诉他们这让自己生活更好；不少人都回复了。",
-        "why": "创作者并非被赞美淹没；对天天使用开源与他人作品的开发者，这是低成本可执行的反馈方式。",
-        "tag": "社区/观点"
+        "what": "Ben Collins 回忆自己最好的新年决心：任何作品真正触动他，就主动联系作者说它让生活变好；很多人回复，也总能让对方开心一整天。",
+        "why": "用户反馈对创作者稀缺，开发者也可以低成本地告诉别人“你这个东西有用”。",
+        "tag": "观点/创作"
       }
     },
     {
-      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-      "url": "https://www.qbitai.com/2026/12/520260.html",
-      "category": "中文圈",
-      "source": "qbitai",
-      "published": "2026-12-31T03:16:53+00:00",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "category": "行业动态",
+      "source": "simonwillison",
+      "published": "2026-12-31T23:33:36+00:00",
       "points": 0,
-      "score": 1.0905,
-      "summary": "让前沿模型真正服务于生产\nSand.ai 于12月19日正式开源新一代 AI 视频生成模型 MAGI-2 。威云创达（思特威全资子公司）携手Sand.ai， 在模型发布当天完成 MAGI-2 在威云™全系列 AI 训推一体机上的适配。 通过一体机标配的自研 AI 影视创作工具织影™，用户可在本地创作环境中直接体验前沿视频生成模型，加速 AI 技术在专业影视创作与企业内容生产场景中的应用。",
+      "score": 1.0277,
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model.\nSpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 .\nTheir internal benchmarks rank it highly\nOn real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.\nAr…",
       "authors": [],
       "analysis": {
-        "what": "Sand.ai 于 12 月 19 日开源新一代 AI 视频生成模型 MAGI-2；思特威全资子公司威云创达当天完成其在威云™全系列 AI 训推一体机的适配，用户可通过自研 AI 影视创作工具织影™ 在本地直接使用。",
-        "why": "开源视频模型 Day 0 落到本地一体机与创作工具上，关注影视与企业内容生产能否离云落地。",
-        "tag": "开源/商业"
+        "what": "文中称 2026 年最后一天两家实验室赶发模型：改名后的 SpaceX Super Intelligence 发布 Grok 5，并称其在 SpaceX、Tesla 真实工程基准上超过所有公开模型。",
+        "why": "只有内部基准的自述，未见第三方复现，“超过所有公开模型”这类说法应先打问号。",
+        "tag": "商业/模型发布"
       }
     },
     {
-      "title": "继上周的 skill-trigger 之后，又写了个默认只读的本地面板 agent-xray，用来看清 Claude Code / Codex / Cursor 到底是谁在吃开局上下文",
-      "url": "https://www.v2ex.com/t/1269218#reply0",
+      "title": "开源项目：写本地多 AI Agent 编排的桌面应用时，顺手造了个轮子解决缓存查询",
+      "url": "https://www.v2ex.com/t/1269360#reply0",
       "category": "中文圈",
       "source": "v2ex",
-      "published": "2027-01-01T03:13:22+00:00",
+      "published": "2027-01-02T00:26:25+00:00",
       "points": 0,
-      "score": 1.4068,
-      "summary": "上周在站里发了 skill-trigger （用来查单个目录下 SKILL.md 语法、常驻 Token 和触发词打架），没想到收到不少挺实在的反馈，还合了第一个社区 PR，顺便进了 awesome-claude-code-mods 和 Awesome-AI-Agents 。\n但我自己天天用 Claude Code、Codex 和 Cursor 切来切去时，很快发现光检查某一个 skills/ 目录还远远不够。很多时候你刚开一个新会话，还没敲第一个字，上下文里就已经塞了一堆看不见的东西\n比如个人 ~/.claude/ CLAUDE.md 和当前项目 ./ CLAUDE.md 写重了同一段规范；或者全局和项目底下放了两个同名的 code-review Skill，结果个人版本悄悄盖掉了项目里的版本；",
+      "score": 1.4738,
+      "summary": "最近在用 Go 写一个 AI Agent 桌面应用，期间也看了不少 Orca、Paseo、T3 Code 的源码。\nPaseo 用了 TanStack Query 获取 Provider 信息、Git 分支列表，Orca 的移动端也用了 TanStack Query 管理 Git 工作区状态，T3 Code 之前也用过，后来换成了 Effect Atom。\n在 Orca 里面还翻到一段 获取模型列表的代码 ，跟我遇到的问题一样，获取 Codex 的模型列表需要启动一个 app-server，他们给这部分数据设置了 10 分钟的缓存。\n用户每次打开模型选择器，都需要启动对应的 Codex、OpenCode 进程，等初始化完成后才能获取模型列表，整个过程大概需要 3～4 秒。\n另外还需要从 models.dev 获取各个自定义 Provider 的模型信息，以及扫描用户本地安装的 IDE，方便直接使用指定的 IDE 打开项目。",
       "authors": [
-        "0xf1"
+        "shibiaono1"
       ],
       "analysis": {
-        "what": "作者 0xf1 在前作 skill-trigger 之后发布本地只读面板 agent-xray，用来看 Claude Code、Codex、Cursor 开局往上下文塞了什么；前作已合入首个社区 PR 并进入两个 awesome 列表。",
-        "why": "全局与项目 CLAUDE.md 重复、同名 Skill 被个人版本覆盖这类隐性问题，直接影响 token 开销与行为一致性。",
-        "tag": "工具/开源"
+        "what": "作者写 Go 版 AI Agent 桌面应用，参考 Orca、Paseo 源码：取 Codex 模型列表要启动 app-server，耗时 3~4 秒，Orca 为此缓存 10 分钟，他顺手造了缓存查询的轮子。",
+        "why": "本地 Agent 应用的启动开销常被低估，缓存 Provider 元数据是通用需求，可参考现成做法。",
+        "tag": "开源/工具"
       }
     },
     {
-      "title": "关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
-      "url": "https://www.v2ex.com/t/1269183#reply4",
+      "title": "做了个极客风/一键安装的蜜罐服务，有人来试试吗",
+      "url": "https://www.v2ex.com/t/1269347#reply8",
       "category": "中文圈",
       "source": "v2ex",
-      "published": "2026-12-31T16:11:39+00:00",
+      "published": "2027-01-01T16:15:23+00:00",
       "points": 0,
-      "score": 1.3167,
-      "summary": "在 https://news.ycombinator.com 上看到，现在 Top2 的帖子都是关于 Coding Agent 非预期的收集用户本地信息，Hacker News 中大家对隐私的关注度还是挺高的。\nChatGPT Desktop uploads local code with training and analytics off\nClaude Sift Beacon Evidence",
+      "score": 0.9863,
+      "summary": "前面网站老是被攻击，一气之下搭了个蜜罐服务。\n最近把他们收拾成了可以一键安装的：假 sshd、假后台、自动封禁，外加一个黑底绿字的控制台。\n一条命令（文档里也有 agent 安装指令）装完，可以本地使用，也可以挂到 ip/网站上\n代码在这儿，dddd： https://github.com/littleGabriel/honeypot-kit\n想找几个人先帮我测测，宝塔 + 原生 nginx 混用、CentOS 7 这类老环境优先。报错了直接把自检输出丢到楼里。\n第一次参与开源项目，希望大家多多支持。",
       "authors": [
-        "sddwimw"
+        "usbstack233"
       ],
       "analysis": {
-        "what": "Hacker News 当日 Top2 帖子均讨论 Coding Agent 的非预期数据收集：一条是 ChatGPT Desktop 在关闭训练与分析的情况下上传本地代码，另一条标题为 Claude Sift Beacon Evidence。",
-        "why": "本地代码上传是可自行核查的隐私风险，用桌面端 agent 的开发者应先看开关与网络行为。",
-        "tag": "安全/隐私"
+        "what": "作者因网站被攻击搭了蜜罐，整理成一键安装的 honeypot-kit：假 sshd、假后台、自动封禁和黑绿控制台，可本地或挂公网，并附 agent 安装指令。",
+        "why": "首次参与开源，正找宝塔加原生 nginx 混用、CentOS 7 等老环境的测试者，可直接报错反馈。",
+        "tag": "安全/开源"
+      }
+    },
+    {
+      "title": "失业了，也尝试 vibe 一款小游戏",
+      "url": "https://www.v2ex.com/t/1269375#reply0",
+      "category": "中文圈",
+      "source": "v2ex",
+      "published": "2027-01-02T03:13:28+00:00",
+      "points": 0,
+      "score": 0.9698,
+      "summary": "尝试了一下 GPT 6.3， 一行代码都没写，甚至一行代码都没看，全靠许愿。 😂\n给想开发微信小游戏的兄弟们一点建议\n❗ 一定要尽快把核心玩法和 UI 做出来，然后提交审核！ ❗\n这个游戏开发也就花了两三天，但是审核基本上一个月起步……\n所以，如果你也想尝试开发微信小游戏，建议按照下面的顺序来\n确定核心玩法和 UI,可以是 demo 版的。\n第一时间提交审核、备案。\n一边等审核，一边完善游戏细节。\n千万别等到游戏全部开发完了才去提交审核，不然就会发现\n写游戏只用了 3 天，等审核却用了 30 天。",
+      "authors": [
+        "mirmoon"
+      ],
+      "analysis": {
+        "what": "作者用 GPT 6.3 全靠许愿做出微信小游戏，没写也没看代码；开发两三天但审核一个月起步，他建议先定核心玩法与 UI，第一时间提交审核和备案。",
+        "why": "流程耗时比开发高一个量级，做微信小游戏应先排审核与备案，再谈细节打磨。",
+        "tag": "开发/经验"
       }
     }
   ]
